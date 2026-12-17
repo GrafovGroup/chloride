@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Questions fréquentes",
+        "item": "https://chloride.ca/fr/faq"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous livrons du chlorure en vrac, liquide, en bac et ensaché dans chaque province et territoire partout au pays, avec calendriers contractuels pour municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre chlorure de calcium, de magnésium et de sodium ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le chlorure de calcium agit jusqu'à −32 °C et fond le plus vite; le magnésium est moins corrosif jusqu'à environ −15 °C; le sodium (sel de voirie) est l'option économique à grand volume jusqu'à environ −9 °C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels ou par volume ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — des prix contractuels saisonniers et par volume sont offerts aux municipalités, entrepreneurs et acheteurs industriels, avec réapprovisionnement prioritaire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels formats et emballages offrez-vous ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vrac pneumatique et à fond mouvant, bacs d'une tonne, sacs palettisés et saumure liquide. Nous adaptons le format à votre entreposage et manutention."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous les FDS et certificats d'analyse ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chaque livraison inclut une fiche de données de sécurité à jour et un certificat d'analyse. La documentation de tout produit est disponible sur demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "En combien de temps puis-je obtenir une soumission ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La plupart des soumissions sont retournées le jour même. Utilisez le formulaire de demande ou appelez le 1-833-40-CHLOR."
+        }
+      }
+    ]
+  }
+]

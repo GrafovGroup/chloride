@@ -1,0 +1,1169 @@
+{
+  "url": "https://chloride.ca/fr/industries/municipalites",
+  "path": "/fr/industries/municipalites",
+  "language": "fr-CA",
+  "kind": "Industry",
+  "source": "site/fr/industries/municipalites/index.html",
+  "sha256": "f150af45ed6331998b05725096de4b82b1dc929b07fcc617b7eb94c3db6924f9",
+  "title": "Chlorure pour Municipalités | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Chlorure en vrac, liquide et ensaché pour municipalités — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Chlorure pour Municipalités"
+    },
+    {
+      "property": "og:description",
+      "content": "Chlorure en vrac, liquide et ensaché pour municipalités — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/industries/municipalites"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Chlorure pour Municipalités"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Chlorure en vrac, liquide et ensaché pour municipalités — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/industries/municipalites"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/industries/municipalities"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/industries/municipalites"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/industries/municipalities"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries desservies",
+          "item": "https://chloride.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Municipalités",
+          "item": "https://chloride.ca/fr/industries/municipalites"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Approvisionnement en chlorure pour Municipalités",
+      "description": "Les services de travaux publics et autorités routières choisissent Chloride.ca pour dégager autoroutes, artères et trottoirs de façon sécuritaire et économique. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "url": "https://chloride.ca/fr/industries/municipalites"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Offrez-vous des prix contractuels pour les municipalités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les municipalités partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels produits de chlorure conviennent le mieux aux municipalités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Livrez-vous le sel de voirie en vrac aux dômes municipaux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui — nous expédions des chargements en vrac pneumatique et à fond mouvant de sel gemme et de chlorure de sodium directement aux dômes et cours, plus de la saumure de chlorure de calcium pour l'antigivrage, sur contrat saisonnier avec réapprovisionnement prioritaire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment gardez-vous les budgets de déglaçage prévisibles ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le prix contractuel par volume verrouille votre tarif à la tonne avant l'hiver, donc le budget tient même lors d'une année rude, et un programme en couches sel-plus-calcium adapte le produit à la température pour éviter de trop dépenser."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Approvisionnement en chlorure pour municipalités"
+    },
+    {
+      "tag": "h2",
+      "text": "Ce sur quoi comptent les municipalités"
+    },
+    {
+      "tag": "h2",
+      "text": "Comment nous vous approvisionnons"
+    },
+    {
+      "tag": "h2",
+      "text": "Bâtir un programme hivernal économique"
+    },
+    {
+      "tag": "h2",
+      "text": "Approvisionnement, documentation et fiabilité"
+    },
+    {
+      "tag": "h2",
+      "text": "Produits recommandés"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Industries desservies"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Municipalités"
+        },
+        {
+          "tag": "h1",
+          "text": "Approvisionnement en chlorure pour municipalités"
+        },
+        {
+          "tag": "p",
+          "text": "Les services de travaux publics et autorités routières choisissent Chloride.ca pour dégager autoroutes, artères et trottoirs de façon sécuritaire et économique. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Ce sur quoi comptent les municipalités"
+        },
+        {
+          "tag": "p",
+          "text": "L'entretien hivernal municipal repose sur la fiabilité de l'approvisionnement. Chloride.ca garde les cours de travaux publics approvisionnées toute la saison en sel gemme et chlorure de sodium en vrac pour le déglaçage routier à grand volume, plus du chlorure de calcium pour le prémouillage et les épisodes de grand froid où le sel seul cesse d'agir. Les prix contractuels fixent votre tarif saisonnier. En pratique, le partage est thermique : le sel couvre les épisodes jusqu'à environ −9 °C, le CaCl₂ étend le programme à −32 °C, et le prémouillage à la saumure à 23 % garde les granules sur la chaussée."
+        },
+        {
+          "tag": "h2",
+          "text": "Comment nous vous approvisionnons"
+        },
+        {
+          "tag": "p",
+          "text": "Nous livrons en vrac pneumatique et à fond mouvant directement aux dômes de stockage municipaux, avec saumure de chlorure de calcium liquide pour les programmes d'antigivrage. Chaque livraison inclut la FDS et le certificat d'analyse."
+        },
+        {
+          "tag": "h2",
+          "text": "Bâtir un programme hivernal économique"
+        },
+        {
+          "tag": "p",
+          "text": "Le programme municipal économique est en couches : une base de sel de voirie à grand volume sur les routes ouvertes, le prémouillage à la saumure pour réduire les pertes et étirer chaque tonne, et le chlorure de calcium plus rapide réservé aux intersections, côtes, tabliers de pont et nuits les plus froides où le sel a abandonné. Adapter le produit à la température — plutôt que de surpayer du déglaçant premium sur chaque voie — est là que les budgets de travaux publics trouvent de vraies économies sans compromettre la sécurité."
+        },
+        {
+          "tag": "h2",
+          "text": "Approvisionnement, documentation et fiabilité"
+        },
+        {
+          "tag": "p",
+          "text": "Les acheteurs municipaux répondent à des conseils et à des vérificateurs, alors la documentation compte autant que la fonte. Chaque chargement part avec une FDS à jour et un certificat d'analyse pour le dossier, et le prix contractuel saisonnier garde le poste budgétaire prévisible même lors d'un hiver rude. Le réapprovisionnement prioritaire des cours sous contrat fait qu'un cycle de tempêtes consécutives ne laisse jamais une autorité routière à court en plein épisode."
+        },
+        {
+          "tag": "h2",
+          "text": "Produits recommandés"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de sodium"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Sel gemme (sel de voirie)"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de calcium"
+        },
+        {
+          "tag": "div",
+          "text": "Applications connexes"
+        },
+        {
+          "tag": "a",
+          "text": "Sel de déglaçage et déglaçants"
+        },
+        {
+          "tag": "a",
+          "text": "Abat-poussière"
+        },
+        {
+          "tag": "div",
+          "text": "Industries desservies"
+        },
+        {
+          "tag": "a",
+          "text": "Entrepreneurs en déneigement"
+        },
+        {
+          "tag": "a",
+          "text": "Construction routière"
+        },
+        {
+          "tag": "a",
+          "text": "Usines de traitement des eaux"
+        },
+        {
+          "tag": "a",
+          "text": "Pétrole et gaz"
+        },
+        {
+          "tag": "a",
+          "text": "Agriculture et alimentaire"
+        },
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Offrez-vous des prix contractuels pour les municipalités ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les municipalités partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        },
+        {
+          "tag": "button",
+          "text": "Quels produits de chlorure conviennent le mieux aux municipalités ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        },
+        {
+          "tag": "button",
+          "text": "Livrez-vous le sel de voirie en vrac aux dômes municipaux ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Oui — nous expédions des chargements en vrac pneumatique et à fond mouvant de sel gemme et de chlorure de sodium directement aux dômes et cours, plus de la saumure de chlorure de calcium pour l'antigivrage, sur contrat saisonnier avec réapprovisionnement prioritaire."
+        },
+        {
+          "tag": "button",
+          "text": "Comment gardez-vous les budgets de déglaçage prévisibles ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Le prix contractuel par volume verrouille votre tarif à la tonne avant l'hiver, donc le budget tient même lors d'une année rude, et un programme en couches sel-plus-calcium adapte le produit à la température pour éviter de trop dépenser."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Offrez-vous des prix contractuels pour les municipalités ?",
+      "answer": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les municipalités partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte.",
+      "expanded": true
+    },
+    {
+      "question": "Quels produits de chlorure conviennent le mieux aux municipalités ?",
+      "answer": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant.",
+      "expanded": false
+    },
+    {
+      "question": "Livrez-vous le sel de voirie en vrac aux dômes municipaux ?",
+      "answer": "Oui — nous expédions des chargements en vrac pneumatique et à fond mouvant de sel gemme et de chlorure de sodium directement aux dômes et cours, plus de la saumure de chlorure de calcium pour l'antigivrage, sur contrat saisonnier avec réapprovisionnement prioritaire.",
+      "expanded": false
+    },
+    {
+      "question": "Comment gardez-vous les budgets de déglaçage prévisibles ?",
+      "answer": "Le prix contractuel par volume verrouille votre tarif à la tonne avant l'hiver, donc le budget tient même lors d'une année rude, et un programme en couches sel-plus-calcium adapte le produit à la température pour éviter de trop dépenser.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-0",
+        "id": "_R_5dbsnpfeivb_-btn-0"
+      },
+      "label": "Offrez-vous des prix contractuels pour les municipalités ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-1",
+        "id": "_R_5dbsnpfeivb_-btn-1"
+      },
+      "label": "Quels produits de chlorure conviennent le mieux aux municipalités ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-2",
+        "id": "_R_5dbsnpfeivb_-btn-2"
+      },
+      "label": "Livrez-vous le sel de voirie en vrac aux dômes municipaux ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-3",
+        "id": "_R_5dbsnpfeivb_-btn-3"
+      },
+      "label": "Comment gardez-vous les budgets de déglaçage prévisibles ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/industries/municipalities.webp",
+      "attributes": {
+        "alt": "Salage routier municipal au chlorure en vrac, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipalities.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/industries/municipalities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/industries/municipalities"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Industries desservies",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Chlorure de sodium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Sel gemme (sel de voirie)",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Chlorure de calcium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Sel de déglaçage et déglaçants",
+      "attributes": {
+        "href": "/fr/applications/deglacage"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Abat-poussière",
+      "attributes": {
+        "href": "/fr/applications/abat-poussiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Entrepreneurs en déneigement",
+      "attributes": {
+        "href": "/fr/industries/entrepreneurs-deneigement"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Construction routière",
+      "attributes": {
+        "href": "/fr/industries/construction-routiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Usines de traitement des eaux",
+      "attributes": {
+        "href": "/fr/industries/usines-traitement-eaux"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Pétrole et gaz",
+      "attributes": {
+        "href": "/fr/industries/petrole-gaz"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Agriculture et alimentaire",
+      "attributes": {
+        "href": "/fr/industries/agriculture-alimentation"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_5dbsnpfeivb_-btn-0",
+    "_R_5dbsnpfeivb_-panel-0",
+    "_R_5dbsnpfeivb_-btn-1",
+    "_R_5dbsnpfeivb_-panel-1",
+    "_R_5dbsnpfeivb_-btn-2",
+    "_R_5dbsnpfeivb_-panel-2",
+    "_R_5dbsnpfeivb_-btn-3",
+    "_R_5dbsnpfeivb_-panel-3"
+  ],
+  "highlights": [
+    "−9 °C",
+    "CaCl₂",
+    "−32 °C",
+    "23 %"
+  ]
+}

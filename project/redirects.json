@@ -1,0 +1,887 @@
+[
+  {
+    "path": "/about/",
+    "status": 308,
+    "target": "/about"
+  },
+  {
+    "path": "/applications/",
+    "status": 308,
+    "target": "/applications"
+  },
+  {
+    "path": "/applications/concrete/",
+    "status": 308,
+    "target": "/applications/concrete"
+  },
+  {
+    "path": "/applications/de-icing/",
+    "status": 308,
+    "target": "/applications/de-icing"
+  },
+  {
+    "path": "/applications/desiccant/",
+    "status": 308,
+    "target": "/applications/desiccant"
+  },
+  {
+    "path": "/applications/dust-control/",
+    "status": 308,
+    "target": "/applications/dust-control"
+  },
+  {
+    "path": "/applications/food-grade/",
+    "status": 308,
+    "target": "/applications/food-grade"
+  },
+  {
+    "path": "/applications/industrial/",
+    "status": 308,
+    "target": "/applications/industrial"
+  },
+  {
+    "path": "/applications/refrigeration-brine/",
+    "status": 308,
+    "target": "/applications/refrigeration-brine"
+  },
+  {
+    "path": "/applications/water-treatment/",
+    "status": 308,
+    "target": "/applications/water-treatment"
+  },
+  {
+    "path": "/cities/",
+    "status": 308,
+    "target": "/cities"
+  },
+  {
+    "path": "/cities/abbotsford/",
+    "status": 308,
+    "target": "/cities/abbotsford"
+  },
+  {
+    "path": "/cities/barrie/",
+    "status": 308,
+    "target": "/cities/barrie"
+  },
+  {
+    "path": "/cities/brampton/",
+    "status": 308,
+    "target": "/cities/brampton"
+  },
+  {
+    "path": "/cities/burnaby/",
+    "status": 308,
+    "target": "/cities/burnaby"
+  },
+  {
+    "path": "/cities/calgary/",
+    "status": 308,
+    "target": "/cities/calgary"
+  },
+  {
+    "path": "/cities/charlottetown/",
+    "status": 308,
+    "target": "/cities/charlottetown"
+  },
+  {
+    "path": "/cities/coquitlam/",
+    "status": 308,
+    "target": "/cities/coquitlam"
+  },
+  {
+    "path": "/cities/edmonton/",
+    "status": 308,
+    "target": "/cities/edmonton"
+  },
+  {
+    "path": "/cities/fredericton/",
+    "status": 308,
+    "target": "/cities/fredericton"
+  },
+  {
+    "path": "/cities/gatineau/",
+    "status": 308,
+    "target": "/cities/gatineau"
+  },
+  {
+    "path": "/cities/guelph/",
+    "status": 308,
+    "target": "/cities/guelph"
+  },
+  {
+    "path": "/cities/halifax/",
+    "status": 308,
+    "target": "/cities/halifax"
+  },
+  {
+    "path": "/cities/hamilton/",
+    "status": 308,
+    "target": "/cities/hamilton"
+  },
+  {
+    "path": "/cities/kelowna/",
+    "status": 308,
+    "target": "/cities/kelowna"
+  },
+  {
+    "path": "/cities/kingston/",
+    "status": 308,
+    "target": "/cities/kingston"
+  },
+  {
+    "path": "/cities/kitchener/",
+    "status": 308,
+    "target": "/cities/kitchener"
+  },
+  {
+    "path": "/cities/laval/",
+    "status": 308,
+    "target": "/cities/laval"
+  },
+  {
+    "path": "/cities/lethbridge/",
+    "status": 308,
+    "target": "/cities/lethbridge"
+  },
+  {
+    "path": "/cities/levis/",
+    "status": 308,
+    "target": "/cities/levis"
+  },
+  {
+    "path": "/cities/london/",
+    "status": 308,
+    "target": "/cities/london"
+  },
+  {
+    "path": "/cities/longueuil/",
+    "status": 308,
+    "target": "/cities/longueuil"
+  },
+  {
+    "path": "/cities/markham/",
+    "status": 308,
+    "target": "/cities/markham"
+  },
+  {
+    "path": "/cities/mississauga/",
+    "status": 308,
+    "target": "/cities/mississauga"
+  },
+  {
+    "path": "/cities/moncton/",
+    "status": 308,
+    "target": "/cities/moncton"
+  },
+  {
+    "path": "/cities/montreal/",
+    "status": 308,
+    "target": "/cities/montreal"
+  },
+  {
+    "path": "/cities/nanaimo/",
+    "status": 308,
+    "target": "/cities/nanaimo"
+  },
+  {
+    "path": "/cities/oshawa/",
+    "status": 308,
+    "target": "/cities/oshawa"
+  },
+  {
+    "path": "/cities/ottawa/",
+    "status": 308,
+    "target": "/cities/ottawa"
+  },
+  {
+    "path": "/cities/quebec-city/",
+    "status": 308,
+    "target": "/cities/quebec-city"
+  },
+  {
+    "path": "/cities/red-deer/",
+    "status": 308,
+    "target": "/cities/red-deer"
+  },
+  {
+    "path": "/cities/regina/",
+    "status": 308,
+    "target": "/cities/regina"
+  },
+  {
+    "path": "/cities/richmond/",
+    "status": 308,
+    "target": "/cities/richmond"
+  },
+  {
+    "path": "/cities/saguenay/",
+    "status": 308,
+    "target": "/cities/saguenay"
+  },
+  {
+    "path": "/cities/saint-john/",
+    "status": 308,
+    "target": "/cities/saint-john"
+  },
+  {
+    "path": "/cities/saskatoon/",
+    "status": 308,
+    "target": "/cities/saskatoon"
+  },
+  {
+    "path": "/cities/sherbrooke/",
+    "status": 308,
+    "target": "/cities/sherbrooke"
+  },
+  {
+    "path": "/cities/st-johns/",
+    "status": 308,
+    "target": "/cities/st-johns"
+  },
+  {
+    "path": "/cities/sudbury/",
+    "status": 308,
+    "target": "/cities/sudbury"
+  },
+  {
+    "path": "/cities/surrey/",
+    "status": 308,
+    "target": "/cities/surrey"
+  },
+  {
+    "path": "/cities/thunder-bay/",
+    "status": 308,
+    "target": "/cities/thunder-bay"
+  },
+  {
+    "path": "/cities/toronto/",
+    "status": 308,
+    "target": "/cities/toronto"
+  },
+  {
+    "path": "/cities/trois-rivieres/",
+    "status": 308,
+    "target": "/cities/trois-rivieres"
+  },
+  {
+    "path": "/cities/vancouver/",
+    "status": 308,
+    "target": "/cities/vancouver"
+  },
+  {
+    "path": "/cities/vaughan/",
+    "status": 308,
+    "target": "/cities/vaughan"
+  },
+  {
+    "path": "/cities/victoria/",
+    "status": 308,
+    "target": "/cities/victoria"
+  },
+  {
+    "path": "/cities/whitehorse/",
+    "status": 308,
+    "target": "/cities/whitehorse"
+  },
+  {
+    "path": "/cities/windsor/",
+    "status": 308,
+    "target": "/cities/windsor"
+  },
+  {
+    "path": "/cities/winnipeg/",
+    "status": 308,
+    "target": "/cities/winnipeg"
+  },
+  {
+    "path": "/contact/",
+    "status": 308,
+    "target": "/contact"
+  },
+  {
+    "path": "/faq/",
+    "status": 308,
+    "target": "/faq"
+  },
+  {
+    "path": "/fr/",
+    "status": 308,
+    "target": "/fr"
+  },
+  {
+    "path": "/fr/a-propos/",
+    "status": 308,
+    "target": "/fr/a-propos"
+  },
+  {
+    "path": "/fr/applications/",
+    "status": 308,
+    "target": "/fr/applications"
+  },
+  {
+    "path": "/fr/applications/abat-poussiere/",
+    "status": 308,
+    "target": "/fr/applications/abat-poussiere"
+  },
+  {
+    "path": "/fr/applications/beton/",
+    "status": 308,
+    "target": "/fr/applications/beton"
+  },
+  {
+    "path": "/fr/applications/deglacage/",
+    "status": 308,
+    "target": "/fr/applications/deglacage"
+  },
+  {
+    "path": "/fr/applications/dessiccant/",
+    "status": 308,
+    "target": "/fr/applications/dessiccant"
+  },
+  {
+    "path": "/fr/applications/industriel/",
+    "status": 308,
+    "target": "/fr/applications/industriel"
+  },
+  {
+    "path": "/fr/applications/qualite-alimentaire/",
+    "status": 308,
+    "target": "/fr/applications/qualite-alimentaire"
+  },
+  {
+    "path": "/fr/applications/saumure-refrigeration/",
+    "status": 308,
+    "target": "/fr/applications/saumure-refrigeration"
+  },
+  {
+    "path": "/fr/applications/traitement-des-eaux/",
+    "status": 308,
+    "target": "/fr/applications/traitement-des-eaux"
+  },
+  {
+    "path": "/fr/conditions/",
+    "status": 308,
+    "target": "/fr/conditions"
+  },
+  {
+    "path": "/fr/confidentialite/",
+    "status": 308,
+    "target": "/fr/confidentialite"
+  },
+  {
+    "path": "/fr/contact/",
+    "status": 308,
+    "target": "/fr/contact"
+  },
+  {
+    "path": "/fr/demander-une-soumission/",
+    "status": 308,
+    "target": "/fr/demander-une-soumission"
+  },
+  {
+    "path": "/fr/faq/",
+    "status": 308,
+    "target": "/fr/faq"
+  },
+  {
+    "path": "/fr/guides/",
+    "status": 308,
+    "target": "/fr/guides"
+  },
+  {
+    "path": "/fr/guides/cacl2-vs-mgcl2/",
+    "status": 308,
+    "target": "/fr/guides/cacl2-vs-mgcl2"
+  },
+  {
+    "path": "/fr/guides/couverture-deglacant/",
+    "status": 308,
+    "target": "/fr/guides/couverture-deglacant"
+  },
+  {
+    "path": "/fr/guides/entreposage-manutention/",
+    "status": 308,
+    "target": "/fr/guides/entreposage-manutention"
+  },
+  {
+    "path": "/fr/guides/guide-abat-poussiere/",
+    "status": 308,
+    "target": "/fr/guides/guide-abat-poussiere"
+  },
+  {
+    "path": "/fr/guides/guide-sel-adoucisseur/",
+    "status": 308,
+    "target": "/fr/guides/guide-sel-adoucisseur"
+  },
+  {
+    "path": "/fr/guides/liquide-vs-flocons/",
+    "status": 308,
+    "target": "/fr/guides/liquide-vs-flocons"
+  },
+  {
+    "path": "/fr/guides/sel-voirie-vs-calcium/",
+    "status": 308,
+    "target": "/fr/guides/sel-voirie-vs-calcium"
+  },
+  {
+    "path": "/fr/guides/taux-application/",
+    "status": 308,
+    "target": "/fr/guides/taux-application"
+  },
+  {
+    "path": "/fr/industries/",
+    "status": 308,
+    "target": "/fr/industries"
+  },
+  {
+    "path": "/fr/industries/agriculture-alimentation/",
+    "status": 308,
+    "target": "/fr/industries/agriculture-alimentation"
+  },
+  {
+    "path": "/fr/industries/construction-routiere/",
+    "status": 308,
+    "target": "/fr/industries/construction-routiere"
+  },
+  {
+    "path": "/fr/industries/entrepreneurs-deneigement/",
+    "status": 308,
+    "target": "/fr/industries/entrepreneurs-deneigement"
+  },
+  {
+    "path": "/fr/industries/municipalites/",
+    "status": 308,
+    "target": "/fr/industries/municipalites"
+  },
+  {
+    "path": "/fr/industries/petrole-gaz/",
+    "status": 308,
+    "target": "/fr/industries/petrole-gaz"
+  },
+  {
+    "path": "/fr/industries/usines-traitement-eaux/",
+    "status": 308,
+    "target": "/fr/industries/usines-traitement-eaux"
+  },
+  {
+    "path": "/fr/produits/",
+    "status": 308,
+    "target": "/fr/produits"
+  },
+  {
+    "path": "/fr/produits/chlorure-de-calcium/",
+    "status": 308,
+    "target": "/fr/produits/chlorure-de-calcium"
+  },
+  {
+    "path": "/fr/produits/chlorure-de-magnesium/",
+    "status": 308,
+    "target": "/fr/produits/chlorure-de-magnesium"
+  },
+  {
+    "path": "/fr/produits/chlorure-de-potassium/",
+    "status": 308,
+    "target": "/fr/produits/chlorure-de-potassium"
+  },
+  {
+    "path": "/fr/produits/chlorure-de-sodium/",
+    "status": 308,
+    "target": "/fr/produits/chlorure-de-sodium"
+  },
+  {
+    "path": "/fr/produits/melange-deglacant/",
+    "status": 308,
+    "target": "/fr/produits/melange-deglacant"
+  },
+  {
+    "path": "/fr/produits/sel-gemme/",
+    "status": 308,
+    "target": "/fr/produits/sel-gemme"
+  },
+  {
+    "path": "/fr/villes/",
+    "status": 308,
+    "target": "/fr/villes"
+  },
+  {
+    "path": "/fr/villes/abbotsford/",
+    "status": 308,
+    "target": "/fr/villes/abbotsford"
+  },
+  {
+    "path": "/fr/villes/barrie/",
+    "status": 308,
+    "target": "/fr/villes/barrie"
+  },
+  {
+    "path": "/fr/villes/brampton/",
+    "status": 308,
+    "target": "/fr/villes/brampton"
+  },
+  {
+    "path": "/fr/villes/burnaby/",
+    "status": 308,
+    "target": "/fr/villes/burnaby"
+  },
+  {
+    "path": "/fr/villes/calgary/",
+    "status": 308,
+    "target": "/fr/villes/calgary"
+  },
+  {
+    "path": "/fr/villes/charlottetown/",
+    "status": 308,
+    "target": "/fr/villes/charlottetown"
+  },
+  {
+    "path": "/fr/villes/coquitlam/",
+    "status": 308,
+    "target": "/fr/villes/coquitlam"
+  },
+  {
+    "path": "/fr/villes/edmonton/",
+    "status": 308,
+    "target": "/fr/villes/edmonton"
+  },
+  {
+    "path": "/fr/villes/fredericton/",
+    "status": 308,
+    "target": "/fr/villes/fredericton"
+  },
+  {
+    "path": "/fr/villes/gatineau/",
+    "status": 308,
+    "target": "/fr/villes/gatineau"
+  },
+  {
+    "path": "/fr/villes/guelph/",
+    "status": 308,
+    "target": "/fr/villes/guelph"
+  },
+  {
+    "path": "/fr/villes/halifax/",
+    "status": 308,
+    "target": "/fr/villes/halifax"
+  },
+  {
+    "path": "/fr/villes/hamilton/",
+    "status": 308,
+    "target": "/fr/villes/hamilton"
+  },
+  {
+    "path": "/fr/villes/kelowna/",
+    "status": 308,
+    "target": "/fr/villes/kelowna"
+  },
+  {
+    "path": "/fr/villes/kingston/",
+    "status": 308,
+    "target": "/fr/villes/kingston"
+  },
+  {
+    "path": "/fr/villes/kitchener/",
+    "status": 308,
+    "target": "/fr/villes/kitchener"
+  },
+  {
+    "path": "/fr/villes/laval/",
+    "status": 308,
+    "target": "/fr/villes/laval"
+  },
+  {
+    "path": "/fr/villes/lethbridge/",
+    "status": 308,
+    "target": "/fr/villes/lethbridge"
+  },
+  {
+    "path": "/fr/villes/levis/",
+    "status": 308,
+    "target": "/fr/villes/levis"
+  },
+  {
+    "path": "/fr/villes/london/",
+    "status": 308,
+    "target": "/fr/villes/london"
+  },
+  {
+    "path": "/fr/villes/longueuil/",
+    "status": 308,
+    "target": "/fr/villes/longueuil"
+  },
+  {
+    "path": "/fr/villes/markham/",
+    "status": 308,
+    "target": "/fr/villes/markham"
+  },
+  {
+    "path": "/fr/villes/mississauga/",
+    "status": 308,
+    "target": "/fr/villes/mississauga"
+  },
+  {
+    "path": "/fr/villes/moncton/",
+    "status": 308,
+    "target": "/fr/villes/moncton"
+  },
+  {
+    "path": "/fr/villes/montreal/",
+    "status": 308,
+    "target": "/fr/villes/montreal"
+  },
+  {
+    "path": "/fr/villes/nanaimo/",
+    "status": 308,
+    "target": "/fr/villes/nanaimo"
+  },
+  {
+    "path": "/fr/villes/oshawa/",
+    "status": 308,
+    "target": "/fr/villes/oshawa"
+  },
+  {
+    "path": "/fr/villes/ottawa/",
+    "status": 308,
+    "target": "/fr/villes/ottawa"
+  },
+  {
+    "path": "/fr/villes/quebec-city/",
+    "status": 308,
+    "target": "/fr/villes/quebec-city"
+  },
+  {
+    "path": "/fr/villes/red-deer/",
+    "status": 308,
+    "target": "/fr/villes/red-deer"
+  },
+  {
+    "path": "/fr/villes/regina/",
+    "status": 308,
+    "target": "/fr/villes/regina"
+  },
+  {
+    "path": "/fr/villes/richmond/",
+    "status": 308,
+    "target": "/fr/villes/richmond"
+  },
+  {
+    "path": "/fr/villes/saguenay/",
+    "status": 308,
+    "target": "/fr/villes/saguenay"
+  },
+  {
+    "path": "/fr/villes/saint-john/",
+    "status": 308,
+    "target": "/fr/villes/saint-john"
+  },
+  {
+    "path": "/fr/villes/saskatoon/",
+    "status": 308,
+    "target": "/fr/villes/saskatoon"
+  },
+  {
+    "path": "/fr/villes/sherbrooke/",
+    "status": 308,
+    "target": "/fr/villes/sherbrooke"
+  },
+  {
+    "path": "/fr/villes/st-johns/",
+    "status": 308,
+    "target": "/fr/villes/st-johns"
+  },
+  {
+    "path": "/fr/villes/sudbury/",
+    "status": 308,
+    "target": "/fr/villes/sudbury"
+  },
+  {
+    "path": "/fr/villes/surrey/",
+    "status": 308,
+    "target": "/fr/villes/surrey"
+  },
+  {
+    "path": "/fr/villes/thunder-bay/",
+    "status": 308,
+    "target": "/fr/villes/thunder-bay"
+  },
+  {
+    "path": "/fr/villes/toronto/",
+    "status": 308,
+    "target": "/fr/villes/toronto"
+  },
+  {
+    "path": "/fr/villes/trois-rivieres/",
+    "status": 308,
+    "target": "/fr/villes/trois-rivieres"
+  },
+  {
+    "path": "/fr/villes/vancouver/",
+    "status": 308,
+    "target": "/fr/villes/vancouver"
+  },
+  {
+    "path": "/fr/villes/vaughan/",
+    "status": 308,
+    "target": "/fr/villes/vaughan"
+  },
+  {
+    "path": "/fr/villes/victoria/",
+    "status": 308,
+    "target": "/fr/villes/victoria"
+  },
+  {
+    "path": "/fr/villes/whitehorse/",
+    "status": 308,
+    "target": "/fr/villes/whitehorse"
+  },
+  {
+    "path": "/fr/villes/windsor/",
+    "status": 308,
+    "target": "/fr/villes/windsor"
+  },
+  {
+    "path": "/fr/villes/winnipeg/",
+    "status": 308,
+    "target": "/fr/villes/winnipeg"
+  },
+  {
+    "path": "/fr/zones-desservies/",
+    "status": 308,
+    "target": "/fr/zones-desservies"
+  },
+  {
+    "path": "/guides/",
+    "status": 308,
+    "target": "/guides"
+  },
+  {
+    "path": "/guides/application-rates/",
+    "status": 308,
+    "target": "/guides/application-rates"
+  },
+  {
+    "path": "/guides/cacl2-vs-mgcl2/",
+    "status": 308,
+    "target": "/guides/cacl2-vs-mgcl2"
+  },
+  {
+    "path": "/guides/dust-control-howto/",
+    "status": 308,
+    "target": "/guides/dust-control-howto"
+  },
+  {
+    "path": "/guides/ice-melt-coverage/",
+    "status": 308,
+    "target": "/guides/ice-melt-coverage"
+  },
+  {
+    "path": "/guides/liquid-vs-flake/",
+    "status": 308,
+    "target": "/guides/liquid-vs-flake"
+  },
+  {
+    "path": "/guides/road-salt-vs-calcium/",
+    "status": 308,
+    "target": "/guides/road-salt-vs-calcium"
+  },
+  {
+    "path": "/guides/storage-handling/",
+    "status": 308,
+    "target": "/guides/storage-handling"
+  },
+  {
+    "path": "/guides/water-softener-salt-guide/",
+    "status": 308,
+    "target": "/guides/water-softener-salt-guide"
+  },
+  {
+    "path": "/industries/",
+    "status": 308,
+    "target": "/industries"
+  },
+  {
+    "path": "/industries/agriculture-food/",
+    "status": 308,
+    "target": "/industries/agriculture-food"
+  },
+  {
+    "path": "/industries/municipalities/",
+    "status": 308,
+    "target": "/industries/municipalities"
+  },
+  {
+    "path": "/industries/oil-gas/",
+    "status": 308,
+    "target": "/industries/oil-gas"
+  },
+  {
+    "path": "/industries/road-construction/",
+    "status": 308,
+    "target": "/industries/road-construction"
+  },
+  {
+    "path": "/industries/snow-ice-contractors/",
+    "status": 308,
+    "target": "/industries/snow-ice-contractors"
+  },
+  {
+    "path": "/industries/water-treatment-facilities/",
+    "status": 308,
+    "target": "/industries/water-treatment-facilities"
+  },
+  {
+    "path": "/privacy/",
+    "status": 308,
+    "target": "/privacy"
+  },
+  {
+    "path": "/products/",
+    "status": 308,
+    "target": "/products"
+  },
+  {
+    "path": "/products/calcium-chloride/",
+    "status": 308,
+    "target": "/products/calcium-chloride"
+  },
+  {
+    "path": "/products/ice-melt-blend/",
+    "status": 308,
+    "target": "/products/ice-melt-blend"
+  },
+  {
+    "path": "/products/magnesium-chloride/",
+    "status": 308,
+    "target": "/products/magnesium-chloride"
+  },
+  {
+    "path": "/products/potassium-chloride/",
+    "status": 308,
+    "target": "/products/potassium-chloride"
+  },
+  {
+    "path": "/products/rock-salt/",
+    "status": 308,
+    "target": "/products/rock-salt"
+  },
+  {
+    "path": "/products/sodium-chloride/",
+    "status": 308,
+    "target": "/products/sodium-chloride"
+  },
+  {
+    "path": "/request-a-quote/",
+    "status": 308,
+    "target": "/request-a-quote"
+  },
+  {
+    "path": "/service-areas/",
+    "status": 308,
+    "target": "/service-areas"
+  },
+  {
+    "path": "/terms/",
+    "status": 308,
+    "target": "/terms"
+  }
+]

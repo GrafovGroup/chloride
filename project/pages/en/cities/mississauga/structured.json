@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mississauga",
+        "item": "https://chloride.ca/cities/mississauga"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Mississauga",
+    "description": "Chloride.ca serves Mississauga with the mix a Ontario moderate winter calls for — volume salt, targeted CaCl₂ — plus year-round industrial and water-treatment chloride. Locally, Pearson-area logistics yards and the QEW drive heavy commercial-lot and warehouse de-icing.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Mississauga, Ontario"
+    },
+    "url": "https://chloride.ca/cities/mississauga"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Mississauga",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mississauga",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Mississauga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Mississauga and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Mississauga's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Mississauga, rock salt and NaCl usually fit best given the -10 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

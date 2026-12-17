@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Brampton",
+        "item": "https://chloride.ca/fr/villes/brampton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Brampton",
+    "description": "Pour Brampton (Ontario), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, le vaste parc d'entrepôts de distribution de Brampton fait du déglaçage de stationnements un compte à l'année.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Brampton, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/brampton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Brampton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Brampton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Brampton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Brampton et partout au Ontario, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Brampton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Brampton, nous recommandons généralement rock salt et NaCl — selon votre épandeur, votre entreposage et le froid local de -11 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

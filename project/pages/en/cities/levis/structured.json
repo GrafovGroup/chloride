@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Lévis",
+        "item": "https://chloride.ca/cities/levis"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Lévis",
+    "description": "Chloride.ca supplies Lévis and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Lévis's south-shore position across from Québec City shares the region's −17 °C cold and long season.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Lévis, Quebec"
+    },
+    "url": "https://chloride.ca/cities/levis"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Lévis",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lévis",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Lévis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Lévis and throughout Quebec, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Lévis's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Lévis, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -17 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

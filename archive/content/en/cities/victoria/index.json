@@ -1,0 +1,1109 @@
+{
+  "url": "https://chloride.ca/cities/victoria",
+  "path": "/cities/victoria",
+  "language": "en-CA",
+  "kind": "City",
+  "source": "site/cities/victoria/index.html",
+  "sha256": "6da09b56aa256471887281136d5582fa5b66e25e45bedf6720f3d7f0a3b68673",
+  "title": "Chloride Supplier in Victoria, BC | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Bulk, liquid and bagged chloride delivery to Victoria, British Columbia — de-icing salt, calcium and magnesium chloride, dust control and water treatment."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Chloride Supplier in Victoria, BC"
+    },
+    {
+      "property": "og:description",
+      "content": "Bulk, liquid and bagged chloride delivery to Victoria, British Columbia — de-icing salt, calcium and magnesium chloride, dust control and water treatment."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/cities/victoria"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Chloride Supplier in Victoria, BC"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Bulk, liquid and bagged chloride delivery to Victoria, British Columbia — de-icing salt, calcium and magnesium chloride, dust control and water treatment."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/cities/victoria"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/cities/victoria"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/villes/victoria"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/cities/victoria"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cities",
+          "item": "https://chloride.ca/cities"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Victoria",
+          "item": "https://chloride.ca/cities/victoria"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Chloride supply in Victoria",
+      "description": "Ice is occasional in Victoria, so Chloride.ca keeps buyers ready with small-format salt and low-corrosion product, while supplying water-treatment and industrial chloride to British Columbia all year. Locally, Victoria's near-frost-free winters make de-icing a rare-event purchase and water-treatment chloride the steadier need.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Victoria, British Columbia"
+      },
+      "url": "https://chloride.ca/cities/victoria"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Place",
+      "name": "Victoria",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Victoria",
+        "addressCountry": "CA"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you deliver chloride to Victoria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Chloride ships to Victoria and across British Columbia in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which chloride is best for Victoria's winters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Victoria's 2 °C winters generally point to rock salt and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Chloride Supplier in Victoria, British Columbia"
+    },
+    {
+      "tag": "h2",
+      "text": "De-icing through a Victoria winter"
+    },
+    {
+      "tag": "h2",
+      "text": "The Victoria order book"
+    },
+    {
+      "tag": "h2",
+      "text": "Recommended products"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Need a quote on bulk or bagged chloride?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Cities"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Victoria"
+        },
+        {
+          "tag": "h1",
+          "text": "Chloride Supplier in Victoria, British Columbia"
+        },
+        {
+          "tag": "p",
+          "text": "Ice is occasional in Victoria, so Chloride.ca keeps buyers ready with small-format salt and low-corrosion product, while supplying water-treatment and industrial chloride to British Columbia all year. Locally, Victoria's near-frost-free winters make de-icing a rare-event purchase and water-treatment chloride the steadier need."
+        },
+        {
+          "tag": "a",
+          "text": "Get a quote"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "De-icing through a Victoria winter"
+        },
+        {
+          "tag": "p",
+          "text": "Because Victoria stays close to 2 °C, ice is occasional rather than constant, and a modest stock of ice melt and low-corrosion grades covers the year."
+        },
+        {
+          "tag": "h2",
+          "text": "The Victoria order book"
+        },
+        {
+          "tag": "p",
+          "text": "For a community of about 92,000, near the water, Victoria programs favour corrosion-aware chloride and dry storage, since marine air keeps everything damp. Every load ships with a current SDS and certificate of analysis, with delivery to Victoria and the surrounding region."
+        },
+        {
+          "tag": "h2",
+          "text": "Recommended products"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Rock Salt (Road Salt)"
+        },
+        {
+          "tag": "span",
+          "text": "MgCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Magnesium Chloride"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂ + NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Ice Melt Blend"
+        },
+        {
+          "tag": "a",
+          "text": "De-Icing & Ice Melt"
+        },
+        {
+          "tag": "a",
+          "text": "Water Treatment"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently asked questions"
+        },
+        {
+          "tag": "button",
+          "text": "Do you deliver chloride to Victoria? –"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Chloride ships to Victoria and across British Columbia in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        },
+        {
+          "tag": "button",
+          "text": "Which chloride is best for Victoria's winters? +"
+        },
+        {
+          "tag": "p",
+          "text": "Victoria's 2 °C winters generally point to rock salt and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+        },
+        {
+          "tag": "div",
+          "text": "British Columbia"
+        },
+        {
+          "tag": "a",
+          "text": "Vancouver"
+        },
+        {
+          "tag": "a",
+          "text": "Surrey"
+        },
+        {
+          "tag": "a",
+          "text": "Burnaby"
+        },
+        {
+          "tag": "a",
+          "text": "Richmond"
+        },
+        {
+          "tag": "a",
+          "text": "Kelowna"
+        },
+        {
+          "tag": "a",
+          "text": "Abbotsford"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Need a quote on bulk or bagged chloride?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the product, volume and delivery point. Most quotes go out the same business day."
+        },
+        {
+          "tag": "a",
+          "text": "Request a Quote"
+        },
+        {
+          "tag": "a",
+          "text": "Call 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Do you deliver chloride to Victoria?",
+      "answer": "Yes. Chloride ships to Victoria and across British Columbia in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs.",
+      "expanded": true
+    },
+    {
+      "question": "Which chloride is best for Victoria's winters?",
+      "answer": "Victoria's 2 °C winters generally point to rock salt and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-0",
+        "id": "_R_5dbsnpfeivb_-btn-0"
+      },
+      "label": "Do you deliver chloride to Victoria? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-1",
+        "id": "_R_5dbsnpfeivb_-btn-1"
+      },
+      "label": "Which chloride is best for Victoria's winters? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/cities/victoria.webp",
+      "attributes": {
+        "alt": "Chloride supply and winter de-icing in Victoria, British Columbia, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fvictoria.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/villes/victoria"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/villes/victoria"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Get a quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Rock Salt (Road Salt)",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "MgCl₂ Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ + NaCl Ice Melt Blend",
+      "attributes": {
+        "href": "/products/ice-melt-blend"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "De-Icing & Ice Melt",
+      "attributes": {
+        "href": "/applications/de-icing"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Water Treatment",
+      "attributes": {
+        "href": "/applications/water-treatment"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Vancouver",
+      "attributes": {
+        "href": "/cities/vancouver"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Surrey",
+      "attributes": {
+        "href": "/cities/surrey"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Burnaby",
+      "attributes": {
+        "href": "/cities/burnaby"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Richmond",
+      "attributes": {
+        "href": "/cities/richmond"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Kelowna",
+      "attributes": {
+        "href": "/cities/kelowna"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Abbotsford",
+      "attributes": {
+        "href": "/cities/abbotsford"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Call 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_5dbsnpfeivb_-btn-0",
+    "_R_5dbsnpfeivb_-panel-0",
+    "_R_5dbsnpfeivb_-btn-1",
+    "_R_5dbsnpfeivb_-panel-1"
+  ],
+  "highlights": [
+    "2 °C",
+    "92,000,"
+  ]
+}

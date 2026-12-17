@@ -1,0 +1,92 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Chloride.ca",
+    "url": "https://chloride.ca",
+    "description": "Canada-wide B2B supplier of bulk and bagged chloride products for de-icing, dust control and water treatment.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "telephone": "+1-833-402-4567"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Chloride.ca",
+    "url": "https://chloride.ca",
+    "inLanguage": [
+      "en-CA",
+      "fr-CA"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride chemical supply",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "description": "Supply of calcium, magnesium, sodium and potassium chloride for de-icing, dust control and water treatment — bulk, liquid, tote and bagged."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What chloride products does Chloride.ca supply?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We supply four core chlorides — calcium for deep cold, magnesium for lower corrosion, sodium (rock salt) for volume and potassium for treatment work — plus blended ice-melt — in bulk, liquid brine, tote and bagged formats for de-icing, dust control, water treatment and industrial use across Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you deliver across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride.ca is a Canada-wide supplier serving all ten provinces and the territories. We ship bulk and bagged chloride on contract or on demand, with same-day quote turnaround and delivery coordinated to your site."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I buy chloride in bulk and bagged?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. We supply bulk truckloads and liquid brine for high-volume operations such as municipalities and contractors, and palletized bagged product for facilities that need smaller, handled quantities. Quantity and format are set per quote."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between calcium chloride and rock salt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rock salt (sodium chloride) is the economical choice for everyday de-icing down to about -7 °C. Calcium chloride works in much colder temperatures, releases heat as it dissolves and acts faster, which makes it the choice for deep freezes and priority surfaces."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you provide SDS and certificates of analysis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every order ships with a current Safety Data Sheet, and a certificate of analysis is available on request for grades where purity matters — including food-grade, water-treatment and industrial applications."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get a price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pricing is by quote because it depends on product, grade, format, volume and delivery location. Submit a quote request with your requirements and we return a same-day quote."
+        }
+      }
+    ]
+  }
+]

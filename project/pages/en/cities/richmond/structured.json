@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Richmond",
+        "item": "https://chloride.ca/cities/richmond"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Richmond",
+    "description": "Chloride.ca matches Richmond's light winter with right-sized supply — bagged de-icer for the odd freeze, and steady industrial and water-treatment grades through the year in British Columbia. Locally, Richmond's low, dyke-protected terrain and port logistics favour low-corrosion grades for occasional ice.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Richmond, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/richmond"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Richmond",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Richmond",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Richmond?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Richmond and the rest of British Columbia are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Richmond's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Richmond, rock salt and MgCl₂ usually fit best given the 1 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

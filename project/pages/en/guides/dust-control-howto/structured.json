@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Apply Dust Control",
+        "item": "https://chloride.ca/guides/dust-control-howto"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Apply Dust Control",
+    "description": "Calcium and magnesium chloride control dust on gravel roads by doing something water cannot: they pull moisture from the air and hold it in the road surface, keeping the fine particles bound together instead of blowing away. Done right, one well-timed treatment can hold a road through most of the dry season. Done wrong — too late, too dry, or on an ungraded surface — it washes away its value. Calcium and magnesium chloride are the two grades used for this, and both work by holding moisture in the road surface rather than evaporating like water; the steps below cover preparation, timing, rate and upkeep so a single treatment carries a gravel road through the dry months.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/dust-control-howto"
+  }
+]

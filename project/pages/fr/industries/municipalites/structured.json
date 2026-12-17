@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Municipalités",
+        "item": "https://chloride.ca/fr/industries/municipalites"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Municipalités",
+    "description": "Les services de travaux publics et autorités routières choisissent Chloride.ca pour dégager autoroutes, artères et trottoirs de façon sécuritaire et économique. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/municipalites"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les municipalités ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les municipalités partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux municipalités ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le sel de voirie en vrac aux dômes municipaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous expédions des chargements en vrac pneumatique et à fond mouvant de sel gemme et de chlorure de sodium directement aux dômes et cours, plus de la saumure de chlorure de calcium pour l'antigivrage, sur contrat saisonnier avec réapprovisionnement prioritaire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment gardez-vous les budgets de déglaçage prévisibles ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le prix contractuel par volume verrouille votre tarif à la tonne avant l'hiver, donc le budget tient même lors d'une année rude, et un programme en couches sel-plus-calcium adapte le produit à la température pour éviter de trop dépenser."
+        }
+      }
+    ]
+  }
+]

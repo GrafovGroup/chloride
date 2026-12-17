@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Whitehorse",
+        "item": "https://chloride.ca/fr/villes/whitehorse"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Whitehorse",
+    "description": "Le grand froid définit l'hiver ici; Chloride.ca bâtit l'approvisionnement de Whitehorse autour des grades CaCl₂ rapides pour les jours à -22 °C, avec sel économique et formats ensachés au Yukon. Localement, le corridor de la route de l'Alaska et un hiver d'octobre à avril font que l'approvisionnement de Whitehorse repose sur des stocks tenus dans le territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Whitehorse, Yukon"
+    },
+    "url": "https://chloride.ca/fr/villes/whitehorse"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Whitehorse",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Whitehorse",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Whitehorse ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le chlorure est livré à Whitehorse et partout au Yukon en vrac, liquide, en bac et ensaché, sur contrat saisonnier pour les gros volumes ou à la demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Whitehorse ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les hivers à -22 °C de Whitehorse orientent généralement vers CaCl₂ et MgCl₂ — et nous adaptons grade, format et livraison à votre façon d'épandre et d'entreposer."
+        }
+      }
+    ]
+  }
+]

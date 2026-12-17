@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Red Deer",
+        "item": "https://chloride.ca/cities/red-deer"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Red Deer",
+    "description": "Winter supply for Red Deer is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Alberta. Locally, midway on the QEII between Calgary and Edmonton, Red Deer runs a prairie-cold winter and summer dust-control season.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Red Deer, Alberta"
+    },
+    "url": "https://chloride.ca/cities/red-deer"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Red Deer",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Red Deer",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Red Deer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Red Deer and throughout Alberta, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Red Deer's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Red Deer, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -18 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

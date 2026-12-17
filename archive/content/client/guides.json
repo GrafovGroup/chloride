@@ -1,0 +1,578 @@
+[
+  {
+    "slug": "cacl2-vs-mgcl2",
+    "titleEn": "Calcium vs Magnesium Chloride",
+    "titleFr": "Chlorure de calcium ou de magnésium",
+    "blurbEn": "Which de-icer wins on speed, temperature and corrosion.",
+    "blurbFr": "Quel déglaçant l'emporte sur la vitesse, la température et la corrosion.",
+    "paths": {
+      "en": "/guides/cacl2-vs-mgcl2",
+      "fr": "/fr/guides/cacl2-vs-mgcl2"
+    },
+    "image": {
+      "src": "/images/guides/cacl2-vs-mgcl2.webp",
+      "altEn": "Calcium and magnesium chloride de-icer comparison, Canada",
+      "altFr": "Comparaison des déglaçants chlorure de calcium et de magnésium, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "magnesium-chloride"
+      ],
+      "en": {
+        "intro": "Calcium chloride and magnesium chloride are the two premium chloride de-icers, and buyers comparing them are usually weighing the deepest-cold performance of one against the gentler, lower-corrosion profile of the other. Both melt ice far better than rock salt once temperatures drop, but they differ on working temperature, melt speed, corrosivity and cost — and the right pick depends on how cold your sites get and what you are trying to protect.",
+        "s": [
+          [
+            "Working temperature",
+            "Working temperature is the first thing to check when you compare calcium chloride and magnesium chloride. Calcium chloride stays effective to about −32 °C, while magnesium chloride works to roughly −15 °C before it slows down. For the deepest cold — prairie and northern winters that routinely fall below −20 °C — calcium chloride is the clear choice, because it keeps pulling ice apart at temperatures where most other de-icers, including rock salt, have stopped working entirely. In milder regions, either grade covers the typical season."
+          ],
+          [
+            "Melt speed and heat",
+            "CaCl₂ dissolves exothermically, meaning it releases heat as it goes into solution and starts melting ice almost on contact. That fast, heat-driven action is why crews reach for CaCl₂ ice melt on priority surfaces and during active storms, when waiting for a slower product is not an option. The magnesium grade melts more gently and steadily, which can be an advantage on surfaces you do not want to thermally shock, or where a slower, longer-lasting brine is preferred. Both can be applied as flake, pellet or liquid."
+          ],
+          [
+            "Corrosion and surroundings",
+            "Magnesium chloride is generally less corrosive than CaCl₂ and gentler on vegetation, soil and concrete, which makes it a common choice near landscaping, on newer concrete and on sensitive sites such as parking structures and pedestrian areas. CaCl₂ is still widely used in those settings, but where corrosion to rebar, equipment or roadside planting is the primary concern, the magnesium grade is the safer default. Either way, sweeping up excess product after the melt protects surfaces and reduces runoff."
+          ],
+          [
+            "Cost and supply",
+            "Magnesium chloride typically costs more per tonne than CaCl₂, and both cost more than rock salt — so the economics usually favour using the premium chlorides where their performance actually pays off, rather than across every open lane. Buying on seasonal contract volume keeps the per-tonne price predictable and guarantees supply through the storms when spot product is hardest to find. Chloride.ca supplies both CaCl₂ and magnesium chloride in flake, pellet and liquid brine, nationwide, under a single account."
+          ],
+          [
+            "How operations combine them",
+            "In practice most winter programs do not choose one chloride forever — they layer both. A CaCl₂ base handles deep cold and fast melt on roads and priority surfaces, and crews reach for the magnesium grade where corrosion, concrete or roadside planting is a concern. Because both ship in flake, pellet and liquid brine under one contract, operations can match the chemistry to each route and each surface without juggling suppliers. If you are not sure which split fits your sites, our team will recommend a grade and format based on your local low temperatures and the surfaces you maintain."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Le chlorure de calcium et le chlorure de magnésium sont les deux déglaçants de chlorure haut de gamme, et ceux qui les comparent pèsent généralement la performance par grand froid de l'un contre le profil plus doux et moins corrosif de l'autre. Tous deux font fondre la glace bien mieux que le sel gemme une fois le froid installé, mais ils diffèrent sur la température d'efficacité, la vitesse de fonte, la corrosivité et le coût — et le bon choix dépend du froid de vos sites et de ce que vous cherchez à protéger.",
+        "s": [
+          [
+            "Température d'efficacité",
+            "La température d'efficacité est le premier critère pour comparer le chlorure de calcium et le chlorure de magnésium. Le chlorure de calcium reste efficace jusqu'à environ −32 °C, tandis que le chlorure de magnésium agit jusqu'à environ −15 °C avant de ralentir. Pour le grand froid — les hivers des Prairies et du Nord qui descendent régulièrement sous −20 °C — le chlorure de calcium s'impose, car il continue de briser la glace là où la plupart des autres déglaçants, dont le sel gemme, ont cessé d'agir. En région plus douce, les deux grades couvrent la saison typique."
+          ],
+          [
+            "Vitesse de fonte et chaleur",
+            "Le chlorure de calcium se dissout de façon exothermique : il libère de la chaleur en se dissolvant et commence à fondre la glace presque au contact. Cette action rapide et chauffante explique pourquoi les équipes choisissent le chlorure de calcium sur les surfaces prioritaires et pendant les tempêtes actives. Le grade de magnésium fond plus doucement et régulièrement, un avantage sur les surfaces qu'on ne veut pas choquer thermiquement ou quand une saumure plus durable est préférée. Les deux s'appliquent en flocons, granules ou liquide."
+          ],
+          [
+            "Corrosion et environnement",
+            "Le chlorure de magnésium est généralement moins corrosif que le chlorure de calcium et plus doux pour la végétation, le sol et le béton, ce qui en fait un choix courant près des aménagements paysagers, sur le béton neuf et sur les sites sensibles comme les stationnements étagés et les aires piétonnes. Le chlorure de calcium y reste utilisé, mais là où la corrosion de l'armature, de l'équipement ou des plantations bordières est la préoccupation première, le grade de magnésium est le choix plus sûr. Dans tous les cas, balayer l'excédent après la fonte protège les surfaces."
+          ],
+          [
+            "Coût et approvisionnement",
+            "Le chlorure de magnésium coûte généralement plus cher à la tonne que le chlorure de calcium, et les deux coûtent plus que le sel gemme — l'économie favorise donc l'emploi des chlorures haut de gamme là où leur performance se justifie, plutôt que sur chaque voie. L'achat sur contrat saisonnier garde le prix à la tonne prévisible et garantit l'approvisionnement pendant les tempêtes. Chloride.ca fournit le chlorure de calcium et de magnésium en flocons, granules et saumure liquide, partout au Canada, sous un seul compte."
+          ],
+          [
+            "Comment les combiner",
+            "En pratique, la plupart des programmes hivernaux ne choisissent pas un seul chlorure — ils superposent les deux. Une base de chlorure de calcium gère le grand froid et la fonte rapide sur les routes et surfaces prioritaires, et les équipes réservent le grade de magnésium là où la corrosion, le béton ou les plantations bordières posent problème. Comme les deux sont livrés en flocons, granules et saumure liquide sous un seul contrat, on adapte la chimie à chaque route sans jongler avec les fournisseurs. En cas de doute, notre équipe recommande grade et format selon vos températures locales et vos surfaces."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ice-melt-coverage",
+    "titleEn": "Ice Melt Coverage Rates",
+    "titleFr": "Taux de couverture des fondants",
+    "blurbEn": "How much product per square metre — and why over-applying wastes money.",
+    "blurbFr": "Combien de produit par mètre carré — et pourquoi le surdosage gaspille.",
+    "paths": {
+      "en": "/guides/ice-melt-coverage",
+      "fr": "/fr/guides/couverture-deglacant"
+    },
+    "image": {
+      "src": "/images/guides/ice-melt-coverage.webp",
+      "altEn": "Ice melt spread on a winter surface, Canada",
+      "altFr": "Fondant épandu sur une surface hivernale, Canada"
+    },
+    "copy": {
+      "prods": [
+        "ice-melt-blend",
+        "calcium-chloride"
+      ],
+      "en": {
+        "intro": "Coverage rate is where most ice-melt budgets quietly leak: operators reach for a heavy hand, and the extra product does not melt faster — it over-dilutes, refreezes and scatters off the surface. How far a bag or tonne actually goes depends on the product, the temperature and the condition of the ice you are treating, and getting the rate right cuts both cost and surface damage. The figures below are starting points for CaCl₂, rock salt and blended ice melt; the right number for your site depends on how cold it gets, how much traffic packs the ice, and whether you are maintaining a clear surface or recovering a frozen one.",
+        "s": [
+          [
+            "Typical spread rates",
+            "As a starting reference, CaCl₂ ice melt covers roughly 20–35 g/m² for routine maintenance, rising for bonded or packed ice and for the coldest days. Rock salt needs noticeably more product per square metre to do the same job and works only in a narrower, warmer temperature band. Liquid and brine are measured in litres per square metre rather than grams, but the principle is the same — match the dose to the ice, not to the worst storm of the year."
+          ],
+          [
+            "Why less is often more",
+            "A thin, even spread melts faster than a heavy pile. Piled product over-dilutes the meltwater, which then refreezes once the concentration drops, and loose granules bounce and scatter off the pavement before they ever activate. Pre-wetting solids with brine keeps them on the surface and starts the melt sooner, so you use less material for the same result. Calibrating your spreader once at the start of the season pays for itself in product saved."
+          ],
+          [
+            "Temperature changes the math",
+            "The colder it gets, the more product any de-icer needs to keep working, and the faster a low-temperature grade earns its place. Above −7 °C a light rate of plain salt clears most events; as the mercury drops toward −15 °C and below, shifting to CaCl₂ at a measured rate melts more ice per kilogram than piling on salt that has already lost most of its punch."
+          ],
+          [
+            "Plan the season, not the storm",
+            "Estimating annual volume from realistic per-event rates — rather than from your heaviest day — keeps storage sized correctly and avoids both shortfalls and a yard full of caking product in spring. Chloride.ca supplies CaCl₂, blended ice melt and plain salt in bulk, tote and bagged formats on seasonal contract, so coverage planning and resupply stay on one account."
+          ],
+          [
+            "Matching product to your spreader",
+            "Coverage numbers only hold if your spreader actually delivers them, so calibrate it to the product you are using — CaCl₂ flake, blended ice melt and plain salt all flow differently, and a setting dialled in for salt will over-apply a denser calcium grade. Check the spread pattern for even left-to-right distribution rather than a heavy centre stripe, and re-check after any change in product or humidity. A few minutes of calibration at the start of the season turns a coverage-rate target on paper into real, repeatable application on the ground, and it is the single cheapest way to stop wasting de-icer."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Le taux de couverture est là où la plupart des budgets de fondant fuient discrètement : on épand généreusement, et le surplus ne fait pas fondre plus vite — il dilue trop, regèle et se disperse hors de la surface. La distance que parcourt réellement un sac ou une tonne dépend du produit, de la température et de l'état de la glace traitée, et bien doser réduit à la fois le coût et les dommages aux surfaces. Les valeurs ci-dessous sont des points de départ pour le chlorure de calcium, le sel gemme et le fondant mélangé; le bon chiffre pour votre site dépend du froid, du trafic qui compacte la glace, et du fait que vous mainteniez une surface dégagée ou récupériez une surface gelée.",
+        "s": [
+          [
+            "Taux d'épandage typiques",
+            "Comme référence de départ, le chlorure de calcium couvre environ 20–35 g/m² en entretien courant, davantage pour la glace adhérée ou compactée et pour les jours les plus froids. Le sel gemme exige nettement plus de produit au mètre carré pour le même résultat et n'agit que dans une plage plus étroite et plus chaude. Le liquide et la saumure se mesurent en litres par mètre carré plutôt qu'en grammes, mais le principe demeure : adaptez la dose à la glace, pas à la pire tempête de l'année."
+          ],
+          [
+            "Pourquoi moins, c'est souvent mieux",
+            "Un épandage mince et uniforme fond plus vite qu'un tas épais. Le produit en tas dilue trop l'eau de fonte, qui regèle une fois la concentration tombée, et les granules en vrac rebondissent et se dispersent avant même de s'activer. Le prémouillage des solides à la saumure les garde en place et amorce la fonte plus tôt, donc on emploie moins de matière pour le même résultat. Calibrer l'épandeur en début de saison se rentabilise vite."
+          ],
+          [
+            "La température change le calcul",
+            "Plus il fait froid, plus tout déglaçant a besoin de produit pour continuer d'agir, et plus vite un grade basse température justifie sa place. Au-dessus de −7 °C, un faible taux de sel gemme suffit à la plupart des épisodes; à mesure qu'on approche −15 °C et moins, passer au chlorure de calcium à dose mesurée fait fondre plus de glace par kilogramme que d'empiler un sel qui a déjà perdu l'essentiel de son effet."
+          ],
+          [
+            "Planifier la saison, pas la tempête",
+            "Estimer le volume annuel à partir de taux réalistes par épisode — plutôt que de votre journée la plus lourde — garde l'entreposage bien dimensionné et évite à la fois les ruptures et un dépôt plein de produit pris en masse au printemps. Chloride.ca fournit chlorure de calcium, fondant mélangé et sel gemme en vrac, en tote et ensaché sur contrat saisonnier."
+          ],
+          [
+            "Adapter le produit à l'épandeur",
+            "Les taux de couverture ne tiennent que si l'épandeur les livre vraiment : calibrez-le selon le produit utilisé — flocons de chlorure de calcium, fondant mélangé et sel gemme s'écoulent différemment, et un réglage ajusté pour le sel surdosera un grade de calcium plus dense. Vérifiez la répartition gauche-droite plutôt qu'une bande centrale épaisse, et recontrôlez après tout changement de produit ou d'humidité. Quelques minutes de calibration en début de saison transforment un taux de couverture sur papier en application réelle et reproductible, et c'est la façon la moins chère d'arrêter de gaspiller du déglaçant."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "liquid-vs-flake",
+    "titleEn": "Liquid vs Flake De-Icer",
+    "titleFr": "Déglaçant liquide ou en flocons",
+    "blurbEn": "When to pre-wet with brine and when to spread solids.",
+    "blurbFr": "Quand prémouiller à la saumure et quand épandre du solide.",
+    "paths": {
+      "en": "/guides/liquid-vs-flake",
+      "fr": "/fr/guides/liquide-vs-flocons"
+    },
+    "image": {
+      "src": "/images/guides/liquid-vs-flake.webp",
+      "altEn": "Liquid chloride brine versus solid flake de-icer, Canada",
+      "altFr": "Saumure de chlorure liquide ou déglaçant solide en flocons, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "sodium-chloride"
+      ],
+      "en": {
+        "intro": "Liquid brine and solid flake are not competitors so much as two tools for two different moments. The deciding question is timing: are you trying to stop ice from bonding to the pavement before a storm (anti-icing), or melt ice and snow that is already down (de-icing)? Get that distinction right and the choice between liquid and flake chloride mostly makes itself. Most operations end up using both — brine to prevent ice from bonding and flake to melt what is already down — so the practical decision is less about which to buy and more about the ratio between them for your routes and equipment.",
+        "s": [
+          [
+            "Liquid / brine for prevention",
+            "Liquid calcium or magnesium chloride brine is the anti-icing tool. Applied to dry pavement before a storm, it leaves a film that stops snow and ice from bonding, so the eventual cleanup is faster and uses less material. Brine also shines for pre-wetting solids at the spreader: a quick spray makes granules stick to the road instead of bouncing into the gutter, and kick-starts the melt the moment they land. It spreads evenly, covers predictably and avoids the scatter loss that plagues dry product."
+          ],
+          [
+            "Flake / solid for response",
+            "Once ice is already bonded to the surface, solid flake and pellet are the better answer. They carry far more melting capacity per load than liquid, so a single application breaks through packed ice that brine alone would only glaze. Solids are also easier to stockpile in volume and apply with standard spreaders, which matters for large lots and long routes."
+          ],
+          [
+            "Most programs run both",
+            "In practice the strongest winter programs are not liquid-or-flake — they are liquid-and-flake. Brine goes down ahead of the storm and pre-wets the solids; flake and pellet handle the heavy melting once accumulation is on the ground. Running both off one supplier keeps the chemistry consistent and the resupply simple."
+          ],
+          [
+            "Equipment and storage notes",
+            "Liquid needs tanks, pumps and protection from freezing; solids need a dry, covered store to stay free-flowing. Neither is difficult, but the two formats have different handling realities worth planning for before the season. Chloride.ca supplies both liquid brine and solid flake, pellet and bagged chloride nationwide, so you can dial the liquid-to-solid ratio to your routes without changing accounts."
+          ],
+          [
+            "Choosing for your site type",
+            "Site type often settles the liquid-versus-flake question faster than chemistry does. High-traffic roads and large commercial lots usually justify a brine system for anti-icing plus solids for response, because the labour and material savings scale with the area. Smaller properties, sidewalks and single entrances rarely warrant liquid equipment — a quality flake or pellet, hand-spread thinly, is simpler and just as effective. Municipalities and contractors with mixed portfolios get the most value from running both formats and assigning each to the routes where it pays, which is exactly the kind of split a single chloride supplier can support without complicating your ordering. Our team can help you set that liquid-to-solid ratio based on your route mix, climate and equipment so you are not over-investing in either format."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "La saumure liquide et les flocons solides sont moins des concurrents que deux outils pour deux moments différents. La question décisive est le moment : cherchez-vous à empêcher la glace d'adhérer au pavé avant une tempête (antigivrage) ou à faire fondre la glace et la neige déjà au sol (déglaçage)? Bien saisir cette distinction et le choix entre chlorure liquide et en flocons se fait presque tout seul. La plupart des opérations finissent par utiliser les deux — la saumure pour empêcher la glace d'adhérer et les flocons pour fondre ce qui est déjà au sol — si bien que la vraie décision porte moins sur lequel acheter que sur le ratio entre les deux pour vos routes et votre équipement.",
+        "s": [
+          [
+            "Liquide / saumure pour la prévention",
+            "La saumure de chlorure de calcium ou de magnésium est l'outil d'antigivrage. Appliquée sur un pavé sec avant une tempête, elle laisse un film qui empêche la neige et la glace d'adhérer, ce qui rend le nettoyage plus rapide et moins gourmand en matière. La saumure excelle aussi pour prémouiller les solides à l'épandeur : une pulvérisation rapide fait coller les granules à la route au lieu de rebondir, et amorce la fonte dès l'atterrissage. Elle s'applique uniformément et évite les pertes par dispersion."
+          ],
+          [
+            "Flocons / solide pour la réponse",
+            "Une fois la glace adhérée à la surface, les flocons et granules solides sont la meilleure réponse. Ils offrent bien plus de capacité de fonte par chargement que le liquide, si bien qu'une seule application perce la glace compactée que la saumure ne ferait que glacer. Les solides se stockent aussi plus facilement en volume et s'appliquent avec des épandeurs standards."
+          ],
+          [
+            "La plupart des programmes utilisent les deux",
+            "En pratique, les meilleurs programmes hivernaux ne sont pas liquide-ou-flocons — ils sont liquide-et-flocons. La saumure descend avant la tempête et prémouille les solides; flocons et granules gèrent la fonte lourde une fois l'accumulation au sol. Utiliser les deux chez un seul fournisseur garde la chimie cohérente et le réapprovisionnement simple."
+          ],
+          [
+            "Notes d'équipement et d'entreposage",
+            "Le liquide exige des réservoirs, des pompes et une protection contre le gel; les solides exigent un entrepôt sec et couvert pour rester fluides. Rien de difficile, mais les deux formats ont des réalités de manutention différentes à planifier avant la saison. Chloride.ca fournit saumure liquide et chlorure solide en flocons, granules et ensaché partout au Canada."
+          ],
+          [
+            "Choisir selon le type de site",
+            "Le type de site tranche souvent la question liquide-ou-flocons plus vite que la chimie. Les routes à fort trafic et les grands stationnements commerciaux justifient généralement un système de saumure pour l'antigivrage et des solides pour la réponse, car les économies de main-d'œuvre et de matière augmentent avec la surface. Les petites propriétés, trottoirs et entrées uniques exigent rarement de l'équipement liquide — un bon flocon ou granule épandu mince suffit. Les municipalités et entrepreneurs aux portefeuilles mixtes tirent le meilleur en exploitant les deux formats et en assignant chacun aux routes où il se rentabilise, exactement le genre de répartition qu'un seul fournisseur de chlorure peut soutenir sans compliquer vos commandes."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "dust-control-howto",
+    "titleEn": "How to Apply Dust Control",
+    "titleFr": "Comment appliquer l'abat-poussière",
+    "blurbEn": "Rates, timing and method for gravel-road chloride treatment.",
+    "blurbFr": "Taux, moment et méthode pour le traitement des routes de gravier.",
+    "paths": {
+      "en": "/guides/dust-control-howto",
+      "fr": "/fr/guides/guide-abat-poussiere"
+    },
+    "image": {
+      "src": "/images/guides/dust-control-howto.webp",
+      "altEn": "Applying magnesium chloride for dust control, Canada",
+      "altFr": "Application de chlorure de magnésium pour l’abat-poussière, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "magnesium-chloride"
+      ],
+      "en": {
+        "intro": "Calcium and magnesium chloride control dust on gravel roads by doing something water cannot: they pull moisture from the air and hold it in the road surface, keeping the fine particles bound together instead of blowing away. Done right, one well-timed treatment can hold a road through most of the dry season. Done wrong — too late, too dry, or on an ungraded surface — it washes away its value. Calcium and magnesium chloride are the two grades used for this, and both work by holding moisture in the road surface rather than evaporating like water; the steps below cover preparation, timing, rate and upkeep so a single treatment carries a gravel road through the dry months.",
+        "s": [
+          [
+            "Prep and timing",
+            "Timing is everything with dust control. Grade and lightly compact the road first, then apply when the surface is damp but not saturated — typically late spring, before the season's fines have been lost to traffic and wind. Applying to a dry, dusty, ungraded road wastes product, because there is nothing left for the chloride to bind. The goal is to lock in the surface while the fines are still there."
+          ],
+          [
+            "Application rate and method",
+            "Liquid calcium or magnesium chloride is applied at roughly 1–2 L/m² over a season; flake at about 0.5–1 kg/m² worked into the damp surface. Apply evenly with a calibrated distributor or spreader rather than in heavy bands, and let it penetrate before reopening the road to full traffic. An even, moderate application outperforms a heavy one that pools and runs off."
+          ],
+          [
+            "Reapplication and maintenance",
+            "A heavy wet-dry cycle, washboarding or intense traffic may call for a lighter mid-season touch-up rather than a full re-treatment — it is cheaper to top up a road that is still holding than to rebuild one that has dried out and ravelled. Light grading between treatments helps the chloride keep working."
+          ],
+          [
+            "Why it pays off",
+            "Beyond the obvious dust reduction, a chloride-treated gravel road sheds less material, needs less frequent grading and stays more comfortable and safer to drive. For rural municipalities and contractors that maintain kilometres of gravel, the season-long savings in grading and lost aggregate usually outweigh the product cost. Chloride.ca supplies dust-control calcium and magnesium chloride in bulk liquid and flake across Canada."
+          ],
+          [
+            "Common mistakes to avoid",
+            "Most dust-control disappointments trace back to a handful of avoidable errors. Applying to a dry, ungraded road wastes product because there are no fines left to bind; applying too late in the season means the road has already lost its surface material to traffic and wind. Over-applying liquid so it pools and runs off does nothing but cost money, while under-applying leaves bare patches that ravel first. Skipping the light mid-season touch-up on a heavy-traffic road lets a treatment that was holding fine deteriorate into a full re-treatment. Get the timing, grading and rate right and a single chloride application does the work of repeated grading, and the road stays safer and more comfortable to drive between treatments."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Le chlorure de calcium et de magnésium maîtrise la poussière des routes de gravier en faisant ce que l'eau ne peut pas : il capte l'humidité de l'air et la retient dans la surface, gardant les fines liées au lieu de s'envoler. Bien fait, un seul traitement bien synchronisé peut tenir une route une bonne partie de la saison sèche. Mal fait — trop tard, trop sec ou sur une surface non nivelée — il perd sa valeur au premier lessivage. Le chlorure de calcium et de magnésium sont les deux grades utilisés, et tous deux agissent en retenant l'humidité dans la surface plutôt qu'en s'évaporant comme l'eau; les étapes ci-dessous couvrent préparation, moment, taux et entretien pour qu'un seul traitement porte une route de gravier durant les mois secs.",
+        "s": [
+          [
+            "Préparation et moment",
+            "Le moment fait tout en abat-poussière. Nivelez et compactez légèrement la route, puis appliquez quand la surface est humide sans être saturée — généralement à la fin du printemps, avant que les fines de la saison ne soient perdues au trafic et au vent. Appliquer sur une route sèche, poussiéreuse et non nivelée gaspille le produit, car il ne reste rien à lier. L'objectif est de verrouiller la surface tant que les fines sont encore là."
+          ],
+          [
+            "Taux et méthode d'application",
+            "Le chlorure de calcium ou de magnésium liquide s'applique à environ 1–2 L/m² par saison; les flocons à environ 0,5–1 kg/m² incorporés à la surface humide. Appliquez uniformément avec un distributeur calibré plutôt qu'en bandes épaisses, et laissez pénétrer avant de rouvrir la route au plein trafic. Une application uniforme et modérée surpasse une application lourde qui s'accumule et ruisselle."
+          ],
+          [
+            "Réapplication et entretien",
+            "Un fort cycle humide-sec, de la tôle ondulée ou un trafic intense peut exiger une retouche légère en mi-saison plutôt qu'un traitement complet — il est moins coûteux de compléter une route qui tient encore que d'en refaire une qui a séché et s'est délitée. Un nivellement léger entre les traitements aide le chlorure à continuer d'agir."
+          ],
+          [
+            "Pourquoi c'est rentable",
+            "Au-delà de la réduction de poussière, une route de gravier traitée au chlorure perd moins de matériau, exige un nivellement moins fréquent et reste plus confortable et sécuritaire. Pour les municipalités rurales et entrepreneurs qui entretiennent des kilomètres de gravier, les économies de nivellement et d'agrégat sur la saison dépassent généralement le coût du produit. Chloride.ca fournit le chlorure de calcium et de magnésium d'abat-poussière en vrac liquide et en flocons partout au Canada."
+          ],
+          [
+            "Erreurs courantes à éviter",
+            "La plupart des déceptions en abat-poussière découlent de quelques erreurs évitables. Appliquer sur une route sèche et non nivelée gaspille le produit faute de fines à lier; appliquer trop tard en saison signifie que la route a déjà perdu son matériau de surface au trafic et au vent. Surdoser le liquide au point qu'il s'accumule et ruisselle ne fait que coûter de l'argent, tandis que sous-doser laisse des plaques nues qui se délitent en premier. Sauter la retouche légère de mi-saison sur une route à fort trafic laisse un traitement qui tenait bien se dégrader en traitement complet. Avec le bon moment, le bon nivellement et le bon taux, une seule application de chlorure remplace des nivellements répétés."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "water-softener-salt-guide",
+    "titleEn": "Water Softener Salt Guide",
+    "titleFr": "Guide du sel adoucisseur",
+    "blurbEn": "Solar, evaporated, pellet and potassium — what to buy.",
+    "blurbFr": "Solaire, évaporé, granules et potassium — quoi acheter.",
+    "paths": {
+      "en": "/guides/water-softener-salt-guide",
+      "fr": "/fr/guides/guide-sel-adoucisseur"
+    },
+    "image": {
+      "src": "/images/guides/water-softener-salt-guide.webp",
+      "altEn": "Sodium chloride softener salt grades, Canada",
+      "altFr": "Grades de sel adoucisseur au chlorure de sodium, Canada"
+    },
+    "copy": {
+      "prods": [
+        "sodium-chloride",
+        "potassium-chloride"
+      ],
+      "en": {
+        "intro": "Water softener salt all does the same basic job — it recharges the resin that pulls hardness minerals out of your water — but the grade you buy changes how clean your brine tank stays, how often it bridges or mushes, and whether any sodium ends up in the softened water. Sodium chloride softener salt is the standard; potassium chloride is the low-sodium alternative. The choice affects running cost, how often you top up the brine tank and the quality of your softened water, so it is worth a moment's thought rather than grabbing whatever bag is nearest — especially for hard-water homes and multi-softener commercial sites that go through salt by the pallet.",
+        "s": [
+          [
+            "Solar, evaporated and pellet salt",
+            "Most softener salt is sodium chloride sold in three common forms. Solar salt, made by evaporating seawater or brine in the sun, is economical and works well for many household and light-commercial softeners. Evaporated and pellet grades are higher purity, dissolve cleanly and leave the least residue in the brine tank — which means less mushing, fewer salt bridges and less maintenance. For hard water or high-use households, the cleaner-dissolving grades usually earn their slightly higher price."
+          ],
+          [
+            "The potassium chloride option",
+            "Potassium chloride (KCl) substitutes directly for ordinary softener salt where sodium intake or discharge is a concern — for sodium-restricted diets, for gardens watered with softened water, or where local rules limit sodium in wastewater. It costs more per bag than sodium chloride and you may need to set the softener to use a little more of it, but it adds no sodium to the softened water at all."
+          ],
+          [
+            "Keeping the brine tank healthy",
+            "Whatever grade you choose, a few habits keep a softener running cleanly: keep the tank between a third and two-thirds full rather than topping it to the brim, break up any crust or bridge that forms, and avoid mixing a cheap, impure grade with a clean one. Higher-purity salt simply leaves less behind to manage."
+          ],
+          [
+            "Buying in quantity",
+            "For property managers, condos and light-commercial sites running several softeners, buying pellet or potassium chloride by the pallet is far more economical than bag-by-bag retail. Chloride.ca supplies sodium chloride and potassium chloride softener grades in bagged and palletized quantities across Canada, with a certificate of analysis available where purity matters."
+          ],
+          [
+            "Hard water and how much salt you use",
+            "How much softener salt you go through is driven by your water hardness and your household's water use, not just the grade you buy. Harder water means the resin saturates faster and the softener regenerates more often, so a high-hardness home on a well can easily use several times the salt of a city home on moderately hard water. A cleaner-dissolving evaporated or pellet grade helps here, because it regenerates the resin efficiently and leaves less to clog the system over many cycles. If your salt use seems high, have the hardness tested and the softener settings checked before assuming the salt itself is the problem, since the wrong settings can double consumption regardless of which grade you buy."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Le sel adoucisseur fait tous le même travail de base — il régénère la résine qui retire les minéraux de dureté de l'eau — mais le grade choisi change la propreté du bac à saumure, la fréquence des ponts de sel et la présence éventuelle de sodium dans l'eau adoucie. Le chlorure de sodium est la norme; le chlorure de potassium est l'option faible en sodium. Le choix influence le coût d'exploitation, la fréquence de remplissage du bac à saumure et la qualité de l'eau adoucie; il vaut donc une réflexion plutôt que de saisir le sac le plus proche — surtout pour les maisons à eau dure et les sites commerciaux à plusieurs adoucisseurs qui consomment le sel à la palette.",
+        "s": [
+          [
+            "Sel solaire, évaporé et en granules",
+            "La plupart du sel adoucisseur est du chlorure de sodium vendu sous trois formes courantes. Le sel solaire, obtenu par évaporation d'eau de mer ou de saumure au soleil, est économique et convient à de nombreux adoucisseurs résidentiels. Les grades évaporés et en granules sont plus purs, se dissolvent proprement et laissent le moins de résidu dans le bac — donc moins de bouillie, moins de ponts de sel et moins d'entretien. Pour une eau très dure, les grades à dissolution propre valent leur prix légèrement supérieur."
+          ],
+          [
+            "L'option chlorure de potassium",
+            "Le chlorure de potassium (KCl) remplace directement le sel adoucisseur ordinaire quand l'apport ou le rejet de sodium pose problème — régime hyposodé, jardins arrosés à l'eau adoucie, ou règles locales limitant le sodium dans les eaux usées. Il coûte plus cher par sac et l'adoucisseur peut devoir en utiliser un peu plus, mais il n'ajoute aucun sodium à l'eau adoucie."
+          ],
+          [
+            "Garder le bac à saumure en santé",
+            "Quel que soit le grade, quelques habitudes gardent un adoucisseur propre : maintenir le bac entre le tiers et les deux tiers plutôt qu'à ras bord, briser toute croûte ou pont qui se forme, et éviter de mêler un grade bon marché et impur à un grade propre. Un sel plus pur laisse simplement moins à gérer."
+          ],
+          [
+            "Acheter en quantité",
+            "Pour les gestionnaires d'immeubles, copropriétés et sites légers exploitant plusieurs adoucisseurs, l'achat de granules ou de chlorure de potassium à la palette est bien plus économique que le détail sac par sac. Chloride.ca fournit les grades adoucisseurs de chlorure de sodium et de potassium en quantités ensachées et sur palette partout au Canada, avec certificat d'analyse au besoin."
+          ],
+          [
+            "Eau dure et quantité de sel utilisée",
+            "La quantité de sel adoucisseur consommée dépend de la dureté de votre eau et de votre consommation, pas seulement du grade acheté. Une eau plus dure sature la résine plus vite et l'adoucisseur se régénère plus souvent, si bien qu'une maison à eau très dure sur puits peut facilement consommer plusieurs fois le sel d'une maison urbaine à dureté modérée. Un grade évaporé ou en granules à dissolution propre aide ici, car il régénère la résine efficacement et laisse moins de résidu au fil des cycles. Si votre consommation semble élevée, faites tester la dureté et vérifier les réglages avant de blâmer le sel lui-même."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "road-salt-vs-calcium",
+    "titleEn": "Road Salt vs Calcium Chloride",
+    "titleFr": "Sel de voirie ou chlorure de calcium",
+    "blurbEn": "The economics and performance of the two most common de-icers.",
+    "blurbFr": "L'économie et la performance des deux déglaçants les plus courants.",
+    "paths": {
+      "en": "/guides/road-salt-vs-calcium",
+      "fr": "/fr/guides/sel-voirie-vs-calcium"
+    },
+    "image": {
+      "src": "/images/guides/road-salt-vs-calcium.webp",
+      "altEn": "Bulk rock salt versus calcium chloride de-icer, Canada",
+      "altFr": "Sel de voirie en vrac ou chlorure de calcium, Canada"
+    },
+    "copy": {
+      "prods": [
+        "rock-salt",
+        "calcium-chloride"
+      ],
+      "en": {
+        "intro": "Rock salt and calcium chloride are the two workhorses of winter maintenance, and almost every de-icing budget comes down to how you balance them. Rock salt — sodium chloride — wins on price; calcium chloride wins on cold. Choosing well is not about picking one forever, but about knowing where each earns its keep so you are not overpaying for performance you do not need, or under-treating a deep freeze with salt that has quit. The two have very different price-per-tonne and very different cold-temperature limits, so the smartest programs use rock salt as the economical base and reserve calcium chloride for the conditions — deep cold, priority surfaces, pre-wetting — where its faster, lower-temperature melt actually pays for itself.",
+        "s": [
+          [
+            "Cost and volume",
+            "plain salt is the most economical de-icer per tonne by a wide margin, which is why it is the default for high-volume road and lot work. It melts effectively down to about −9 °C, covering the majority of events in much of the country. Above that threshold there is rarely a reason to reach for anything pricier — salt does the job, and buying it in bulk on contract keeps the per-tonne cost as low as it goes."
+          ],
+          [
+            "Cold-weather performance",
+            "CaCl₂ costs more per tonne but keeps working to about −32 °C and melts faster because it releases heat as it dissolves. Below roughly −9 °C, plain salt slows down and then stops, while CaCl₂ is still actively breaking the ice bond. That is the gap calcium fills: deep cold, fast response on priority surfaces, and pre-wetting salt so it activates sooner."
+          ],
+          [
+            "Performance per dollar",
+            "The honest comparison is not price per tonne but ice melted per dollar at the temperature you actually face. At −5 °C, plain salt is unbeatable value. At −20 °C, a tonne of plain salt melts very little, so the more expensive CaCl₂ is often the cheaper way to actually clear the ice. Matching product to temperature is where real savings live."
+          ],
+          [
+            "Building a cost-effective program",
+            "For most municipalities and contractors the economical play is layered: a high-volume rock-salt base across open lanes, brine pre-wetting to cut bounce and scatter, and a faster CaCl₂ grade held back for intersections, hills, bridge decks and the coldest nights. Chloride.ca supplies both plain salt and CaCl₂ nationwide on contract volume pricing, so you can build that layered program from one account."
+          ],
+          [
+            "Surface and environmental notes",
+            "Beyond cost and cold, the two de-icers differ in how they treat surroundings. plain salt is harsher on roadside vegetation and accumulates more chloride in soil at heavy rates, while CaCl₂, applied at the lower rates its performance allows, can mean less total material on the ground for the same result. Neither should be over-applied near new concrete, sensitive landscaping or waterways. Sweeping up excess after the melt and pre-wetting to keep product on the pavement both reduce runoff. Matching the rate to the temperature — rather than defaulting to a heavy pass — is the simplest way to limit environmental load while still keeping surfaces safe."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Le sel de voirie et le chlorure de calcium sont les deux piliers de l'entretien hivernal, et presque chaque budget de déglaçage se résume à leur équilibre. Le sel de voirie — chlorure de sodium — l'emporte sur le prix; le chlorure de calcium l'emporte sur le froid. Bien choisir, ce n'est pas en élire un pour toujours, mais savoir où chacun se justifie pour ne pas surpayer une performance inutile ni sous-traiter un grand froid avec un sel qui a abandonné. Les deux ont un prix à la tonne et des limites de froid très différents; les programmes les plus malins utilisent donc le sel de voirie comme base économique et réservent le chlorure de calcium aux conditions — grand froid, surfaces prioritaires, prémouillage — où sa fonte plus rapide et à plus basse température se rentabilise vraiment.",
+        "s": [
+          [
+            "Coût et volume",
+            "Le sel de voirie est de loin le déglaçant le plus économique à la tonne, d'où son rôle par défaut pour le travail routier à grand volume. Il fond efficacement jusqu'à environ −9 °C, couvrant la majorité des épisodes dans une grande partie du pays. Au-dessus de ce seuil, rien de plus cher ne se justifie souvent — le sel fait le travail, et l'achat en vrac sur contrat garde le coût à la tonne au plus bas."
+          ],
+          [
+            "Performance par grand froid",
+            "Le chlorure de calcium coûte plus cher à la tonne mais agit jusqu'à environ −32 °C et fond plus vite, car il libère de la chaleur en se dissolvant. Sous environ −9 °C, le sel de voirie ralentit puis s'arrête, tandis que le chlorure de calcium brise encore activement la glace. C'est l'écart que comble le calcium : grand froid, réponse rapide sur surfaces prioritaires, et prémouillage du sel."
+          ],
+          [
+            "Performance par dollar",
+            "La vraie comparaison n'est pas le prix à la tonne mais la glace fondue par dollar à la température réelle. À −5 °C, le sel de voirie est imbattable. À −20 °C, une tonne de sel fond très peu, si bien que le chlorure de calcium plus cher est souvent la façon la moins chère de réellement dégager la glace. Adapter le produit à la température, c'est là que se trouvent les vraies économies."
+          ],
+          [
+            "Bâtir un programme économique",
+            "Pour la plupart des municipalités et entrepreneurs, la stratégie économique est en couches : une base de sel de voirie à grand volume sur les voies ouvertes, le prémouillage à la saumure pour réduire les pertes, et un grade de chlorure de calcium plus rapide réservé aux intersections, côtes, tabliers de pont et nuits les plus froides. Chloride.ca fournit sel de voirie et chlorure de calcium partout au Canada sur prix de contrat."
+          ],
+          [
+            "Notes sur les surfaces et l'environnement",
+            "Au-delà du coût et du froid, les deux déglaçants traitent différemment leur environnement. Le sel de voirie est plus rude pour la végétation bordière et accumule plus de chlorure dans le sol à forts taux, tandis que le chlorure de calcium, appliqué aux taux plus faibles que sa performance permet, peut signifier moins de matière totale au sol pour le même résultat. Aucun ne devrait être surdosé près du béton neuf, des aménagements sensibles ou des cours d'eau. Balayer l'excédent après la fonte et prémouiller pour garder le produit sur le pavé réduisent le ruissellement. Adapter le taux à la température, plutôt qu'une passe lourde par défaut, est la façon la plus simple de limiter la charge environnementale tout en gardant les surfaces sécuritaires."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "storage-handling",
+    "titleEn": "Storing & Handling Chloride",
+    "titleFr": "Entreposage et manutention du chlorure",
+    "blurbEn": "Keep product dry, free-flowing and safe through the season.",
+    "blurbFr": "Garder le produit sec, fluide et sûr toute la saison.",
+    "paths": {
+      "en": "/guides/storage-handling",
+      "fr": "/fr/guides/entreposage-manutention"
+    },
+    "image": {
+      "src": "/images/guides/storage-handling.webp",
+      "altEn": "Bulk chloride stored at a covered salt depot, Canada",
+      "altFr": "Chlorure en vrac entreposé dans un dépôt de sel couvert, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "rock-salt"
+      ],
+      "en": {
+        "intro": "Chloride products are hygroscopic — they actively pull moisture out of the air — which is exactly what makes them work as de-icers and dust suppressants, and exactly why poor storage turns a good pallet into a caked, unusable block. The difference between product that flows freely all season and product that has to be broken up with a bar comes down to a few storage and handling basics. Calcium chloride is the most moisture-hungry of the common grades, rock salt the most forgiving, and liquid brine has its own freezing and contamination concerns — so the right practice differs by product and format, whether you keep a bulk dome, a few pallets of bags or a brine tank on site.",
+        "s": [
+          [
+            "Keep it dry and covered",
+            "Store solid chloride in a covered salt dome, a dry building, or sealed bags kept off the ground on pallets and away from humidity. Calcium chloride is the most aggressive moisture-absorber of the common grades and will clump fastest if left open, so reseal opened bags promptly and keep bulk piles covered. Good airflow plus a roof beats a damp, sealed corner that traps condensation."
+          ],
+          [
+            "Bulk vs bagged storage",
+            "Bulk solid keeps best in a dedicated dome or bin where it stays dry and can be loaded mechanically. Bagged and tote product is more forgiving for sites without bulk handling — the packaging itself is the moisture barrier — provided the bags stay sealed and are stored out of standing water. Rotate stock so older product is used first rather than sitting through a humid summer."
+          ],
+          [
+            "Liquid brine storage",
+            "Liquid chloride needs tanks kept above freezing and protected from contamination. Check the concentration before each application, since dilution or stratification changes how the brine performs. Keep pumps and lines clear, and store tanks where a leak will not reach drains or watercourses."
+          ],
+          [
+            "Handling and safety",
+            "Always work from the Safety Data Sheet for each product, wear the appropriate PPE, and avoid mixing different grades or contaminating one with another. Clean up spills promptly — chloride left on equipment accelerates corrosion. Chloride.ca provides a current SDS with every order and can advise on storage setup for bulk, tote and bagged supply."
+          ],
+          [
+            "Season-end and inventory",
+            "What you do at season's end decides what you find next fall. Calcium chloride and blended grades left loose or in opened bags over a humid summer will cake hardest, so seal, consolidate and cover remaining stock before warm weather arrives. Take an honest inventory rather than guessing — knowing what carried over lets you order only the top-up you need and avoid a yard full of product that has gone solid. Rotate any carryover to the front so it is used first. A quick end-of-season tidy of the dome or bin, and a check that liquid tanks are clean and protected, keeps the whole operation ready to load the moment the first storm is forecast, instead of fighting caked product when you can least afford the delay."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Les produits de chlorure sont hygroscopiques — ils captent activement l'humidité de l'air — ce qui fait précisément leur efficacité comme déglaçants et abat-poussière, et explique pourquoi un mauvais entreposage transforme une bonne palette en bloc pris en masse. La différence entre un produit qui coule librement toute la saison et un produit à casser à la barre tient à quelques principes d'entreposage et de manutention. Le chlorure de calcium est le plus avide d'humidité des grades courants, le sel gemme le plus tolérant, et la saumure liquide a ses propres enjeux de gel et de contamination — la bonne pratique varie donc selon le produit et le format, que vous gardiez un dôme en vrac, quelques palettes de sacs ou un réservoir de saumure sur place.",
+        "s": [
+          [
+            "Au sec et couvert",
+            "Entreposez le chlorure solide dans un dôme à sel couvert, un bâtiment sec ou des sacs scellés sur palettes, surélevés et à l'abri de l'humidité. Le chlorure de calcium est le plus avide d'humidité des grades courants et s'agglomère le plus vite s'il reste ouvert; refermez donc rapidement les sacs entamés et gardez les piles en vrac couvertes. Une bonne ventilation sous toit vaut mieux qu'un coin humide et fermé qui piège la condensation."
+          ],
+          [
+            "Entreposage en vrac ou ensaché",
+            "Le solide en vrac se conserve mieux dans un dôme ou silo dédié où il reste sec et se charge mécaniquement. Le produit ensaché et en tote pardonne davantage aux sites sans manutention en vrac — l'emballage sert de barrière — à condition que les sacs restent scellés et hors de l'eau stagnante. Faites une rotation des stocks pour utiliser d'abord le produit le plus ancien."
+          ],
+          [
+            "Entreposage de la saumure liquide",
+            "Le chlorure liquide exige des réservoirs maintenus hors gel et protégés de la contamination. Vérifiez la concentration avant chaque application, car la dilution ou la stratification change la performance de la saumure. Gardez pompes et conduites dégagées, et entreposez les réservoirs là où une fuite n'atteindra ni drains ni cours d'eau."
+          ],
+          [
+            "Manutention et sécurité",
+            "Travaillez toujours à partir de la fiche de données de sécurité de chaque produit, portez l'ÉPI approprié et évitez de mélanger les grades ou de les contaminer. Nettoyez rapidement les déversements — le chlorure laissé sur l'équipement accélère la corrosion. Chloride.ca fournit une FDS à jour avec chaque commande et conseille sur l'entreposage en vrac, tote et ensaché."
+          ],
+          [
+            "Fin de saison et inventaire",
+            "Ce qu'on fait en fin de saison décide de ce qu'on retrouve l'automne suivant. Le chlorure de calcium et les grades mélangés laissés en vrac ou en sacs ouverts durant un été humide s'agglomèrent le plus; scellez, regroupez et couvrez le stock restant avant l'arrivée des chaleurs. Faites un inventaire honnête plutôt que d'estimer — connaître le report permet de ne commander que le complément nécessaire et d'éviter un dépôt plein de produit durci. Placez tout report à l'avant pour l'utiliser en premier. Un rangement rapide du dôme ou du silo en fin de saison, et une vérification que les réservoirs liquides sont propres et protégés, gardent l'opération prête à charger dès la première tempête annoncée."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "application-rates",
+    "titleEn": "De-Icer Application Rates",
+    "titleFr": "Taux d'application des déglaçants",
+    "blurbEn": "A reference table for roads, lots and sidewalks by temperature.",
+    "blurbFr": "Un tableau de référence pour routes, stationnements et trottoirs selon la température.",
+    "paths": {
+      "en": "/guides/application-rates",
+      "fr": "/fr/guides/taux-application"
+    },
+    "image": {
+      "src": "/images/guides/application-rates.webp",
+      "altEn": "De-icer application on roads versus walkways, Canada",
+      "altFr": "Application de déglaçant sur routes et trottoirs, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "sodium-chloride"
+      ],
+      "en": {
+        "intro": "There is no single de-icer application rate — the right amount changes with temperature, the surface you are treating, and whether you are preventing ice from forming or melting ice already bonded. Too little and the surface stays dangerous; too much and you waste product, damage concrete and vegetation, and leave residue to sweep. Use the guidance below as a starting reference and adjust to the conditions in front of you. The same storm can need very different rates on a highway, a parking lot and a pedestrian walkway, and pre-treating before ice forms uses far less product than melting it after — so think in terms of temperature, surface and timing together rather than reaching for one fixed scoop every time.",
+        "s": [
+          [
+            "Read the temperature first",
+            "Temperature sets the floor for how much product you need and which product to use. Above about −7 °C, rock salt at a light maintenance rate clears most events. As the temperature falls toward −15 °C and below, salt loses effectiveness, so shift to calcium chloride or a blend — and expect to apply somewhat more product as it gets colder, because every de-icer works harder and slower in deep cold."
+          ],
+          [
+            "Match the rate to the surface",
+            "Open roads tolerate mechanical spreading at standard maintenance rates and can take the meltwater runoff. Parking lots sit between roads and walkways and benefit from pre-wetting to keep product in place. Pedestrian walkways and entrances need a lighter, even hand-spread to avoid tracking granules indoors and over-applying on concrete — a thin, deliberate pass beats a heavy scatter every time."
+          ],
+          [
+            "Anti-icing vs de-icing rates",
+            "Preventing ice (anti-icing) with brine before a storm uses far less material than melting bonded ice after the fact. A light pre-storm brine application can cut the total product used for an event substantially, because you are stopping the bond rather than breaking it. When ice is already down, de-icing rates rise with how thick and how cold the ice is."
+          ],
+          [
+            "Calibrate, apply, sweep",
+            "Calibrate spreaders at the start of the season so the rate you intend is the rate you get, apply evenly rather than in heavy bands, and sweep up excess once the melt is done to recover product and protect surfaces. Chloride.ca supplies calcium chloride, rock salt and blended ice melt sized to your spread rates and routes, in bulk, tote and bagged formats across Canada."
+          ],
+          [
+            "A quick temperature reference",
+            "As a field reference: above −7 °C, a light rate of rock salt clears most maintenance; from −7 °C to about −15 °C, increase the rate or pre-wet with brine to keep salt working; below −15 °C, shift to calcium chloride or a calcium blend, since salt has largely quit. Pedestrian surfaces always take a lighter hand than roads at the same temperature, and anti-icing before a storm uses less than de-icing after one. Treat these as starting points, not rules — wind, sun, traffic and ice thickness all shift the real number — and adjust from what you see on the ground. When in doubt, a thin second pass beats one heavy application."
+          ]
+        ]
+      },
+      "fr": {
+        "intro": "Il n'existe pas un seul taux d'application de déglaçant — la bonne quantité varie selon la température, la surface traitée et si vous empêchez la glace de se former ou faites fondre une glace déjà adhérée. Trop peu et la surface reste dangereuse; trop et vous gaspillez le produit, abîmez le béton et la végétation, et laissez un résidu à balayer. Servez-vous des indications ci-dessous comme référence de départ et ajustez aux conditions. La même tempête peut exiger des taux très différents sur une autoroute, un stationnement et un trottoir piétonnier, et prétraiter avant la formation de glace utilise bien moins de produit que de la faire fondre après — pensez donc en termes de température, de surface et de moment ensemble plutôt que d'une seule pelletée fixe chaque fois.",
+        "s": [
+          [
+            "Lire d'abord la température",
+            "La température fixe le minimum de produit nécessaire et le choix du produit. Au-dessus d'environ −7 °C, le sel de voirie à faible taux d'entretien dégage la plupart des épisodes. À mesure qu'on approche −15 °C et moins, le sel perd son efficacité; passez alors au chlorure de calcium ou à un mélange — et prévoyez d'appliquer un peu plus de produit à mesure qu'il fait plus froid, car tout déglaçant agit plus dur et plus lentement par grand froid."
+          ],
+          [
+            "Adapter le taux à la surface",
+            "Les routes ouvertes tolèrent l'épandage mécanique aux taux d'entretien et encaissent le ruissellement. Les stationnements se situent entre la route et le trottoir et profitent du prémouillage pour garder le produit en place. Les trottoirs piétonniers et les entrées exigent un épandage manuel léger et uniforme pour éviter d'entraîner des granules à l'intérieur et de surdoser le béton — une passe mince et réfléchie vaut mieux qu'une dispersion lourde."
+          ],
+          [
+            "Taux d'antigivrage et de déglaçage",
+            "Prévenir la glace (antigivrage) à la saumure avant une tempête utilise bien moins de matière que de faire fondre une glace adhérée après coup. Une légère application de saumure avant la tempête peut réduire sensiblement le produit total d'un épisode, car on empêche l'adhérence plutôt que de la briser. Quand la glace est au sol, les taux de déglaçage montent avec son épaisseur et le froid."
+          ],
+          [
+            "Calibrer, appliquer, balayer",
+            "Calibrez les épandeurs en début de saison pour que le taux visé soit le taux obtenu, appliquez uniformément plutôt qu'en bandes épaisses, et balayez l'excédent une fois la fonte terminée pour récupérer le produit et protéger les surfaces. Chloride.ca fournit chlorure de calcium, sel de voirie et fondant mélangé adaptés à vos taux et routes, en vrac, tote et ensaché partout au Canada."
+          ],
+          [
+            "Une référence rapide par température",
+            "Comme repère de terrain : au-dessus de −7 °C, un faible taux de sel de voirie dégage la plupart des entretiens; de −7 °C à environ −15 °C, augmentez le taux ou prémouillez à la saumure pour garder le sel actif; sous −15 °C, passez au chlorure de calcium ou à un mélange au calcium, car le sel a largement abandonné. Les surfaces piétonnes demandent toujours une main plus légère que les routes à même température, et l'antigivrage avant une tempête consomme moins que le déglaçage après. Traitez ces valeurs comme des points de départ, non des règles — vent, soleil, trafic et épaisseur de glace changent le chiffre réel — et ajustez selon ce que vous voyez. Dans le doute, une deuxième passe mince vaut mieux qu'une seule application lourde."
+          ]
+        ]
+      }
+    }
+  }
+]

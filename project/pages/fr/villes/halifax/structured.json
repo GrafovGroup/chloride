@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Halifax",
+        "item": "https://chloride.ca/fr/villes/halifax"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Halifax",
+    "description": "Pour Halifax (Nouvelle-Écosse), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, le gel-dégel côtier de Halifax et son infrastructure portuaire favorisent une livraison réactive.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Halifax, Nova Scotia"
+    },
+    "url": "https://chloride.ca/fr/villes/halifax"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Halifax",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Halifax",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Halifax ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Halifax et partout au Nouvelle-Écosse, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Halifax ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Halifax, nous recommandons généralement rock salt et NaCl — selon votre épandeur, votre entreposage et le froid local de -8 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

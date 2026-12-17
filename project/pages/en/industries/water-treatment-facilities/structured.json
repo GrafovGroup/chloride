@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries We Supply",
+        "item": "https://chloride.ca/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Water Treatment Facilities",
+        "item": "https://chloride.ca/industries/water-treatment-facilities"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply for Water Treatment Facilities",
+    "description": "Municipal and industrial water-treatment operators choose Chloride.ca for softening, ion-exchange regeneration and process water. We match the right products and formats to the job and deliver to every province and territory.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/industries/water-treatment-facilities"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you offer contract pricing for water treatment facilities?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We hold seasonal and volume contract pricing for water treatment facilities across Canada, with priority restock for established accounts. Contact us to set up an account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride products are best for water treatment facilities?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your application and climate — our team will recommend the right grade and format. The products listed on this page are the most common starting point."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What grade of salt do water-treatment plants need?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "High-purity sodium chloride — solar or evaporated grade — for ion-exchange regeneration, or potassium chloride where sodium is restricted. Both ship with a certificate of analysis for regulatory documentation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you set up scheduled salt delivery for a treatment plant?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bagged, tote and bulk treatment salt on a standing replenishment schedule timed to your regeneration cycles, so the system never runs dry between deliveries."
+        }
+      }
+    ]
+  }
+]

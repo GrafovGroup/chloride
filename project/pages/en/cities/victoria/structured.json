@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Victoria",
+        "item": "https://chloride.ca/cities/victoria"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Victoria",
+    "description": "Ice is occasional in Victoria, so Chloride.ca keeps buyers ready with small-format salt and low-corrosion product, while supplying water-treatment and industrial chloride to British Columbia all year. Locally, Victoria's near-frost-free winters make de-icing a rare-event purchase and water-treatment chloride the steadier need.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Victoria, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/victoria"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Victoria",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Victoria",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Victoria?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Victoria and across British Columbia in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Victoria's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Victoria's 2 °C winters generally point to rock salt and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

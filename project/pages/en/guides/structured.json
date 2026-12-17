@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Guides & Resources",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Calcium vs Magnesium Chloride",
+        "url": "https://chloride.ca/guides/cacl2-vs-mgcl2"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Ice Melt Coverage Rates",
+        "url": "https://chloride.ca/guides/ice-melt-coverage"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Liquid vs Flake De-Icer",
+        "url": "https://chloride.ca/guides/liquid-vs-flake"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How to Apply Dust Control",
+        "url": "https://chloride.ca/guides/dust-control-howto"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Water Softener Salt Guide",
+        "url": "https://chloride.ca/guides/water-softener-salt-guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Road Salt vs Calcium Chloride",
+        "url": "https://chloride.ca/guides/road-salt-vs-calcium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Storing & Handling Chloride",
+        "url": "https://chloride.ca/guides/storage-handling"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "De-Icer Application Rates",
+        "url": "https://chloride.ca/guides/application-rates"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do these guides help me choose a product?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each guide compares grades, coverage rates and use cases — calcium versus magnesium chloride, liquid versus flake, road salt versus calcium, application rates and storage — so you can match the right chloride to your temperature, surface and budget."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are the application rates Canada-specific?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Coverage and application-rate guidance reflects Canadian winter conditions and surfaces. For a site-specific recommendation, send your requirements and we advise on grade and rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do I go after reading a guide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each guide links to the matching product pages and to a quote request. Once you know the grade and format you need, submit a quote for same-day pricing and Canada-wide delivery."
+        }
+      }
+    ]
+  }
+]

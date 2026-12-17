@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Montréal",
+        "item": "https://chloride.ca/fr/villes/montreal"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Montréal",
+    "description": "Pour Montréal et le Québec, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -14 °C — tous les formats, sur contrat ou à la demande. Localement, les ponts de Montréal, la Métropolitaine et le réseau dense de rues mènent l'un des plus lourds programmes municipaux du Canada.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Montréal, Quebec"
+    },
+    "url": "https://chloride.ca/fr/villes/montreal"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Montréal",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montréal",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Montréal ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Montréal et tout le Québec sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Montréal ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Montréal, CaCl₂ et rock salt conviennent habituellement vu les creux de -14 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

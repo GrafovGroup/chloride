@@ -1,0 +1,892 @@
+{
+  "/": {
+    "language": "en",
+    "folder": "en/_home",
+    "switch": "/fr"
+  },
+  "/about": {
+    "language": "en",
+    "folder": "en/about",
+    "switch": "/fr/a-propos"
+  },
+  "/applications": {
+    "language": "en",
+    "folder": "en/applications",
+    "switch": "/fr/applications"
+  },
+  "/applications/concrete": {
+    "language": "en",
+    "folder": "en/applications/concrete",
+    "switch": "/fr/applications/beton"
+  },
+  "/applications/de-icing": {
+    "language": "en",
+    "folder": "en/applications/de-icing",
+    "switch": "/fr/applications/deglacage"
+  },
+  "/applications/desiccant": {
+    "language": "en",
+    "folder": "en/applications/desiccant",
+    "switch": "/fr/applications/dessiccant"
+  },
+  "/applications/dust-control": {
+    "language": "en",
+    "folder": "en/applications/dust-control",
+    "switch": "/fr/applications/abat-poussiere"
+  },
+  "/applications/food-grade": {
+    "language": "en",
+    "folder": "en/applications/food-grade",
+    "switch": "/fr/applications/qualite-alimentaire"
+  },
+  "/applications/industrial": {
+    "language": "en",
+    "folder": "en/applications/industrial",
+    "switch": "/fr/applications/industriel"
+  },
+  "/applications/refrigeration-brine": {
+    "language": "en",
+    "folder": "en/applications/refrigeration-brine",
+    "switch": "/fr/applications/saumure-refrigeration"
+  },
+  "/applications/water-treatment": {
+    "language": "en",
+    "folder": "en/applications/water-treatment",
+    "switch": "/fr/applications/traitement-des-eaux"
+  },
+  "/cities": {
+    "language": "en",
+    "folder": "en/cities",
+    "switch": "/fr/villes"
+  },
+  "/cities/abbotsford": {
+    "language": "en",
+    "folder": "en/cities/abbotsford",
+    "switch": "/fr/villes/abbotsford"
+  },
+  "/cities/barrie": {
+    "language": "en",
+    "folder": "en/cities/barrie",
+    "switch": "/fr/villes/barrie"
+  },
+  "/cities/brampton": {
+    "language": "en",
+    "folder": "en/cities/brampton",
+    "switch": "/fr/villes/brampton"
+  },
+  "/cities/burnaby": {
+    "language": "en",
+    "folder": "en/cities/burnaby",
+    "switch": "/fr/villes/burnaby"
+  },
+  "/cities/calgary": {
+    "language": "en",
+    "folder": "en/cities/calgary",
+    "switch": "/fr/villes/calgary"
+  },
+  "/cities/charlottetown": {
+    "language": "en",
+    "folder": "en/cities/charlottetown",
+    "switch": "/fr/villes/charlottetown"
+  },
+  "/cities/coquitlam": {
+    "language": "en",
+    "folder": "en/cities/coquitlam",
+    "switch": "/fr/villes/coquitlam"
+  },
+  "/cities/edmonton": {
+    "language": "en",
+    "folder": "en/cities/edmonton",
+    "switch": "/fr/villes/edmonton"
+  },
+  "/cities/fredericton": {
+    "language": "en",
+    "folder": "en/cities/fredericton",
+    "switch": "/fr/villes/fredericton"
+  },
+  "/cities/gatineau": {
+    "language": "en",
+    "folder": "en/cities/gatineau",
+    "switch": "/fr/villes/gatineau"
+  },
+  "/cities/guelph": {
+    "language": "en",
+    "folder": "en/cities/guelph",
+    "switch": "/fr/villes/guelph"
+  },
+  "/cities/halifax": {
+    "language": "en",
+    "folder": "en/cities/halifax",
+    "switch": "/fr/villes/halifax"
+  },
+  "/cities/hamilton": {
+    "language": "en",
+    "folder": "en/cities/hamilton",
+    "switch": "/fr/villes/hamilton"
+  },
+  "/cities/kelowna": {
+    "language": "en",
+    "folder": "en/cities/kelowna",
+    "switch": "/fr/villes/kelowna"
+  },
+  "/cities/kingston": {
+    "language": "en",
+    "folder": "en/cities/kingston",
+    "switch": "/fr/villes/kingston"
+  },
+  "/cities/kitchener": {
+    "language": "en",
+    "folder": "en/cities/kitchener",
+    "switch": "/fr/villes/kitchener"
+  },
+  "/cities/laval": {
+    "language": "en",
+    "folder": "en/cities/laval",
+    "switch": "/fr/villes/laval"
+  },
+  "/cities/lethbridge": {
+    "language": "en",
+    "folder": "en/cities/lethbridge",
+    "switch": "/fr/villes/lethbridge"
+  },
+  "/cities/levis": {
+    "language": "en",
+    "folder": "en/cities/levis",
+    "switch": "/fr/villes/levis"
+  },
+  "/cities/london": {
+    "language": "en",
+    "folder": "en/cities/london",
+    "switch": "/fr/villes/london"
+  },
+  "/cities/longueuil": {
+    "language": "en",
+    "folder": "en/cities/longueuil",
+    "switch": "/fr/villes/longueuil"
+  },
+  "/cities/markham": {
+    "language": "en",
+    "folder": "en/cities/markham",
+    "switch": "/fr/villes/markham"
+  },
+  "/cities/mississauga": {
+    "language": "en",
+    "folder": "en/cities/mississauga",
+    "switch": "/fr/villes/mississauga"
+  },
+  "/cities/moncton": {
+    "language": "en",
+    "folder": "en/cities/moncton",
+    "switch": "/fr/villes/moncton"
+  },
+  "/cities/montreal": {
+    "language": "en",
+    "folder": "en/cities/montreal",
+    "switch": "/fr/villes/montreal"
+  },
+  "/cities/nanaimo": {
+    "language": "en",
+    "folder": "en/cities/nanaimo",
+    "switch": "/fr/villes/nanaimo"
+  },
+  "/cities/oshawa": {
+    "language": "en",
+    "folder": "en/cities/oshawa",
+    "switch": "/fr/villes/oshawa"
+  },
+  "/cities/ottawa": {
+    "language": "en",
+    "folder": "en/cities/ottawa",
+    "switch": "/fr/villes/ottawa"
+  },
+  "/cities/quebec-city": {
+    "language": "en",
+    "folder": "en/cities/quebec-city",
+    "switch": "/fr/villes/quebec-city"
+  },
+  "/cities/red-deer": {
+    "language": "en",
+    "folder": "en/cities/red-deer",
+    "switch": "/fr/villes/red-deer"
+  },
+  "/cities/regina": {
+    "language": "en",
+    "folder": "en/cities/regina",
+    "switch": "/fr/villes/regina"
+  },
+  "/cities/richmond": {
+    "language": "en",
+    "folder": "en/cities/richmond",
+    "switch": "/fr/villes/richmond"
+  },
+  "/cities/saguenay": {
+    "language": "en",
+    "folder": "en/cities/saguenay",
+    "switch": "/fr/villes/saguenay"
+  },
+  "/cities/saint-john": {
+    "language": "en",
+    "folder": "en/cities/saint-john",
+    "switch": "/fr/villes/saint-john"
+  },
+  "/cities/saskatoon": {
+    "language": "en",
+    "folder": "en/cities/saskatoon",
+    "switch": "/fr/villes/saskatoon"
+  },
+  "/cities/sherbrooke": {
+    "language": "en",
+    "folder": "en/cities/sherbrooke",
+    "switch": "/fr/villes/sherbrooke"
+  },
+  "/cities/st-johns": {
+    "language": "en",
+    "folder": "en/cities/st-johns",
+    "switch": "/fr/villes/st-johns"
+  },
+  "/cities/sudbury": {
+    "language": "en",
+    "folder": "en/cities/sudbury",
+    "switch": "/fr/villes/sudbury"
+  },
+  "/cities/surrey": {
+    "language": "en",
+    "folder": "en/cities/surrey",
+    "switch": "/fr/villes/surrey"
+  },
+  "/cities/thunder-bay": {
+    "language": "en",
+    "folder": "en/cities/thunder-bay",
+    "switch": "/fr/villes/thunder-bay"
+  },
+  "/cities/toronto": {
+    "language": "en",
+    "folder": "en/cities/toronto",
+    "switch": "/fr/villes/toronto"
+  },
+  "/cities/trois-rivieres": {
+    "language": "en",
+    "folder": "en/cities/trois-rivieres",
+    "switch": "/fr/villes/trois-rivieres"
+  },
+  "/cities/vancouver": {
+    "language": "en",
+    "folder": "en/cities/vancouver",
+    "switch": "/fr/villes/vancouver"
+  },
+  "/cities/vaughan": {
+    "language": "en",
+    "folder": "en/cities/vaughan",
+    "switch": "/fr/villes/vaughan"
+  },
+  "/cities/victoria": {
+    "language": "en",
+    "folder": "en/cities/victoria",
+    "switch": "/fr/villes/victoria"
+  },
+  "/cities/whitehorse": {
+    "language": "en",
+    "folder": "en/cities/whitehorse",
+    "switch": "/fr/villes/whitehorse"
+  },
+  "/cities/windsor": {
+    "language": "en",
+    "folder": "en/cities/windsor",
+    "switch": "/fr/villes/windsor"
+  },
+  "/cities/winnipeg": {
+    "language": "en",
+    "folder": "en/cities/winnipeg",
+    "switch": "/fr/villes/winnipeg"
+  },
+  "/contact": {
+    "language": "en",
+    "folder": "en/contact",
+    "switch": "/fr/contact"
+  },
+  "/faq": {
+    "language": "en",
+    "folder": "en/faq",
+    "switch": "/fr/faq"
+  },
+  "/fr": {
+    "language": "fr",
+    "folder": "fr/_home",
+    "switch": "/"
+  },
+  "/fr/a-propos": {
+    "language": "fr",
+    "folder": "fr/a-propos",
+    "switch": "/about"
+  },
+  "/fr/applications": {
+    "language": "fr",
+    "folder": "fr/applications",
+    "switch": "/applications"
+  },
+  "/fr/applications/abat-poussiere": {
+    "language": "fr",
+    "folder": "fr/applications/abat-poussiere",
+    "switch": "/applications/dust-control"
+  },
+  "/fr/applications/beton": {
+    "language": "fr",
+    "folder": "fr/applications/beton",
+    "switch": "/applications/concrete"
+  },
+  "/fr/applications/deglacage": {
+    "language": "fr",
+    "folder": "fr/applications/deglacage",
+    "switch": "/applications/de-icing"
+  },
+  "/fr/applications/dessiccant": {
+    "language": "fr",
+    "folder": "fr/applications/dessiccant",
+    "switch": "/applications/desiccant"
+  },
+  "/fr/applications/industriel": {
+    "language": "fr",
+    "folder": "fr/applications/industriel",
+    "switch": "/applications/industrial"
+  },
+  "/fr/applications/qualite-alimentaire": {
+    "language": "fr",
+    "folder": "fr/applications/qualite-alimentaire",
+    "switch": "/applications/food-grade"
+  },
+  "/fr/applications/saumure-refrigeration": {
+    "language": "fr",
+    "folder": "fr/applications/saumure-refrigeration",
+    "switch": "/applications/refrigeration-brine"
+  },
+  "/fr/applications/traitement-des-eaux": {
+    "language": "fr",
+    "folder": "fr/applications/traitement-des-eaux",
+    "switch": "/applications/water-treatment"
+  },
+  "/fr/conditions": {
+    "language": "fr",
+    "folder": "fr/conditions",
+    "switch": "/terms"
+  },
+  "/fr/confidentialite": {
+    "language": "fr",
+    "folder": "fr/confidentialite",
+    "switch": "/privacy"
+  },
+  "/fr/contact": {
+    "language": "fr",
+    "folder": "fr/contact",
+    "switch": "/contact"
+  },
+  "/fr/demander-une-soumission": {
+    "language": "fr",
+    "folder": "fr/demander-une-soumission",
+    "switch": "/request-a-quote"
+  },
+  "/fr/faq": {
+    "language": "fr",
+    "folder": "fr/faq",
+    "switch": "/faq"
+  },
+  "/fr/guides": {
+    "language": "fr",
+    "folder": "fr/guides",
+    "switch": "/guides"
+  },
+  "/fr/guides/cacl2-vs-mgcl2": {
+    "language": "fr",
+    "folder": "fr/guides/cacl2-vs-mgcl2",
+    "switch": "/guides/cacl2-vs-mgcl2"
+  },
+  "/fr/guides/couverture-deglacant": {
+    "language": "fr",
+    "folder": "fr/guides/couverture-deglacant",
+    "switch": "/guides/ice-melt-coverage"
+  },
+  "/fr/guides/entreposage-manutention": {
+    "language": "fr",
+    "folder": "fr/guides/entreposage-manutention",
+    "switch": "/guides/storage-handling"
+  },
+  "/fr/guides/guide-abat-poussiere": {
+    "language": "fr",
+    "folder": "fr/guides/guide-abat-poussiere",
+    "switch": "/guides/dust-control-howto"
+  },
+  "/fr/guides/guide-sel-adoucisseur": {
+    "language": "fr",
+    "folder": "fr/guides/guide-sel-adoucisseur",
+    "switch": "/guides/water-softener-salt-guide"
+  },
+  "/fr/guides/liquide-vs-flocons": {
+    "language": "fr",
+    "folder": "fr/guides/liquide-vs-flocons",
+    "switch": "/guides/liquid-vs-flake"
+  },
+  "/fr/guides/sel-voirie-vs-calcium": {
+    "language": "fr",
+    "folder": "fr/guides/sel-voirie-vs-calcium",
+    "switch": "/guides/road-salt-vs-calcium"
+  },
+  "/fr/guides/taux-application": {
+    "language": "fr",
+    "folder": "fr/guides/taux-application",
+    "switch": "/guides/application-rates"
+  },
+  "/fr/industries": {
+    "language": "fr",
+    "folder": "fr/industries",
+    "switch": "/industries"
+  },
+  "/fr/industries/agriculture-alimentation": {
+    "language": "fr",
+    "folder": "fr/industries/agriculture-alimentation",
+    "switch": "/industries/agriculture-food"
+  },
+  "/fr/industries/construction-routiere": {
+    "language": "fr",
+    "folder": "fr/industries/construction-routiere",
+    "switch": "/industries/road-construction"
+  },
+  "/fr/industries/entrepreneurs-deneigement": {
+    "language": "fr",
+    "folder": "fr/industries/entrepreneurs-deneigement",
+    "switch": "/industries/snow-ice-contractors"
+  },
+  "/fr/industries/municipalites": {
+    "language": "fr",
+    "folder": "fr/industries/municipalites",
+    "switch": "/industries/municipalities"
+  },
+  "/fr/industries/petrole-gaz": {
+    "language": "fr",
+    "folder": "fr/industries/petrole-gaz",
+    "switch": "/industries/oil-gas"
+  },
+  "/fr/industries/usines-traitement-eaux": {
+    "language": "fr",
+    "folder": "fr/industries/usines-traitement-eaux",
+    "switch": "/industries/water-treatment-facilities"
+  },
+  "/fr/produits": {
+    "language": "fr",
+    "folder": "fr/produits",
+    "switch": "/products"
+  },
+  "/fr/produits/chlorure-de-calcium": {
+    "language": "fr",
+    "folder": "fr/produits/chlorure-de-calcium",
+    "switch": "/products/calcium-chloride"
+  },
+  "/fr/produits/chlorure-de-magnesium": {
+    "language": "fr",
+    "folder": "fr/produits/chlorure-de-magnesium",
+    "switch": "/products/magnesium-chloride"
+  },
+  "/fr/produits/chlorure-de-potassium": {
+    "language": "fr",
+    "folder": "fr/produits/chlorure-de-potassium",
+    "switch": "/products/potassium-chloride"
+  },
+  "/fr/produits/chlorure-de-sodium": {
+    "language": "fr",
+    "folder": "fr/produits/chlorure-de-sodium",
+    "switch": "/products/sodium-chloride"
+  },
+  "/fr/produits/melange-deglacant": {
+    "language": "fr",
+    "folder": "fr/produits/melange-deglacant",
+    "switch": "/products/ice-melt-blend"
+  },
+  "/fr/produits/sel-gemme": {
+    "language": "fr",
+    "folder": "fr/produits/sel-gemme",
+    "switch": "/products/rock-salt"
+  },
+  "/fr/villes": {
+    "language": "fr",
+    "folder": "fr/villes",
+    "switch": "/cities"
+  },
+  "/fr/villes/abbotsford": {
+    "language": "fr",
+    "folder": "fr/villes/abbotsford",
+    "switch": "/cities/abbotsford"
+  },
+  "/fr/villes/barrie": {
+    "language": "fr",
+    "folder": "fr/villes/barrie",
+    "switch": "/cities/barrie"
+  },
+  "/fr/villes/brampton": {
+    "language": "fr",
+    "folder": "fr/villes/brampton",
+    "switch": "/cities/brampton"
+  },
+  "/fr/villes/burnaby": {
+    "language": "fr",
+    "folder": "fr/villes/burnaby",
+    "switch": "/cities/burnaby"
+  },
+  "/fr/villes/calgary": {
+    "language": "fr",
+    "folder": "fr/villes/calgary",
+    "switch": "/cities/calgary"
+  },
+  "/fr/villes/charlottetown": {
+    "language": "fr",
+    "folder": "fr/villes/charlottetown",
+    "switch": "/cities/charlottetown"
+  },
+  "/fr/villes/coquitlam": {
+    "language": "fr",
+    "folder": "fr/villes/coquitlam",
+    "switch": "/cities/coquitlam"
+  },
+  "/fr/villes/edmonton": {
+    "language": "fr",
+    "folder": "fr/villes/edmonton",
+    "switch": "/cities/edmonton"
+  },
+  "/fr/villes/fredericton": {
+    "language": "fr",
+    "folder": "fr/villes/fredericton",
+    "switch": "/cities/fredericton"
+  },
+  "/fr/villes/gatineau": {
+    "language": "fr",
+    "folder": "fr/villes/gatineau",
+    "switch": "/cities/gatineau"
+  },
+  "/fr/villes/guelph": {
+    "language": "fr",
+    "folder": "fr/villes/guelph",
+    "switch": "/cities/guelph"
+  },
+  "/fr/villes/halifax": {
+    "language": "fr",
+    "folder": "fr/villes/halifax",
+    "switch": "/cities/halifax"
+  },
+  "/fr/villes/hamilton": {
+    "language": "fr",
+    "folder": "fr/villes/hamilton",
+    "switch": "/cities/hamilton"
+  },
+  "/fr/villes/kelowna": {
+    "language": "fr",
+    "folder": "fr/villes/kelowna",
+    "switch": "/cities/kelowna"
+  },
+  "/fr/villes/kingston": {
+    "language": "fr",
+    "folder": "fr/villes/kingston",
+    "switch": "/cities/kingston"
+  },
+  "/fr/villes/kitchener": {
+    "language": "fr",
+    "folder": "fr/villes/kitchener",
+    "switch": "/cities/kitchener"
+  },
+  "/fr/villes/laval": {
+    "language": "fr",
+    "folder": "fr/villes/laval",
+    "switch": "/cities/laval"
+  },
+  "/fr/villes/lethbridge": {
+    "language": "fr",
+    "folder": "fr/villes/lethbridge",
+    "switch": "/cities/lethbridge"
+  },
+  "/fr/villes/levis": {
+    "language": "fr",
+    "folder": "fr/villes/levis",
+    "switch": "/cities/levis"
+  },
+  "/fr/villes/london": {
+    "language": "fr",
+    "folder": "fr/villes/london",
+    "switch": "/cities/london"
+  },
+  "/fr/villes/longueuil": {
+    "language": "fr",
+    "folder": "fr/villes/longueuil",
+    "switch": "/cities/longueuil"
+  },
+  "/fr/villes/markham": {
+    "language": "fr",
+    "folder": "fr/villes/markham",
+    "switch": "/cities/markham"
+  },
+  "/fr/villes/mississauga": {
+    "language": "fr",
+    "folder": "fr/villes/mississauga",
+    "switch": "/cities/mississauga"
+  },
+  "/fr/villes/moncton": {
+    "language": "fr",
+    "folder": "fr/villes/moncton",
+    "switch": "/cities/moncton"
+  },
+  "/fr/villes/montreal": {
+    "language": "fr",
+    "folder": "fr/villes/montreal",
+    "switch": "/cities/montreal"
+  },
+  "/fr/villes/nanaimo": {
+    "language": "fr",
+    "folder": "fr/villes/nanaimo",
+    "switch": "/cities/nanaimo"
+  },
+  "/fr/villes/oshawa": {
+    "language": "fr",
+    "folder": "fr/villes/oshawa",
+    "switch": "/cities/oshawa"
+  },
+  "/fr/villes/ottawa": {
+    "language": "fr",
+    "folder": "fr/villes/ottawa",
+    "switch": "/cities/ottawa"
+  },
+  "/fr/villes/quebec-city": {
+    "language": "fr",
+    "folder": "fr/villes/quebec-city",
+    "switch": "/cities/quebec-city"
+  },
+  "/fr/villes/red-deer": {
+    "language": "fr",
+    "folder": "fr/villes/red-deer",
+    "switch": "/cities/red-deer"
+  },
+  "/fr/villes/regina": {
+    "language": "fr",
+    "folder": "fr/villes/regina",
+    "switch": "/cities/regina"
+  },
+  "/fr/villes/richmond": {
+    "language": "fr",
+    "folder": "fr/villes/richmond",
+    "switch": "/cities/richmond"
+  },
+  "/fr/villes/saguenay": {
+    "language": "fr",
+    "folder": "fr/villes/saguenay",
+    "switch": "/cities/saguenay"
+  },
+  "/fr/villes/saint-john": {
+    "language": "fr",
+    "folder": "fr/villes/saint-john",
+    "switch": "/cities/saint-john"
+  },
+  "/fr/villes/saskatoon": {
+    "language": "fr",
+    "folder": "fr/villes/saskatoon",
+    "switch": "/cities/saskatoon"
+  },
+  "/fr/villes/sherbrooke": {
+    "language": "fr",
+    "folder": "fr/villes/sherbrooke",
+    "switch": "/cities/sherbrooke"
+  },
+  "/fr/villes/st-johns": {
+    "language": "fr",
+    "folder": "fr/villes/st-johns",
+    "switch": "/cities/st-johns"
+  },
+  "/fr/villes/sudbury": {
+    "language": "fr",
+    "folder": "fr/villes/sudbury",
+    "switch": "/cities/sudbury"
+  },
+  "/fr/villes/surrey": {
+    "language": "fr",
+    "folder": "fr/villes/surrey",
+    "switch": "/cities/surrey"
+  },
+  "/fr/villes/thunder-bay": {
+    "language": "fr",
+    "folder": "fr/villes/thunder-bay",
+    "switch": "/cities/thunder-bay"
+  },
+  "/fr/villes/toronto": {
+    "language": "fr",
+    "folder": "fr/villes/toronto",
+    "switch": "/cities/toronto"
+  },
+  "/fr/villes/trois-rivieres": {
+    "language": "fr",
+    "folder": "fr/villes/trois-rivieres",
+    "switch": "/cities/trois-rivieres"
+  },
+  "/fr/villes/vancouver": {
+    "language": "fr",
+    "folder": "fr/villes/vancouver",
+    "switch": "/cities/vancouver"
+  },
+  "/fr/villes/vaughan": {
+    "language": "fr",
+    "folder": "fr/villes/vaughan",
+    "switch": "/cities/vaughan"
+  },
+  "/fr/villes/victoria": {
+    "language": "fr",
+    "folder": "fr/villes/victoria",
+    "switch": "/cities/victoria"
+  },
+  "/fr/villes/whitehorse": {
+    "language": "fr",
+    "folder": "fr/villes/whitehorse",
+    "switch": "/cities/whitehorse"
+  },
+  "/fr/villes/windsor": {
+    "language": "fr",
+    "folder": "fr/villes/windsor",
+    "switch": "/cities/windsor"
+  },
+  "/fr/villes/winnipeg": {
+    "language": "fr",
+    "folder": "fr/villes/winnipeg",
+    "switch": "/cities/winnipeg"
+  },
+  "/fr/zones-desservies": {
+    "language": "fr",
+    "folder": "fr/zones-desservies",
+    "switch": "/service-areas"
+  },
+  "/guides": {
+    "language": "en",
+    "folder": "en/guides",
+    "switch": "/fr/guides"
+  },
+  "/guides/application-rates": {
+    "language": "en",
+    "folder": "en/guides/application-rates",
+    "switch": "/fr/guides/taux-application"
+  },
+  "/guides/cacl2-vs-mgcl2": {
+    "language": "en",
+    "folder": "en/guides/cacl2-vs-mgcl2",
+    "switch": "/fr/guides/cacl2-vs-mgcl2"
+  },
+  "/guides/dust-control-howto": {
+    "language": "en",
+    "folder": "en/guides/dust-control-howto",
+    "switch": "/fr/guides/guide-abat-poussiere"
+  },
+  "/guides/ice-melt-coverage": {
+    "language": "en",
+    "folder": "en/guides/ice-melt-coverage",
+    "switch": "/fr/guides/couverture-deglacant"
+  },
+  "/guides/liquid-vs-flake": {
+    "language": "en",
+    "folder": "en/guides/liquid-vs-flake",
+    "switch": "/fr/guides/liquide-vs-flocons"
+  },
+  "/guides/road-salt-vs-calcium": {
+    "language": "en",
+    "folder": "en/guides/road-salt-vs-calcium",
+    "switch": "/fr/guides/sel-voirie-vs-calcium"
+  },
+  "/guides/storage-handling": {
+    "language": "en",
+    "folder": "en/guides/storage-handling",
+    "switch": "/fr/guides/entreposage-manutention"
+  },
+  "/guides/water-softener-salt-guide": {
+    "language": "en",
+    "folder": "en/guides/water-softener-salt-guide",
+    "switch": "/fr/guides/guide-sel-adoucisseur"
+  },
+  "/industries": {
+    "language": "en",
+    "folder": "en/industries",
+    "switch": "/fr/industries"
+  },
+  "/industries/agriculture-food": {
+    "language": "en",
+    "folder": "en/industries/agriculture-food",
+    "switch": "/fr/industries/agriculture-alimentation"
+  },
+  "/industries/municipalities": {
+    "language": "en",
+    "folder": "en/industries/municipalities",
+    "switch": "/fr/industries/municipalites"
+  },
+  "/industries/oil-gas": {
+    "language": "en",
+    "folder": "en/industries/oil-gas",
+    "switch": "/fr/industries/petrole-gaz"
+  },
+  "/industries/road-construction": {
+    "language": "en",
+    "folder": "en/industries/road-construction",
+    "switch": "/fr/industries/construction-routiere"
+  },
+  "/industries/snow-ice-contractors": {
+    "language": "en",
+    "folder": "en/industries/snow-ice-contractors",
+    "switch": "/fr/industries/entrepreneurs-deneigement"
+  },
+  "/industries/water-treatment-facilities": {
+    "language": "en",
+    "folder": "en/industries/water-treatment-facilities",
+    "switch": "/fr/industries/usines-traitement-eaux"
+  },
+  "/privacy": {
+    "language": "en",
+    "folder": "en/privacy",
+    "switch": "/fr/confidentialite"
+  },
+  "/products": {
+    "language": "en",
+    "folder": "en/products",
+    "switch": "/fr/produits"
+  },
+  "/products/calcium-chloride": {
+    "language": "en",
+    "folder": "en/products/calcium-chloride",
+    "switch": "/fr/produits/chlorure-de-calcium"
+  },
+  "/products/ice-melt-blend": {
+    "language": "en",
+    "folder": "en/products/ice-melt-blend",
+    "switch": "/fr/produits/melange-deglacant"
+  },
+  "/products/magnesium-chloride": {
+    "language": "en",
+    "folder": "en/products/magnesium-chloride",
+    "switch": "/fr/produits/chlorure-de-magnesium"
+  },
+  "/products/potassium-chloride": {
+    "language": "en",
+    "folder": "en/products/potassium-chloride",
+    "switch": "/fr/produits/chlorure-de-potassium"
+  },
+  "/products/rock-salt": {
+    "language": "en",
+    "folder": "en/products/rock-salt",
+    "switch": "/fr/produits/sel-gemme"
+  },
+  "/products/sodium-chloride": {
+    "language": "en",
+    "folder": "en/products/sodium-chloride",
+    "switch": "/fr/produits/chlorure-de-sodium"
+  },
+  "/request-a-quote": {
+    "language": "en",
+    "folder": "en/request-a-quote",
+    "switch": "/fr/demander-une-soumission"
+  },
+  "/service-areas": {
+    "language": "en",
+    "folder": "en/service-areas",
+    "switch": "/fr/zones-desservies"
+  },
+  "/terms": {
+    "language": "en",
+    "folder": "en/terms",
+    "switch": "/fr/conditions"
+  }
+}

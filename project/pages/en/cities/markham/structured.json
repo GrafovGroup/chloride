@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Markham",
+        "item": "https://chloride.ca/cities/markham"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Markham",
+    "description": "Markham buying runs to proportion, not panic: mostly economical ice melt, a little of the fast grade — and Chloride.ca supplies the whole spread across Ontario, winter and summer lines alike. Locally, Markham's tech-park campuses and arterial network keep commercial de-icing steady through the GTA winter.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Markham, Ontario"
+    },
+    "url": "https://chloride.ca/cities/markham"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Markham",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Markham",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Markham?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Markham and throughout Ontario, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Markham's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Markham, we typically recommend rock salt and NaCl — matched to your spreader, storage and the -11 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

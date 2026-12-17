@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Surrey",
+        "item": "https://chloride.ca/fr/villes/surrey"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Surrey",
+    "description": "Les hivers de Surrey sont courts, mais la glace arrive quand même — Chloride.ca garde les acheteurs du Colombie-Britannique approvisionnés en sel et grades peu corrosifs, plus du chlorure de traitement des eaux à l'année. Localement, la croissance rapide de Surrey amène un déglaçage ponctuel dans un hiver doux du Lower Mainland.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Surrey, British Columbia"
+    },
+    "url": "https://chloride.ca/fr/villes/surrey"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Surrey",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Surrey",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Surrey ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Surrey et partout au Colombie-Britannique, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Surrey ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Surrey, nous recommandons généralement rock salt et MgCl₂ — selon votre épandeur, votre entreposage et le froid local de 1 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Laval",
+        "item": "https://chloride.ca/fr/villes/laval"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Laval",
+    "description": "Chloride.ca garde Laval approvisionnée à travers un vrai hiver du Québec : sel en vrac au quotidien, CaCl₂ pour les pointes à -14 °C, tous formats, toute la saison. Localement, les artères insulaires de Laval et ses corridors commerciaux gardent le déglaçage actif au nord de Montréal.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Laval, Quebec"
+    },
+    "url": "https://chloride.ca/fr/villes/laval"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Laval",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Laval",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Laval ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Laval et tout le Québec sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Laval ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Laval, CaCl₂ et rock salt conviennent habituellement vu les creux de -14 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

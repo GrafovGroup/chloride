@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "London",
+        "item": "https://chloride.ca/fr/villes/london"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à London",
+    "description": "À London (Ontario), le mélange courant est le sel avec une réserve grand-froid — Chloride.ca fournit les deux, plus le chlorure d'abat-poussière et de traitement des eaux dans tous les formats. Localement, la position de London dans la zone de neige du lac Huron amène des épisodes de neige par effet de lac.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "London, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/london"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "London",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "London",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à London ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le chlorure est livré à London et partout au Ontario en vrac, liquide, en bac et ensaché, sur contrat saisonnier pour les gros volumes ou à la demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de London ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les hivers à -11 °C de London orientent généralement vers rock salt et NaCl — et nous adaptons grade, format et livraison à votre façon d'épandre et d'entreposer."
+        }
+      }
+    ]
+  }
+]

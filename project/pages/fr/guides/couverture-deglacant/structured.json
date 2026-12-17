@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides et ressources",
+        "item": "https://chloride.ca/fr/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Taux de couverture des fondants",
+        "item": "https://chloride.ca/fr/guides/couverture-deglacant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Taux de couverture des fondants",
+    "description": "Le taux de couverture est là où la plupart des budgets de fondant fuient discrètement : on épand généreusement, et le surplus ne fait pas fondre plus vite — il dilue trop, regèle et se disperse hors de la surface. La distance que parcourt réellement un sac ou une tonne dépend du produit, de la température et de l'état de la glace traitée, et bien doser réduit à la fois le coût et les dommages aux surfaces. Les valeurs ci-dessous sont des points de départ pour le chlorure de calcium, le sel gemme et le fondant mélangé; le bon chiffre pour votre site dépend du froid, du trafic qui compacte la glace, et du fait que vous mainteniez une surface dégagée ou récupériez une surface gelée.",
+    "inLanguage": "fr-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/fr/guides/couverture-deglacant"
+  }
+]

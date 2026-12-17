@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Ottawa",
+        "item": "https://chloride.ca/cities/ottawa"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Ottawa",
+    "description": "Ottawa operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Ontario. Locally, the capital's long freeze and the Queensway corridor mean steady winter volume and a real role for liquid pre-wetting.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Ottawa, Ontario"
+    },
+    "url": "https://chloride.ca/cities/ottawa"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Ottawa",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ottawa",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Ottawa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Ottawa and across Ontario in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Ottawa's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ottawa's -15 °C winters generally point to CaCl₂ and rock salt — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

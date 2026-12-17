@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Desiccant & Drying",
+        "item": "https://chloride.ca/applications/desiccant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Desiccant & Drying",
+    "description": "CaCl₂ is one of the most effective and economical desiccants there is — it pulls moisture from air and gases and keeps shipping containers, warehouses and industrial processes dry. Chloride.ca supplies desiccant-grade CaCl₂ in bulk and bagged formats to packagers and manufacturers across Canada. The same moisture-absorbing property that makes CaCl₂ a de-icer makes it one of the most economical industrial drying agents available, used everywhere from shipping-container desiccants to compressed-air and natural-gas drying — and the grade and form should follow how much water you need to pull and how the product is contained.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/desiccant"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is CaCl₂ a good desiccant?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — CaCl₂ is highly hygroscopic and absorbs many times its weight in moisture, making it one of the most cost-effective industrial desiccants for containers, warehouses and gas drying."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply desiccant-grade CaCl₂ in bulk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — anhydrous and high-concentration flake and pellet in bagged and bulk formats, delivered across Canada with documentation."
+        }
+      }
+    ]
+  }
+]

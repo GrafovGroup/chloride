@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Saint-Jean (T.-N.)",
+        "item": "https://chloride.ca/fr/villes/st-johns"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Saint-Jean (T.-N.)",
+    "description": "Chloride.ca garde Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les tempêtes de l'Atlantique Nord de Saint-Jean et son gel-dégel célèbre font de la livraison réactive la priorité.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Saint-Jean (T.-N.), Newfoundland and Labrador"
+    },
+    "url": "https://chloride.ca/fr/villes/st-johns"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Saint-Jean (T.-N.)",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saint-Jean (T.-N.)",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Saint-Jean (T.-N.) ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Saint-Jean (T.-N.) et tout le Terre-Neuve-et-Labrador sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Saint-Jean (T.-N.) ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Saint-Jean (T.-N.), rock salt et NaCl conviennent habituellement vu les creux de -9 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Vancouver",
+        "item": "https://chloride.ca/fr/villes/vancouver"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Vancouver",
+    "description": "Même avec un hiver doux à Vancouver, les matins glacés viennent — Chloride.ca fournit le déglaçant à l'échelle de l'événement et les grades peu corrosifs, plus le chlorure industriel à l'année au Colombie-Britannique. Localement, les hivers doux et pluvieux de Vancouver rendent le déglaçage occasionnel, avec des grades peu corrosifs près du port.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Vancouver, British Columbia"
+    },
+    "url": "https://chloride.ca/fr/villes/vancouver"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Vancouver",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vancouver",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Vancouver ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Vancouver et tout le Colombie-Britannique sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Vancouver ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Vancouver, rock salt et MgCl₂ conviennent habituellement vu les creux de 1 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

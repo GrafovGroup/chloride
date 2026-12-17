@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries We Supply",
+        "item": "https://chloride.ca/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Municipalities",
+        "item": "https://chloride.ca/industries/municipalities"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply for Municipalities",
+    "description": "Public-works departments and road authorities choose Chloride.ca for clearing highways, arterials and sidewalks safely and on budget. We match the right products and formats to the job and deliver to every province and territory.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/industries/municipalities"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you offer contract pricing for municipalities?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We hold seasonal and volume contract pricing for municipalities across Canada, with priority restock for established accounts. Contact us to set up an account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride products are best for municipalities?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your application and climate — our team will recommend the right grade and format. The products listed on this page are the most common starting point."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you deliver bulk road salt to municipal storage domes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we ship bulk pneumatic and live-bottom loads of rock salt and sodium chloride directly to municipal domes and yards, plus liquid calcium chloride brine for anti-icing, on seasonal contract with priority restock."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you keep municipal de-icing budgets predictable?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Seasonal contract volume pricing locks your per-tonne rate ahead of winter, so the budget holds even in a hard year, and a layered salt-plus-calcium program matches product to temperature to avoid overspending on premium de-icer."
+        }
+      }
+    ]
+  }
+]

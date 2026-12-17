@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Whitehorse",
+        "item": "https://chloride.ca/cities/whitehorse"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Whitehorse",
+    "description": "Deep cold defines winter here, so Chloride.ca builds Whitehorse's supply around the fast-acting CaCl₂ grades for the -22 °C days, backed by economical salt and bagged formats across Yukon. Locally, the Alaska Highway corridor and a winter that runs from October to April make Whitehorse supply planning about volume held in the territory, not trucked in mid-storm.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Whitehorse, Yukon"
+    },
+    "url": "https://chloride.ca/cities/whitehorse"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Whitehorse",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Whitehorse",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Whitehorse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Whitehorse and across Yukon in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Whitehorse's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Whitehorse's -22 °C winters generally point to CaCl₂ and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

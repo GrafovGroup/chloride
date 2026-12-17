@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kitchener",
+        "item": "https://chloride.ca/fr/villes/kitchener"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Kitchener",
+    "description": "L'approvisionnement hivernal de Kitchener tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Ontario. Localement, la base manufacturière de la région de Waterloo et son périphérique soutiennent un programme hivernal fiable.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Kitchener, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/kitchener"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Kitchener",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kitchener",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Kitchener ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Kitchener et partout au Ontario, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Kitchener ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Kitchener, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -12 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

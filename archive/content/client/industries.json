@@ -1,0 +1,360 @@
+[
+  {
+    "nameEn": "Municipalities",
+    "nameFr": "Municipalités",
+    "slug": "municipalities",
+    "paths": {
+      "en": "/industries/municipalities",
+      "fr": "/fr/industries/municipalites"
+    },
+    "image": {
+      "src": "/images/industries/municipalities.webp",
+      "altEn": "Municipal road salting with bulk chloride, Canada",
+      "altFr": "Salage routier municipal au chlorure en vrac, Canada"
+    },
+    "copy": {
+      "prods": [
+        "sodium-chloride",
+        "rock-salt",
+        "calcium-chloride"
+      ],
+      "apps": [
+        "de-icing",
+        "dust-control"
+      ],
+      "en": {
+        "lead": "Public-works departments and road authorities",
+        "need": "clearing highways, arterials and sidewalks safely and on budget",
+        "p1": "Municipal winter maintenance lives or dies on supply reliability. Chloride.ca keeps public-works yards stocked through the season with bulk rock salt and sodium chloride for high-volume road de-icing, plus calcium chloride for pre-wetting and the deep-cold events when straight salt stops working. Contract pricing locks your seasonal rate so the budget holds even in a hard winter. In practice the split is thermal: plain salt carries events down to about −9 °C, CaCl₂ extends the program to −32 °C, and 23 % brine pre-wetting keeps granules on the pavement instead of bouncing into the gutter.",
+        "p2": "We deliver bulk pneumatic and live-bottom loads directly to municipal storage domes, with brine-grade liquid calcium chloride for anti-icing programs. Every shipment carries current SDS and certificate of analysis for council and procurement records.",
+        "h3": "Building a cost-effective winter program",
+        "p3": "The economical municipal program is layered, not one-size-fits-all: a high-volume rock-salt base across open roads, brine pre-wetting to cut bounce and scatter and stretch each tonne, and faster calcium chloride reserved for intersections, hills, bridge decks and the coldest nights when salt has quit. Matching product to temperature — rather than over-buying premium de-icer for every lane — is where most public-works budgets find real savings without compromising road safety.",
+        "h4": "Procurement, documentation and reliability",
+        "p4": "Municipal buyers answer to councils and auditors, so documentation matters as much as melt performance. Every load ships with a current Safety Data Sheet and a certificate of analysis for the record, and seasonal contract pricing keeps the line item predictable through a hard winter. Priority restock for contracted yards means a back-to-back storm cycle never leaves a road authority short mid-event, which is the failure mode that turns a budget question into a public-safety one.",
+        "faq3": [
+          "Can you deliver bulk road salt to municipal storage domes?",
+          "Yes — we ship bulk pneumatic and live-bottom loads of rock salt and sodium chloride directly to municipal domes and yards, plus liquid calcium chloride brine for anti-icing, on seasonal contract with priority restock."
+        ],
+        "faq4": [
+          "How do you keep municipal de-icing budgets predictable?",
+          "Seasonal contract volume pricing locks your per-tonne rate ahead of winter, so the budget holds even in a hard year, and a layered salt-plus-calcium program matches product to temperature to avoid overspending on premium de-icer."
+        ]
+      },
+      "fr": {
+        "lead": "Les services de travaux publics et autorités routières",
+        "need": "dégager autoroutes, artères et trottoirs de façon sécuritaire et économique",
+        "p1": "L'entretien hivernal municipal repose sur la fiabilité de l'approvisionnement. Chloride.ca garde les cours de travaux publics approvisionnées toute la saison en sel gemme et chlorure de sodium en vrac pour le déglaçage routier à grand volume, plus du chlorure de calcium pour le prémouillage et les épisodes de grand froid où le sel seul cesse d'agir. Les prix contractuels fixent votre tarif saisonnier. En pratique, le partage est thermique : le sel couvre les épisodes jusqu'à environ −9 °C, le CaCl₂ étend le programme à −32 °C, et le prémouillage à la saumure à 23 % garde les granules sur la chaussée.",
+        "p2": "Nous livrons en vrac pneumatique et à fond mouvant directement aux dômes de stockage municipaux, avec saumure de chlorure de calcium liquide pour les programmes d'antigivrage. Chaque livraison inclut la FDS et le certificat d'analyse.",
+        "h3": "Bâtir un programme hivernal économique",
+        "p3": "Le programme municipal économique est en couches : une base de sel de voirie à grand volume sur les routes ouvertes, le prémouillage à la saumure pour réduire les pertes et étirer chaque tonne, et le chlorure de calcium plus rapide réservé aux intersections, côtes, tabliers de pont et nuits les plus froides où le sel a abandonné. Adapter le produit à la température — plutôt que de surpayer du déglaçant premium sur chaque voie — est là que les budgets de travaux publics trouvent de vraies économies sans compromettre la sécurité.",
+        "h4": "Approvisionnement, documentation et fiabilité",
+        "p4": "Les acheteurs municipaux répondent à des conseils et à des vérificateurs, alors la documentation compte autant que la fonte. Chaque chargement part avec une FDS à jour et un certificat d'analyse pour le dossier, et le prix contractuel saisonnier garde le poste budgétaire prévisible même lors d'un hiver rude. Le réapprovisionnement prioritaire des cours sous contrat fait qu'un cycle de tempêtes consécutives ne laisse jamais une autorité routière à court en plein épisode.",
+        "faq3": [
+          "Livrez-vous le sel de voirie en vrac aux dômes municipaux ?",
+          "Oui — nous expédions des chargements en vrac pneumatique et à fond mouvant de sel gemme et de chlorure de sodium directement aux dômes et cours, plus de la saumure de chlorure de calcium pour l'antigivrage, sur contrat saisonnier avec réapprovisionnement prioritaire."
+        ],
+        "faq4": [
+          "Comment gardez-vous les budgets de déglaçage prévisibles ?",
+          "Le prix contractuel par volume verrouille votre tarif à la tonne avant l'hiver, donc le budget tient même lors d'une année rude, et un programme en couches sel-plus-calcium adapte le produit à la température pour éviter de trop dépenser."
+        ]
+      }
+    }
+  },
+  {
+    "nameEn": "Snow & Ice Contractors",
+    "nameFr": "Entrepreneurs en déneigement",
+    "slug": "snow-ice-contractors",
+    "paths": {
+      "en": "/industries/snow-ice-contractors",
+      "fr": "/fr/industries/entrepreneurs-deneigement"
+    },
+    "image": {
+      "src": "/images/industries/snow-ice-contractors.webp",
+      "altEn": "Snow and ice contractor de-icing a commercial lot, Canada",
+      "altFr": "Entrepreneur en déneigement déglaçant un stationnement commercial, Canada"
+    },
+    "copy": {
+      "prods": [
+        "ice-melt-blend",
+        "calcium-chloride",
+        "rock-salt"
+      ],
+      "apps": [
+        "de-icing"
+      ],
+      "en": {
+        "lead": "Snow-and-ice management contractors",
+        "need": "keeping commercial lots, walkways and entrances clear and liability-free",
+        "p1": "For contractors, a missed ice event is a liability claim. Chloride.ca supplies the full range — bulk rock salt for lots, fast-acting calcium chloride for entrances and stairs, and palletized bagged ice-melt blend for crews to deploy by hand. Order bulk for your yard and bagged for the truck in a single delivery. Contractors typically run bulk for lots and 20 kg bags for walkways, holding CaCl₂ for the −20 °C nights when a callback would cost more than the product.",
+        "p2": "We hold seasonal contract pricing and priority restock for managed-property contractors, so a back-to-back storm cycle never leaves you short. Bagged product ships palletized and shrink-wrapped, ready for the route.",
+        "h3": "The right product for every surface",
+        "p3": "A contractor's sites are not uniform, and neither should the de-icer be. Open lots take bulk rock salt at maintenance rates; entrances, stairs and high-traffic walkways need fast-acting calcium chloride or a blended ice melt that works in deep cold and acts quickly where a slip is most likely to become a claim. Carrying the right product for each surface — rather than one compromise product everywhere — is what keeps a managed-property portfolio both safe and cost-controlled.",
+        "h4": "Storm-cycle reliability",
+        "p4": "Contractors live and die by being stocked when the call comes. We hold seasonal contract pricing and priority restock for managed-property accounts so a back-to-back storm cycle never leaves a crew short, and bagged product ships palletized and shrink-wrapped, ready to load straight onto the truck. Ordering bulk for the yard and bagged for the route on a single delivery keeps the whole operation simple at the busiest time of year.",
+        "faq3": [
+          "Can I order bulk and bagged de-icer on one delivery?",
+          "Yes — contractors routinely take bulk rock salt for the yard and palletized bagged ice melt for the trucks on a single delivery, so the whole route is stocked from one order."
+        ],
+        "faq4": [
+          "Do you guarantee restock during back-to-back storms?",
+          "Contracted contractor accounts get priority restock and locked seasonal pricing, specifically so a consecutive-storm cycle does not leave crews short when liability is highest."
+        ]
+      },
+      "fr": {
+        "lead": "Les entrepreneurs en gestion de la neige et de la glace",
+        "need": "garder stationnements, trottoirs et entrées dégagés et sans risque de responsabilité",
+        "p1": "Pour un entrepreneur, un épisode de glace manqué est une réclamation. Chloride.ca fournit toute la gamme — sel gemme en vrac pour les stationnements, chlorure de calcium à action rapide pour les entrées et escaliers, et fondant ensaché palettisé pour les équipes. Commandez le vrac pour la cour et l'ensaché pour le camion en une seule livraison. Les entrepreneurs utilisent le vrac pour les stationnements et les sacs de 20 kg pour les trottoirs, gardant le CaCl₂ pour les nuits à −20 °C.",
+        "p2": "Nous offrons des prix contractuels saisonniers et un réapprovisionnement prioritaire pour les entrepreneurs, afin qu'un cycle de tempêtes consécutives ne vous laisse jamais à court. Le produit ensaché part palettisé et emballé, prêt pour la route.",
+        "h3": "Le bon produit pour chaque surface",
+        "p3": "Les sites d'un entrepreneur ne sont pas uniformes, et le déglaçant ne devrait pas l'être non plus. Les stationnements ouverts prennent du sel gemme en vrac aux taux d'entretien; les entrées, escaliers et trottoirs achalandés exigent un chlorure de calcium à action rapide ou un fondant mélangé qui agit par grand froid là où une chute risque le plus de devenir une réclamation. Porter le bon produit pour chaque surface — plutôt qu'un seul compromis partout — garde un portefeuille sécuritaire et maîtrisé.",
+        "h4": "Fiabilité en cycle de tempêtes",
+        "p4": "Les entrepreneurs vivent du fait d'être approvisionnés quand l'appel arrive. Nous offrons prix contractuel saisonnier et réapprovisionnement prioritaire aux comptes de gestion de propriétés, pour qu'un cycle de tempêtes consécutives ne laisse jamais une équipe à court, et le produit ensaché part palettisé et emballé, prêt à charger sur le camion. Commander le vrac pour la cour et l'ensaché pour la route en une livraison garde l'opération simple au moment le plus chargé.",
+        "faq3": [
+          "Puis-je commander vrac et ensaché en une seule livraison ?",
+          "Oui — les entrepreneurs prennent couramment le sel gemme en vrac pour la cour et le fondant ensaché palettisé pour les camions en une livraison, pour approvisionner toute la route d'une commande."
+        ],
+        "faq4": [
+          "Garantissez-vous le réapprovisionnement durant des tempêtes consécutives ?",
+          "Les comptes d'entrepreneurs sous contrat obtiennent réapprovisionnement prioritaire et prix saisonnier verrouillé, justement pour qu'un cycle de tempêtes consécutives ne laisse pas les équipes à court quand la responsabilité est la plus élevée."
+        ]
+      }
+    }
+  },
+  {
+    "nameEn": "Road Construction",
+    "nameFr": "Construction routière",
+    "slug": "road-construction",
+    "paths": {
+      "en": "/industries/road-construction",
+      "fr": "/fr/industries/construction-routiere"
+    },
+    "image": {
+      "src": "/images/industries/road-construction.webp",
+      "altEn": "Road maintenance crew applying chloride de-icer, Canada",
+      "altFr": "Équipe d’entretien routier appliquant un déglaçant au chlorure, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "magnesium-chloride"
+      ],
+      "apps": [
+        "dust-control"
+      ],
+      "en": {
+        "lead": "Road builders, graders and aggregate operations",
+        "need": "controlling dust and stabilizing haul roads and gravel surfaces",
+        "p1": "On active grade and haul roads, dust is a safety, equipment and compliance problem. Calcium and magnesium chloride bind gravel fines for weeks, cutting water-truck passes, slowing washboarding and reducing aggregate loss. The same chemistry aids base stabilization and compaction in dry conditions. Winter earthworks also take standard de-icing product for haul-road access. A single application of 35 % CaCl₂ liquid or MgCl₂ flake after grading typically holds a gravel surface through the dry season.",
+        "p2": "We supply liquid chloride for spray-bar application and flake for spreaders, in bulk and tote volumes delivered to the site. Our team helps dial in application rates for your traffic load and climate.",
+        "h3": "Dust control that protects equipment and schedule",
+        "p3": "On an active grade, dust is more than a nuisance — it abrades equipment, cuts visibility for operators, and triggers compliance and neighbour complaints. A timed calcium or magnesium chloride application binds the surface fines for weeks, so haul roads stay drivable and grading crews are freed for productive work instead of constant watering. The reduction in water-truck passes alone often covers the chloride cost over a dry season.",
+        "h4": "Base stabilization and application support",
+        "p4": "Beyond dust suppression, chloride's moisture-holding action aids compaction and base stabilization in dry conditions, helping a gravel surface hold its shape under load. We supply liquid for spray-bar distribution and flake for spreaders in bulk and tote volumes delivered to the site, and our team helps set application rates to your traffic load, climate and surface so you neither under-treat and ravel nor over-apply and waste.",
+        "faq3": [
+          "How long does a dust-control treatment last on a haul road?",
+          "A correctly timed calcium or magnesium chloride application typically holds through most of a dry season, with heavy traffic occasionally calling for a lighter mid-season top-up rather than a full re-treatment."
+        ],
+        "faq4": [
+          "Do you supply chloride for base stabilization as well as dust control?",
+          "Yes — the same calcium and magnesium chloride that suppresses dust aids compaction and base stabilization in dry conditions; we supply liquid and flake in bulk and tote and advise on rates."
+        ]
+      },
+      "fr": {
+        "lead": "Les constructeurs routiers, niveleuses et exploitations de granulats",
+        "need": "maîtriser la poussière et stabiliser les chemins de halage et surfaces de gravier",
+        "p1": "Sur les chantiers et chemins de halage, la poussière est un enjeu de sécurité, d'équipement et de conformité. Le chlorure de calcium et de magnésium fixe les fines pendant des semaines, réduisant les passages de camion-citerne, la tôle ondulée et la perte de granulat. La même chimie aide à la stabilisation de la fondation par temps sec. Une seule application de CaCl₂ liquide à 35 % ou de flocons de MgCl₂ après nivelage tient généralement une surface de gravier toute la saison sèche. Les chantiers d'hiver prennent aussi du produit de déglaçage standard pour l'accès.",
+        "p2": "Nous fournissons du chlorure liquide pour rampe de pulvérisation et des flocons pour épandeurs, en vrac et en bac livrés au chantier. Notre équipe ajuste les taux d'application selon votre trafic et votre climat.",
+        "h3": "Un abat-poussière qui protège équipement et calendrier",
+        "p3": "Sur un chantier actif, la poussière est plus qu'une nuisance — elle use l'équipement, réduit la visibilité des opérateurs et déclenche enjeux de conformité et plaintes du voisinage. Une application synchronisée de chlorure de calcium ou de magnésium lie les fines de surface des semaines durant, gardant les chemins de halage carrossables et libérant les niveleuses pour du travail productif plutôt qu'un arrosage constant. La seule réduction des passages de camion-citerne couvre souvent le coût du chlorure sur une saison sèche.",
+        "h4": "Stabilisation de fondation et soutien technique",
+        "p4": "Au-delà de la suppression de poussière, l'action hygroscopique du chlorure aide à la compaction et à la stabilisation de fondation par temps sec, aidant une surface de gravier à garder sa forme sous charge. Nous fournissons le liquide pour rampe de pulvérisation et les flocons pour épandeurs en vrac et en bac livrés au chantier, et notre équipe ajuste les taux selon votre trafic, votre climat et votre surface pour ne ni sous-traiter ni surdoser.",
+        "faq3": [
+          "Combien de temps tient un traitement d'abat-poussière sur un chemin de halage ?",
+          "Une application de chlorure de calcium ou de magnésium bien synchronisée tient généralement la majeure partie d'une saison sèche, un trafic intense exigeant parfois une retouche légère de mi-saison plutôt qu'un traitement complet."
+        ],
+        "faq4": [
+          "Fournissez-vous du chlorure pour la stabilisation de fondation ?",
+          "Oui — le même chlorure de calcium et de magnésium qui supprime la poussière aide à la compaction et à la stabilisation par temps sec; nous le fournissons en liquide et flocons, en vrac et en bac, et conseillons sur les taux."
+        ]
+      }
+    }
+  },
+  {
+    "nameEn": "Water Treatment Facilities",
+    "nameFr": "Usines de traitement des eaux",
+    "slug": "water-treatment-facilities",
+    "paths": {
+      "en": "/industries/water-treatment-facilities",
+      "fr": "/fr/industries/usines-traitement-eaux"
+    },
+    "image": {
+      "src": "/images/industries/water-treatment-facilities.webp",
+      "altEn": "Liquid chloride brine for water-treatment facilities, Canada",
+      "altFr": "Saumure de chlorure liquide pour usines de traitement des eaux, Canada"
+    },
+    "copy": {
+      "prods": [
+        "sodium-chloride",
+        "potassium-chloride"
+      ],
+      "apps": [
+        "water-treatment"
+      ],
+      "en": {
+        "lead": "Municipal and industrial water-treatment operators",
+        "need": "softening, ion-exchange regeneration and process water",
+        "p1": "Water-treatment plants and large softening systems run on a steady supply of high-purity sodium chloride and potassium chloride. Chloride.ca supplies solar and evaporated grades for ion-exchange regeneration, with potassium chloride for sodium-restricted and food-adjacent applications. Softener systems regenerate on high-purity NaCl brine, with KCl substituting wherever sodium must stay out of the discharge stream. Brine regeneration typically runs at 10 % concentration, and treatment-grade purity reaches 99 %.",
+        "p2": "We deliver bagged, tote and bulk volumes on a scheduled-replenishment basis so regeneration cycles never run dry, with certificates of analysis to satisfy regulatory and audit requirements.",
+        "h3": "Purity and grade selection",
+        "p3": "Treatment salt is not interchangeable with de-icing salt. Ion-exchange regeneration needs clean, high-purity sodium chloride — solar or evaporated grade — that dissolves with minimal residue to avoid fouling the resin and the brine system. Where sodium in the treated water or the discharge is restricted, potassium chloride substitutes directly. We supply both, and a certificate of analysis on every treatment-grade shipment so operators can document purity for regulators and internal audits.",
+        "h4": "Scheduled replenishment for continuous plants",
+        "p4": "A treatment plant cannot pause for a salt delivery, so supply reliability is the whole game. We deliver bagged, tote and bulk volumes on a scheduled-replenishment basis timed to your regeneration cycles, so the brine tanks never run dry between cycles. For larger municipal and industrial systems, bulk delivery with standing-order scheduling removes the manual reordering that risks a missed cycle and an out-of-spec result downstream.",
+        "faq3": [
+          "What grade of salt do water-treatment plants need?",
+          "High-purity sodium chloride — solar or evaporated grade — for ion-exchange regeneration, or potassium chloride where sodium is restricted. Both ship with a certificate of analysis for regulatory documentation."
+        ],
+        "faq4": [
+          "Can you set up scheduled salt delivery for a treatment plant?",
+          "Yes — we deliver bagged, tote and bulk treatment salt on a standing replenishment schedule timed to your regeneration cycles, so the system never runs dry between deliveries."
+        ]
+      },
+      "fr": {
+        "lead": "Les exploitants de traitement des eaux municipaux et industriels",
+        "need": "l'adoucissement, la régénération par échange d'ions et les eaux de procédé",
+        "p1": "Les usines de traitement et les grands systèmes d'adoucissement reposent sur un approvisionnement constant en chlorure de sodium et de potassium de haute pureté. Chloride.ca fournit des grades solaires et évaporés pour la régénération par échange d'ions, avec du chlorure de potassium pour les applications à teneur réduite en sodium. Les systèmes adoucisseurs se régénèrent à la saumure de NaCl de haute pureté, le KCl prenant le relais là où le sodium doit rester hors du rejet. La régénération à la saumure se fait typiquement à 10 % de concentration, et la pureté des grades de traitement atteint 99 %.",
+        "p2": "Nous livrons en sacs, en bacs et en vrac selon un réapprovisionnement planifié pour que les cycles de régénération ne manquent jamais, avec certificats d'analyse pour répondre aux exigences réglementaires et d'audit.",
+        "h3": "Pureté et choix du grade",
+        "p3": "Le sel de traitement n'est pas interchangeable avec le sel de déglaçage. La régénération par échange d'ions exige un chlorure de sodium propre et de haute pureté — grade solaire ou évaporé — qui se dissout avec un résidu minimal pour ne pas encrasser la résine ni le système de saumure. Là où le sodium dans l'eau traitée ou le rejet est restreint, le chlorure de potassium le remplace directement. Nous fournissons les deux, avec certificat d'analyse sur chaque livraison de grade traitement.",
+        "h4": "Réapprovisionnement planifié pour usines en continu",
+        "p4": "Une usine de traitement ne peut s'arrêter pour attendre une livraison de sel, alors la fiabilité d'approvisionnement est tout l'enjeu. Nous livrons en sacs, en bacs et en vrac selon un réapprovisionnement planifié et synchronisé à vos cycles de régénération, pour que les bacs à saumure ne sèchent jamais entre les cycles. Pour les grands systèmes municipaux et industriels, la livraison en vrac sur commande permanente élimine la recommande manuelle qui risque un cycle manqué et un résultat hors norme en aval.",
+        "faq3": [
+          "Quel grade de sel faut-il aux usines de traitement des eaux ?",
+          "Du chlorure de sodium de haute pureté — grade solaire ou évaporé — pour la régénération par échange d'ions, ou du chlorure de potassium là où le sodium est restreint. Les deux sont livrés avec certificat d'analyse pour la documentation réglementaire."
+        ],
+        "faq4": [
+          "Pouvez-vous établir une livraison de sel planifiée pour une usine ?",
+          "Oui — nous livrons le sel de traitement en sacs, en bacs et en vrac sur calendrier permanent synchronisé à vos cycles de régénération, pour que le système ne sèche jamais entre les livraisons."
+        ]
+      }
+    }
+  },
+  {
+    "nameEn": "Oil & Gas",
+    "nameFr": "Pétrole et gaz",
+    "slug": "oil-gas",
+    "paths": {
+      "en": "/industries/oil-gas",
+      "fr": "/fr/industries/petrole-gaz"
+    },
+    "image": {
+      "src": "/images/industries/oil-gas.webp",
+      "altEn": "Bulk chloride supply depot for oil and gas operations, Canada",
+      "altFr": "Dépôt d’approvisionnement en chlorure pour le secteur pétrolier et gazier, Canada"
+    },
+    "copy": {
+      "prods": [
+        "calcium-chloride",
+        "potassium-chloride"
+      ],
+      "apps": [
+        "industrial"
+      ],
+      "en": {
+        "lead": "Drilling, completion and well-servicing operators",
+        "need": "brine fluids, density control and clay stabilization",
+        "p1": "Oilfield operations rely on chloride brines for completion fluids, density control and clay-inhibiting systems. Chloride.ca supplies high-grade calcium chloride and potassium chloride for brine make-up, in bulk solid and concentrated liquid for blending at the wellsite. Lease sites take de-icing product for winter access, and CaCl₂ brines are the workhorse completion and workover fluids, and lease roads get the same 35 % liquid used on municipal gravel.",
+        "p2": "We move product to remote service areas across Western Canada and the territories, coordinating logistics around lease access and turnaround windows, with full documentation on every load. Completion brines run to 1.39 s.g. with CaCl₂ alone.",
+        "h3": "Brine make-up and clay control",
+        "p3": "Chloride brines do real work downhole: calcium chloride raises fluid density for pressure control, and potassium chloride inhibits the swelling of reactive clays that would otherwise destabilize the formation. Both depend on consistent grade and concentration, because the brine's density and inhibition properties are only as reliable as the salt going into them. We supply high-grade calcium and potassium chloride as bulk solid and concentrated liquid for blending at the wellsite.",
+        "h4": "Logistics to remote service areas",
+        "p4": "Oilfield supply is as much a logistics problem as a chemistry one. We move product to remote service areas across Western Canada and the territories, coordinating around lease access, road bans and tight turnaround windows so a completion is not waiting on brine. Every load arrives with full documentation, and our team plans delivery against your program schedule rather than leaving resupply to chance on a remote lease.",
+        "faq3": [
+          "What chloride products are used in drilling and completion fluids?",
+          "Calcium chloride for density and pressure control and potassium chloride for clay stabilization are the two workhorses; we supply both as bulk solid and concentrated liquid for wellsite blending."
+        ],
+        "faq4": [
+          "Can you deliver to remote oilfield service areas?",
+          "Yes — we coordinate logistics to remote sites across Western Canada and the territories around lease access and turnaround windows, with full documentation on every load."
+        ]
+      },
+      "fr": {
+        "lead": "Les opérateurs de forage, complétion et entretien de puits",
+        "need": "les fluides de saumure, le contrôle de densité et la stabilisation des argiles",
+        "p1": "Les opérations pétrolières et gazières reposent sur les saumures de chlorure pour les fluides de complétion, le contrôle de densité et l'inhibition des argiles. Chloride.ca fournit du chlorure de calcium et de potassium de haut grade pour la préparation de saumure, en solide vrac et en liquide concentré pour mélange au puits. Les saumures de CaCl₂ sont les fluides de complétion courants, et les chemins de site reçoivent le même liquide à 35 % que le gravier municipal.",
+        "p2": "Nous acheminons le produit vers des zones éloignées de l'Ouest canadien et des territoires, en coordonnant la logistique selon l'accès aux baux et les fenêtres d'intervention, avec documentation complète à chaque chargement. Les saumures de complétion atteignent une densité de 1,39 avec le CaCl₂ seul.",
+        "h3": "Préparation de saumure et contrôle des argiles",
+        "p3": "Les saumures de chlorure font un vrai travail en fond de puits : le chlorure de calcium augmente la densité du fluide pour le contrôle de pression, et le chlorure de potassium inhibe le gonflement des argiles réactives qui déstabiliseraient autrement la formation. Les deux dépendent d'un grade et d'une concentration constants, car la densité et l'inhibition de la saumure ne valent que le sel qui les compose. Nous fournissons du chlorure de calcium et de potassium de haut grade en solide vrac et liquide concentré pour mélange au puits.",
+        "h4": "Logistique vers les zones éloignées",
+        "p4": "L'approvisionnement pétrolier est autant un problème de logistique que de chimie. Nous acheminons le produit vers des zones éloignées de l'Ouest canadien et des territoires, en coordonnant selon l'accès aux baux, les restrictions routières et des fenêtres d'intervention serrées pour qu'une complétion n'attende pas la saumure. Chaque chargement arrive avec documentation complète, et notre équipe planifie la livraison selon votre programme plutôt que de laisser le réapprovisionnement au hasard sur un bail isolé.",
+        "faq3": [
+          "Quels produits de chlorure servent aux fluides de forage et de complétion ?",
+          "Le chlorure de calcium pour la densité et le contrôle de pression et le chlorure de potassium pour la stabilisation des argiles sont les deux piliers; nous fournissons les deux en solide vrac et liquide concentré pour mélange au puits."
+        ],
+        "faq4": [
+          "Livrez-vous aux zones de service pétrolières éloignées ?",
+          "Oui — nous coordonnons la logistique vers des sites éloignés de l'Ouest canadien et des territoires selon l'accès aux baux et les fenêtres d'intervention, avec documentation complète à chaque chargement."
+        ]
+      }
+    }
+  },
+  {
+    "nameEn": "Agriculture & Food",
+    "nameFr": "Agriculture et alimentaire",
+    "slug": "agriculture-food",
+    "paths": {
+      "en": "/industries/agriculture-food",
+      "fr": "/fr/industries/agriculture-alimentation"
+    },
+    "image": {
+      "src": "/images/industries/agriculture-food.webp",
+      "altEn": "Bagged chloride and traction products for agriculture, Canada",
+      "altFr": "Chlorure ensaché et produits de traction pour l’agriculture, Canada"
+    },
+    "copy": {
+      "prods": [
+        "sodium-chloride",
+        "potassium-chloride"
+      ],
+      "apps": [
+        "dust-control",
+        "water-treatment"
+      ],
+      "en": {
+        "lead": "Farms, feedlots and food processors",
+        "need": "livestock salt, food-grade chloride and farm-road dust control",
+        "p1": "Agriculture runs on chloride in more ways than one: loose and block salt for livestock, food-grade sodium chloride for processing and brining, potassium chloride as a sodium alternative, and calcium chloride for dust control on farm lanes and yards. Feed operations move salt in 20 kg bags and blocks, while food plants take NaCl and KCl at food-grade purity with certificates of analysis.",
+        "p2": "Chloride.ca delivers bagged, tote and bulk volumes to rural operations across the country, with food-grade certification where required and seasonal pricing for larger farm and processor accounts.",
+        "h3": "From livestock salt to food-grade chloride",
+        "p3": "Agriculture's chloride needs span a wide range of grades. Loose and block sodium chloride supplies livestock; food-grade sodium and potassium chloride serve processing, brining and curing; potassium chloride doubles as a low-sodium alternative and a potash nutrient input; and calcium chloride keeps dust down on farm lanes and yards. Matching the right grade to each use — feed, food or field — matters, because a technical de-icing grade has no place in a food process or a feed bunk.",
+        "h4": "Rural delivery and food-grade documentation",
+        "p4": "Farms and processors are spread across the country and often off the beaten path, so dependable rural delivery is part of the value. We ship bagged, tote and bulk volumes to rural operations nationwide, with food-grade certification and a certificate of analysis where the application requires it, and seasonal pricing for larger farm and processor accounts. One supplier across feed, food and field grades keeps ordering and documentation simple.",
+        "faq3": [
+          "Do you supply food-grade chloride for food processing?",
+          "Yes — food-grade sodium and potassium chloride for brining, curing and processing, meeting recognized purity standards with a certificate of analysis, distinct from the technical de-icing grade."
+        ],
+        "faq4": [
+          "Can you deliver salt and chloride to rural farm operations?",
+          "Yes — bagged, tote and bulk volumes ship to rural operations across the country, with seasonal pricing for larger farm and processor accounts and food-grade documentation where needed."
+        ]
+      },
+      "fr": {
+        "lead": "Les fermes, parcs d'engraissement et transformateurs alimentaires",
+        "need": "le sel pour bétail, le chlorure de qualité alimentaire et l'abat-poussière des chemins de ferme",
+        "p1": "L'agriculture utilise le chlorure de bien des façons : sel en vrac et en blocs pour le bétail, chlorure de sodium de qualité alimentaire pour la transformation et la saumure, chlorure de potassium comme substitut au sodium, et chlorure de calcium pour l'abat-poussière des allées et cours de ferme. Les exploitations déplacent le sel en sacs de 20 kg et en blocs, tandis que les usines alimentaires reçoivent le NaCl et le KCl de pureté alimentaire avec certificats d'analyse.",
+        "p2": "Chloride.ca livre en sacs, en bacs et en vrac aux exploitations rurales partout au pays, avec certification de qualité alimentaire au besoin et prix saisonniers pour les grands comptes agricoles et de transformation.",
+        "h3": "Du sel pour bétail au chlorure alimentaire",
+        "p3": "Les besoins agricoles en chlorure couvrent un large éventail de grades. Le chlorure de sodium en vrac et en blocs nourrit le bétail; le sodium et le potassium de qualité alimentaire servent à la transformation, au saumurage et à la salaison; le chlorure de potassium fait double emploi comme alternative faible en sodium et apport de potasse; et le chlorure de calcium maîtrise la poussière des allées et cours de ferme. Adapter le bon grade à chaque usage — alimentation animale, aliments ou champ — importe, car un grade technique de déglaçage n'a pas sa place dans un procédé alimentaire.",
+        "h4": "Livraison rurale et documentation alimentaire",
+        "p4": "Fermes et transformateurs sont dispersés à travers le pays et souvent hors des sentiers battus, alors une livraison rurale fiable fait partie de la valeur. Nous expédions en sacs, en bacs et en vrac aux exploitations rurales partout au pays, avec certification de qualité alimentaire et certificat d'analyse là où l'application l'exige, et prix saisonniers pour les grands comptes. Un seul fournisseur pour les grades d'alimentation, d'aliments et de champ garde commandes et documentation simples.",
+        "faq3": [
+          "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ?",
+          "Oui — chlorure de sodium et de potassium de qualité alimentaire pour le saumurage, la salaison et la transformation, conformes aux normes de pureté reconnues avec certificat d'analyse, distincts du grade technique de déglaçage."
+        ],
+        "faq4": [
+          "Livrez-vous le sel et le chlorure aux exploitations rurales ?",
+          "Oui — en sacs, en bacs et en vrac partout au pays, avec prix saisonniers pour les grands comptes agricoles et de transformation et documentation alimentaire au besoin."
+        ]
+      }
+    }
+  }
+]

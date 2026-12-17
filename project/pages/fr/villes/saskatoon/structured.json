@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Saskatoon",
+        "item": "https://chloride.ca/fr/villes/saskatoon"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Saskatoon",
+    "description": "Le froid de Saskatoon atteint -22 °C, bien au-delà du sel — Chloride.ca fournit les grades grand-froid et peu corrosifs qui gardent routes et stationnements dégagés partout au Saskatchewan. Localement, les hivers de −22 °C de Saskatoon et les ponts de la rivière jumellent déglaçage extrême et abat-poussière.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Saskatoon, Saskatchewan"
+    },
+    "url": "https://chloride.ca/fr/villes/saskatoon"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Saskatoon",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saskatoon",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Saskatoon ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Saskatoon et tout le Saskatchewan sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Saskatoon ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Saskatoon, CaCl₂ et MgCl₂ conviennent habituellement vu les creux de -22 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

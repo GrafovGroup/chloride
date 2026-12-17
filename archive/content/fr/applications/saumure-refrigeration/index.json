@@ -1,0 +1,1038 @@
+{
+  "url": "https://chloride.ca/fr/applications/saumure-refrigeration",
+  "path": "/fr/applications/saumure-refrigeration",
+  "language": "fr-CA",
+  "kind": "Application",
+  "source": "site/fr/applications/saumure-refrigeration/index.html",
+  "sha256": "8e3feb43a9457bafa5a20221495872ce3fed5bb9e2384b56c09543658366e71b",
+  "title": "Saumure de chlorure de calcium | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Chlorure de calcium pour saumure de réfrigération — patinoires, entrepôts frigorifiques — fournisseur au Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Saumure de chlorure de calcium"
+    },
+    {
+      "property": "og:description",
+      "content": "Chlorure de calcium pour saumure de réfrigération — patinoires, entrepôts frigorifiques — fournisseur au Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/applications/saumure-refrigeration"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Saumure de chlorure de calcium"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Chlorure de calcium pour saumure de réfrigération — patinoires, entrepôts frigorifiques — fournisseur au Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/applications/saumure-refrigeration"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/applications/refrigeration-brine"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/applications/saumure-refrigeration"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/applications/refrigeration-brine"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Applications du chlorure",
+          "item": "https://chloride.ca/fr/applications"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Réfrigération et saumure",
+          "item": "https://chloride.ca/fr/applications/saumure-refrigeration"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Chlorure pour Réfrigération et saumure",
+      "description": "La saumure de chlorure de calcium est le caloporteur secondaire de choix en réfrigération industrielle — patinoires, entrepôts frigorifiques, usines agroalimentaires et refroidissement de procédé — car elle reste liquide et transporte bien le froid sous 0 °C. Chloride.ca fournit le chlorure de calcium pour la préparation et l'appoint de saumure au Canada. Dans une boucle de réfrigération, la saumure n'est pas un consommable à acheter au prix — sa concentration et sa pureté fixent le point de congélation et protègent l'équipement — la priorité est donc un produit constant et documenté, livré de la même façon chaque fois.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "url": "https://chloride.ca/fr/applications/saumure-refrigeration"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelle concentration de saumure me faut-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cela dépend de votre température cible — une saumure de chlorure de calcium reste liquide jusqu'à environ −40 °C près de 29 % de concentration. Nous aidons à régler et maintenir la bonne densité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fournissez-vous le chlorure de calcium pour patinoires et entrepôts frigorifiques ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui — en vrac et ensaché pour la préparation et l'appoint de saumure, partout au Canada, avec documentation et conseils de concentration."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Saumure de chlorure de calcium pour la réfrigération"
+    },
+    {
+      "tag": "h2",
+      "text": "Pourquoi la saumure de chlorure de calcium"
+    },
+    {
+      "tag": "h2",
+      "text": "Préparation, concentration et approvisionnement"
+    },
+    {
+      "tag": "h2",
+      "text": "Pourquoi la saumure de chlorure de calcium"
+    },
+    {
+      "tag": "h2",
+      "text": "Concentration, pureté et approvisionnement"
+    },
+    {
+      "tag": "h2",
+      "text": "Conseils d'application"
+    },
+    {
+      "tag": "h2",
+      "text": "Produits recommandés"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Applications du chlorure"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Réfrigération et saumure"
+        },
+        {
+          "tag": "h1",
+          "text": "Saumure de chlorure de calcium pour la réfrigération"
+        },
+        {
+          "tag": "p",
+          "text": "La saumure de chlorure de calcium est le caloporteur secondaire de choix en réfrigération industrielle — patinoires, entrepôts frigorifiques, usines agroalimentaires et refroidissement de procédé — car elle reste liquide et transporte bien le froid sous 0 °C. Chloride.ca fournit le chlorure de calcium pour la préparation et l'appoint de saumure au Canada. Dans une boucle de réfrigération, la saumure n'est pas un consommable à acheter au prix — sa concentration et sa pureté fixent le point de congélation et protègent l'équipement — la priorité est donc un produit constant et documenté, livré de la même façon chaque fois."
+        },
+        {
+          "tag": "a",
+          "text": "Obtenir une soumission"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Pourquoi la saumure de chlorure de calcium"
+        },
+        {
+          "tag": "p",
+          "text": "À la bonne concentration, une saumure de chlorure de calcium résiste au gel jusqu'à environ −40 °C, transférant le froid de la centrale aux patinoires, refroidisseurs et boucles de procédé sans geler. Économique et bien connue, elle s'entretient facilement en surveillant concentration et inhibiteurs."
+        },
+        {
+          "tag": "h2",
+          "text": "Préparation, concentration et approvisionnement"
+        },
+        {
+          "tag": "p",
+          "text": "Nous fournissons le chlorure de calcium en flocons et granules pour la préparation et l'appoint de saumure, avec conseils sur la densité cible et l'inhibition de la corrosion. Livraison en vrac et ensaché partout au pays."
+        },
+        {
+          "tag": "h2",
+          "text": "Pourquoi la saumure de chlorure de calcium"
+        },
+        {
+          "tag": "p",
+          "text": "La saumure de chlorure de calcium est privilégiée en réfrigération industrielle parce qu'elle reste liquide à très basse température — une saumure bien dosée transporte le froid bien sous le point de congélation de l'eau sans se solidifier dans les conduites. Elle devient un fluide caloporteur de boucle secondaire fiable pour l'entreposage frigorifique, les patinoires, la transformation alimentaire et le refroidissement de procédé, là où un fluide qui gèle ou épaissit arrêterait le système."
+        },
+        {
+          "tag": "h2",
+          "text": "Concentration, pureté et approvisionnement"
+        },
+        {
+          "tag": "p",
+          "text": "La performance de la saumure repose sur la concentration : elle fixe le point de congélation et influence l'effet de la saumure sur les pompes et la tuyauterie. Une pureté constante et documentée garde ce point prévisible d'un lot à l'autre, d'où l'importance d'un fournisseur qui livre le même grade chaque fois avec certificat d'analyse. Chloride.ca fournit le chlorure de calcium pour préparation et appoint de saumure en vrac, liquide et ensaché partout au pays."
+        },
+        {
+          "tag": "h2",
+          "text": "Conseils d'application"
+        },
+        {
+          "tag": "td",
+          "text": "Point de congélation typique"
+        },
+        {
+          "tag": "td",
+          "text": "jusqu'à ~−40 °C à ~29 % CaCl₂"
+        },
+        {
+          "tag": "td",
+          "text": "Entretien"
+        },
+        {
+          "tag": "td",
+          "text": "Surveiller la densité et le niveau d'inhibiteur"
+        },
+        {
+          "tag": "h2",
+          "text": "Produits recommandés"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de calcium"
+        },
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Quelle concentration de saumure me faut-il ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Cela dépend de votre température cible — une saumure de chlorure de calcium reste liquide jusqu'à environ −40 °C près de 29 % de concentration. Nous aidons à régler et maintenir la bonne densité."
+        },
+        {
+          "tag": "button",
+          "text": "Fournissez-vous le chlorure de calcium pour patinoires et entrepôts frigorifiques ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Oui — en vrac et ensaché pour la préparation et l'appoint de saumure, partout au Canada, avec documentation et conseils de concentration."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quelle concentration de saumure me faut-il ?",
+      "answer": "Cela dépend de votre température cible — une saumure de chlorure de calcium reste liquide jusqu'à environ −40 °C près de 29 % de concentration. Nous aidons à régler et maintenir la bonne densité.",
+      "expanded": true
+    },
+    {
+      "question": "Fournissez-vous le chlorure de calcium pour patinoires et entrepôts frigorifiques ?",
+      "answer": "Oui — en vrac et ensaché pour la préparation et l'appoint de saumure, partout au Canada, avec documentation et conseils de concentration.",
+      "expanded": false
+    }
+  ],
+  "tables": [
+    {
+      "heading": "Conseils d'application",
+      "rows": [
+        [
+          "Point de congélation typique",
+          "jusqu'à ~−40 °C à ~29 % CaCl₂"
+        ],
+        [
+          "Entretien",
+          "Surveiller la densité et le niveau d'inhibiteur"
+        ]
+      ]
+    }
+  ],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_4dbsnpfeivb_-panel-0",
+        "id": "_R_4dbsnpfeivb_-btn-0"
+      },
+      "label": "Quelle concentration de saumure me faut-il ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_4dbsnpfeivb_-panel-1",
+        "id": "_R_4dbsnpfeivb_-btn-1"
+      },
+      "label": "Fournissez-vous le chlorure de calcium pour patinoires et entrepôts frigorifiques ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/applications/refrigeration-brine.webp",
+      "attributes": {
+        "alt": "Réservoirs de saumure de chlorure de calcium en réfrigération, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/applications/refrigeration-brine"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/applications/refrigeration-brine"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Applications du chlorure",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Obtenir une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Chlorure de calcium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_4dbsnpfeivb_-btn-0",
+    "_R_4dbsnpfeivb_-panel-0",
+    "_R_4dbsnpfeivb_-btn-1",
+    "_R_4dbsnpfeivb_-panel-1"
+  ],
+  "highlights": [
+    "−40 °C"
+  ]
+}

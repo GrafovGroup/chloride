@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Moncton",
+        "item": "https://chloride.ca/fr/villes/moncton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Moncton",
+    "description": "Les opérations de Moncton obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Nouveau-Brunswick. Localement, les hivers de −14 °C de Moncton et sa logistique de ville-carrefour ancrent un programme maritime fiable.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Moncton, New Brunswick"
+    },
+    "url": "https://chloride.ca/fr/villes/moncton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Moncton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Moncton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Moncton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le chlorure est livré à Moncton et partout au Nouveau-Brunswick en vrac, liquide, en bac et ensaché, sur contrat saisonnier pour les gros volumes ou à la demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Moncton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les hivers à -14 °C de Moncton orientent généralement vers CaCl₂ et rock salt — et nous adaptons grade, format et livraison à votre façon d'épandre et d'entreposer."
+        }
+      }
+    ]
+  }
+]

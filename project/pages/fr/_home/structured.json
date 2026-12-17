@@ -1,0 +1,82 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Chloride.ca",
+    "url": "https://chloride.ca",
+    "description": "Canada-wide B2B supplier of bulk and bagged chloride products for de-icing, dust control and water treatment.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "telephone": "+1-833-402-4567"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride chemical supply",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "description": "Supply of calcium, magnesium, sodium and potassium chloride for de-icing, dust control and water treatment — bulk, liquid, tote and bagged."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure Chloride.ca fournit-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nous fournissons du chlorure de calcium, de magnésium, de sodium (sel gemme) et de potassium, ainsi que des mélanges de fonte de glace — en vrac, en saumure liquide, en tote et ensaché pour le déglaçage, l’abat-poussière, le traitement des eaux et l’usage industriel partout au Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Chloride.ca est un fournisseur pancanadien desservant les dix provinces et les territoires. Nous expédions du chlorure en vrac et ensaché, sur contrat ou à la demande, avec soumission le jour même et livraison coordonnée à votre site."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Puis-je acheter du chlorure en vrac et ensaché ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les deux. Nous fournissons des chargements en vrac et de la saumure liquide pour les opérations à fort volume comme les municipalités et les entrepreneurs, ainsi que du produit ensaché sur palette pour les installations qui ont besoin de plus petites quantités. La quantité et le format sont établis par soumission."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre le chlorure de calcium et le sel gemme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le sel gemme (chlorure de sodium) est le choix économique pour le déglaçage courant jusqu’à environ -7 °C. Le chlorure de calcium agit à des températures bien plus froides, dégage de la chaleur en se dissolvant et agit plus vite, ce qui en fait le choix pour les grands froids et les surfaces prioritaires."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous les FDS et les certificats d’analyse ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Chaque commande est accompagnée d’une fiche de données de sécurité à jour, et un certificat d’analyse est disponible sur demande pour les grades où la pureté importe — dont les applications alimentaires, de traitement des eaux et industrielles."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment obtenir un prix ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le prix est sur soumission, car il dépend du produit, du grade, du format, du volume et du lieu de livraison. Envoyez une demande de soumission avec vos besoins et nous vous répondons le jour même."
+        }
+      }
+    ]
+  }
+]

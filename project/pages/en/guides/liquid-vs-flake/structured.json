@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Liquid vs Flake De-Icer",
+        "item": "https://chloride.ca/guides/liquid-vs-flake"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Liquid vs Flake De-Icer",
+    "description": "Liquid brine and solid flake are not competitors so much as two tools for two different moments. The deciding question is timing: are you trying to stop ice from bonding to the pavement before a storm (anti-icing), or melt ice and snow that is already down (de-icing)? Get that distinction right and the choice between liquid and flake chloride mostly makes itself. Most operations end up using both — brine to prevent ice from bonding and flake to melt what is already down — so the practical decision is less about which to buy and more about the ratio between them for your routes and equipment.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/liquid-vs-flake"
+  }
+]

@@ -1,0 +1,3196 @@
+{
+  "en": [
+    "British Columbia",
+    "Alberta",
+    "Saskatchewan",
+    "Manitoba",
+    "Ontario",
+    "Québec",
+    "New Brunswick",
+    "Nova Scotia",
+    "Prince Edward Island",
+    "Newfoundland & Labrador",
+    "Yukon",
+    "Northwest Territories",
+    "Nunavut"
+  ],
+  "fr": [
+    "British Columbia",
+    "Alberta",
+    "Saskatchewan",
+    "Manitoba",
+    "Ontario",
+    "Québec",
+    "New Brunswick",
+    "Nova Scotia",
+    "Prince Edward Island",
+    "Newfoundland & Labrador",
+    "Yukon",
+    "Northwest Territories",
+    "Nunavut"
+  ],
+  "cities": [
+    {
+      "path": "/cities/abbotsford",
+      "language": "en-CA",
+      "city": "Abbotsford",
+      "region": "British Columbia",
+      "service_area": "Abbotsford, British Columbia",
+      "temperature_label": "0 °C",
+      "population_label": "153,000",
+      "highlights": [
+        "0 °C",
+        "153,000,"
+      ],
+      "supply": "Abbotsford's winters are short, but ice still arrives — Chloride.ca keeps British Columbia buyers stocked with salt and low-corrosion grades for those events, plus year-round water-treatment and industrial chloride. Locally, Abbotsford's farmland and Fraser Valley fog bring freeze events and a steady agricultural chloride base.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna"
+      ],
+      "image": "/images/cities/abbotsford.webp"
+    },
+    {
+      "path": "/cities/barrie",
+      "language": "en-CA",
+      "city": "Barrie",
+      "region": "Ontario",
+      "service_area": "Barrie, Ontario",
+      "temperature_label": "-14 °C",
+      "population_label": "147,000",
+      "highlights": [
+        "-14 °C",
+        "147,000,"
+      ],
+      "supply": "Chloride.ca supplies Barrie and the wider Ontario region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Barrie's snowbelt position south of Georgian Bay brings heavy lake-effect snowfall and strong winter demand.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/barrie.webp"
+    },
+    {
+      "path": "/cities/brampton",
+      "language": "en-CA",
+      "city": "Brampton",
+      "region": "Ontario",
+      "service_area": "Brampton, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-11 °C",
+        "0.7 million"
+      ],
+      "supply": "For Brampton, Ontario, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Brampton's vast distribution-warehouse footprint makes bagged and bulk lot de-icing a year-round account.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/hamilton",
+        "/cities/london",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/brampton.webp"
+    },
+    {
+      "path": "/cities/burnaby",
+      "language": "en-CA",
+      "city": "Burnaby",
+      "region": "British Columbia",
+      "service_area": "Burnaby, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "249,000",
+      "highlights": [
+        "1 °C",
+        "MgCl₂",
+        "249,000,"
+      ],
+      "supply": "Even with a mild Burnaby winter, the icy mornings come — Chloride.ca supplies event-scale ice melt and low-corrosion grades, plus water-treatment and industrial chloride year-round across British Columbia. Locally, Burnaby's hilly campuses and SkyTrain corridors need responsive de-icing on the few icy mornings each year.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/burnaby.webp"
+    },
+    {
+      "path": "/cities/calgary",
+      "language": "en-CA",
+      "city": "Calgary",
+      "region": "Alberta",
+      "service_area": "Calgary, Alberta",
+      "temperature_label": "-15 °C",
+      "population_label": "1.3 million",
+      "highlights": [
+        "-15 °C",
+        "1.3 million"
+      ],
+      "supply": "Chloride.ca supplies Calgary and the wider Alberta region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Calgary's chinooks drive rapid freeze-thaw swings, so crews keep both rock salt and fast calcium chloride staged.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/edmonton",
+        "/cities/red-deer",
+        "/cities/lethbridge"
+      ],
+      "image": "/images/cities/calgary.webp"
+    },
+    {
+      "path": "/cities/charlottetown",
+      "language": "en-CA",
+      "city": "Charlottetown",
+      "region": "Prince Edward Island",
+      "service_area": "Charlottetown, Prince Edward Island",
+      "temperature_label": "-13 °C",
+      "population_label": "39,000",
+      "highlights": [
+        "-13 °C",
+        "39,000,"
+      ],
+      "supply": "Chloride.ca supplies Charlottetown and the wider Prince Edward Island region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Charlottetown's island winters and red-soil farmland blend municipal de-icing with agricultural supply.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [],
+      "image": "/images/cities/charlottetown.webp"
+    },
+    {
+      "path": "/cities/coquitlam",
+      "language": "en-CA",
+      "city": "Coquitlam",
+      "region": "British Columbia",
+      "service_area": "Coquitlam, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "148,000",
+      "highlights": [
+        "1 °C",
+        "148,000,"
+      ],
+      "supply": "Ice is occasional in Coquitlam, so Chloride.ca keeps buyers ready with small-format salt and low-corrosion product, while supplying water-treatment and industrial chloride to British Columbia all year. Locally, Coquitlam's mountainside neighbourhoods see more ice than the valley floor, rewarding a ready de-icing supply.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna"
+      ],
+      "image": "/images/cities/coquitlam.webp"
+    },
+    {
+      "path": "/cities/edmonton",
+      "language": "en-CA",
+      "city": "Edmonton",
+      "region": "Alberta",
+      "service_area": "Edmonton, Alberta",
+      "temperature_label": "-19 °C",
+      "population_label": "1.0 million",
+      "highlights": [
+        "-19 °C",
+        "CaCl₂",
+        "1.0 million"
+      ],
+      "supply": "For Edmonton and Alberta, Chloride.ca pairs bulk road salt with fast calcium chloride for the -19 °C stretches — every format, on contract or on demand. Locally, Edmonton's −19 °C cold and the Anthony Henday ring road make calcium chloride central to its long winter program.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/calgary",
+        "/cities/red-deer",
+        "/cities/lethbridge"
+      ],
+      "image": "/images/cities/edmonton.webp"
+    },
+    {
+      "path": "/cities/fredericton",
+      "language": "en-CA",
+      "city": "Fredericton",
+      "region": "New Brunswick",
+      "service_area": "Fredericton, New Brunswick",
+      "temperature_label": "-15 °C",
+      "population_label": "63,000",
+      "highlights": [
+        "-15 °C",
+        "CaCl₂",
+        "63,000,"
+      ],
+      "supply": "For Fredericton and New Brunswick, Chloride.ca pairs bulk road salt with fast calcium chloride for the -15 °C stretches — every format, on contract or on demand. Locally, Fredericton's river-valley cold and provincial-capital campuses run tidy, documented winter accounts.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/moncton",
+        "/cities/saint-john"
+      ],
+      "image": "/images/cities/fredericton.webp"
+    },
+    {
+      "path": "/cities/gatineau",
+      "language": "en-CA",
+      "city": "Gatineau",
+      "region": "Quebec",
+      "service_area": "Gatineau, Quebec",
+      "temperature_label": "-16 °C",
+      "population_label": "291,000",
+      "highlights": [
+        "-16 °C",
+        "291,000,"
+      ],
+      "supply": "Chloride.ca supplies Gatineau and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Gatineau's −16 °C winters and federal-campus lots share the Ottawa-region cold and its long season.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/longueuil",
+        "/cities/sherbrooke",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/gatineau.webp"
+    },
+    {
+      "path": "/cities/guelph",
+      "language": "en-CA",
+      "city": "Guelph",
+      "region": "Ontario",
+      "service_area": "Guelph, Ontario",
+      "temperature_label": "-12 °C",
+      "population_label": "144,000",
+      "highlights": [
+        "-12 °C",
+        "CaCl₂",
+        "144,000,"
+      ],
+      "supply": "For Guelph and Ontario, Chloride.ca pairs bulk road salt with fast calcium chloride for the -12 °C stretches — every format, on contract or on demand. Locally, Guelph's university and food-processing sites run tidy, documentation-first winter programs.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/guelph.webp"
+    },
+    {
+      "path": "/cities/halifax",
+      "language": "en-CA",
+      "city": "Halifax",
+      "region": "Nova Scotia",
+      "service_area": "Halifax, Nova Scotia",
+      "temperature_label": "-8 °C",
+      "population_label": "440,000",
+      "highlights": [
+        "-8 °C",
+        "440,000,"
+      ],
+      "supply": "For Halifax, Nova Scotia, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Halifax's coastal freeze-thaw and harbour infrastructure favour responsive delivery and corrosion-aware grades.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [],
+      "image": "/images/cities/halifax.webp"
+    },
+    {
+      "path": "/cities/hamilton",
+      "language": "en-CA",
+      "city": "Hamilton",
+      "region": "Ontario",
+      "service_area": "Hamilton, Ontario",
+      "temperature_label": "-9 °C",
+      "population_label": "0.6 million",
+      "highlights": [
+        "-9 °C",
+        "0.6 million"
+      ],
+      "supply": "Chloride.ca keeps Hamilton, Ontario stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, the escarpment's grades and the industrial harbour shape Hamilton's mix of road and heavy-site de-icing.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/london",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/hamilton.webp"
+    },
+    {
+      "path": "/cities/kelowna",
+      "language": "en-CA",
+      "city": "Kelowna",
+      "region": "British Columbia",
+      "service_area": "Kelowna, British Columbia",
+      "temperature_label": "-5 °C",
+      "population_label": "144,000",
+      "highlights": [
+        "-5 °C",
+        "144,000,"
+      ],
+      "supply": "For Kelowna, British Columbia, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Okanagan cold snaps to −5 °C give Kelowna a real winter while dry summers add interior dust-control demand.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/kelowna.webp"
+    },
+    {
+      "path": "/cities/kingston",
+      "language": "en-CA",
+      "city": "Kingston",
+      "region": "Ontario",
+      "service_area": "Kingston, Ontario",
+      "temperature_label": "-13 °C",
+      "population_label": "132,000",
+      "highlights": [
+        "-13 °C",
+        "132,000,"
+      ],
+      "supply": "Kingston operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Ontario. Locally, Kingston's St. Lawrence freeze-thaw cycles and limestone infrastructure favour corrosion-aware product choices.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/kingston.webp"
+    },
+    {
+      "path": "/cities/kitchener",
+      "language": "en-CA",
+      "city": "Kitchener",
+      "region": "Ontario",
+      "service_area": "Kitchener, Ontario",
+      "temperature_label": "-12 °C",
+      "population_label": "257,000",
+      "highlights": [
+        "-12 °C",
+        "257,000,"
+      ],
+      "supply": "Winter supply for Kitchener is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Ontario. Locally, the Waterloo Region's manufacturing base and ring road carry a dependable winter program.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/kitchener.webp"
+    },
+    {
+      "path": "/cities/laval",
+      "language": "en-CA",
+      "city": "Laval",
+      "region": "Quebec",
+      "service_area": "Laval, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "438,000",
+      "highlights": [
+        "-14 °C",
+        "438,000,"
+      ],
+      "supply": "Chloride.ca keeps Laval stocked through a real Quebec winter: bulk salt for the everyday, CaCl₂ for the -14 °C outbreaks, all formats, all season. Locally, Laval's island arterials and big-box corridors keep commercial and municipal de-icing busy north of Montréal.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/laval.webp"
+    },
+    {
+      "path": "/cities/lethbridge",
+      "language": "en-CA",
+      "city": "Lethbridge",
+      "region": "Alberta",
+      "service_area": "Lethbridge, Alberta",
+      "temperature_label": "-14 °C",
+      "population_label": "101,000",
+      "highlights": [
+        "-14 °C",
+        "101,000,"
+      ],
+      "supply": "Lethbridge operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Alberta. Locally, Lethbridge's windswept southern Alberta location blends chinook melts with heavy summer gravel-road dust control.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/calgary",
+        "/cities/edmonton",
+        "/cities/red-deer"
+      ],
+      "image": "/images/cities/lethbridge.webp"
+    },
+    {
+      "path": "/cities/levis",
+      "language": "en-CA",
+      "city": "Lévis",
+      "region": "Quebec",
+      "service_area": "Lévis, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "149,000",
+      "highlights": [
+        "-17 °C",
+        "149,000,"
+      ],
+      "supply": "Chloride.ca supplies Lévis and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Lévis's south-shore position across from Québec City shares the region's −17 °C cold and long season.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke"
+      ],
+      "image": "/images/cities/levis.webp"
+    },
+    {
+      "path": "/cities/london",
+      "language": "en-CA",
+      "city": "London",
+      "region": "Ontario",
+      "service_area": "London, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "422,000",
+      "highlights": [
+        "-11 °C",
+        "CaCl₂",
+        "422,000,"
+      ],
+      "supply": "In London, Ontario, the everyday mix is salt with a deep-cold reserve on standby — Chloride.ca supplies both, plus dust-control and water-treatment chloride in all formats. Locally, London's snowbelt position off Lake Huron brings lake-effect events that reward keeping calcium chloride on hand.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/london.webp"
+    },
+    {
+      "path": "/cities/longueuil",
+      "language": "en-CA",
+      "city": "Longueuil",
+      "region": "Quebec",
+      "service_area": "Longueuil, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "254,000",
+      "highlights": [
+        "-14 °C",
+        "254,000,"
+      ],
+      "supply": "Chloride.ca supplies Longueuil and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Longueuil's south-shore arterials and transit hubs run a steady Montréal-region winter program.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/sherbrooke",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/longueuil.webp"
+    },
+    {
+      "path": "/cities/markham",
+      "language": "en-CA",
+      "city": "Markham",
+      "region": "Ontario",
+      "service_area": "Markham, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "338,000",
+      "highlights": [
+        "338,000,"
+      ],
+      "supply": "Markham buying runs to proportion, not panic: mostly economical ice melt, a little of the fast grade — and Chloride.ca supplies the whole spread across Ontario, winter and summer lines alike. Locally, Markham's tech-park campuses and arterial network keep commercial de-icing steady through the GTA winter.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/markham.webp"
+    },
+    {
+      "path": "/cities/mississauga",
+      "language": "en-CA",
+      "city": "Mississauga",
+      "region": "Ontario",
+      "service_area": "Mississauga, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-10 °C",
+        "0.7 million"
+      ],
+      "supply": "Chloride.ca serves Mississauga with the mix a Ontario moderate winter calls for — volume salt, targeted CaCl₂ — plus year-round industrial and water-treatment chloride. Locally, Pearson-area logistics yards and the QEW drive heavy commercial-lot and warehouse de-icing.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/mississauga.webp"
+    },
+    {
+      "path": "/cities/moncton",
+      "language": "en-CA",
+      "city": "Moncton",
+      "region": "New Brunswick",
+      "service_area": "Moncton, New Brunswick",
+      "temperature_label": "-14 °C",
+      "population_label": "79,000",
+      "highlights": [
+        "-14 °C",
+        "79,000,"
+      ],
+      "supply": "Moncton operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across New Brunswick. Locally, Moncton's −14 °C winters and hub-city logistics anchor a dependable Maritime de-icing program.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/fredericton",
+        "/cities/saint-john"
+      ],
+      "image": "/images/cities/moncton.webp"
+    },
+    {
+      "path": "/cities/montreal",
+      "language": "en-CA",
+      "city": "Montreal",
+      "region": "Quebec",
+      "service_area": "Montreal, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "1.8 million",
+      "highlights": [
+        "-14 °C",
+        "CaCl₂",
+        "1.8 million"
+      ],
+      "supply": "For Montreal and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -14 °C stretches — every format, on contract or on demand. Locally, Montréal's bridges, the Métropolitaine and dense street grid drive one of Canada's heaviest municipal de-icing programs.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/montreal.webp"
+    },
+    {
+      "path": "/cities/nanaimo",
+      "language": "en-CA",
+      "city": "Nanaimo",
+      "region": "British Columbia",
+      "service_area": "Nanaimo, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "99,000",
+      "highlights": [
+        "99,000,"
+      ],
+      "supply": "For Nanaimo, winter chloride is a sideline and process chloride is the year-round business — Chloride.ca supplies both ends across British Columbia. Locally, Nanaimo's island-mild winters keep de-icing light, with marine humidity shaping storage and handling.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna"
+      ],
+      "image": "/images/cities/nanaimo.webp"
+    },
+    {
+      "path": "/cities/oshawa",
+      "language": "en-CA",
+      "city": "Oshawa",
+      "region": "Ontario",
+      "service_area": "Oshawa, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "175,000",
+      "highlights": [
+        "-10 °C",
+        "175,000,"
+      ],
+      "supply": "For Oshawa, Ontario, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Durham's auto-sector lots and the 401 corridor sustain commercial de-icing volume east of Toronto.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/oshawa.webp"
+    },
+    {
+      "path": "/cities/ottawa",
+      "language": "en-CA",
+      "city": "Ottawa",
+      "region": "Ontario",
+      "service_area": "Ottawa, Ontario",
+      "temperature_label": "-15 °C",
+      "population_label": "1.0 million",
+      "highlights": [
+        "-15 °C",
+        "1.0 million"
+      ],
+      "supply": "Ottawa operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Ontario. Locally, the capital's long freeze and the Queensway corridor mean steady winter volume and a real role for liquid pre-wetting.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/ottawa.webp"
+    },
+    {
+      "path": "/cities/quebec-city",
+      "language": "en-CA",
+      "city": "Quebec City",
+      "region": "Quebec",
+      "service_area": "Quebec City, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "0.5 million",
+      "highlights": [
+        "-17 °C",
+        "CaCl₂",
+        "0.5 million"
+      ],
+      "supply": "For Quebec City and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -17 °C stretches — every format, on contract or on demand. Locally, Québec City's −17 °C lows and historic hill streets demand fast-acting calcium chloride for safe grades.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/quebec-city.webp"
+    },
+    {
+      "path": "/cities/red-deer",
+      "language": "en-CA",
+      "city": "Red Deer",
+      "region": "Alberta",
+      "service_area": "Red Deer, Alberta",
+      "temperature_label": "-18 °C",
+      "population_label": "100,000",
+      "highlights": [
+        "-18 °C",
+        "100,000,"
+      ],
+      "supply": "Winter supply for Red Deer is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Alberta. Locally, midway on the QEII between Calgary and Edmonton, Red Deer runs a prairie-cold winter and summer dust-control season.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/calgary",
+        "/cities/edmonton",
+        "/cities/lethbridge"
+      ],
+      "image": "/images/cities/red-deer.webp"
+    },
+    {
+      "path": "/cities/regina",
+      "language": "en-CA",
+      "city": "Regina",
+      "region": "Saskatchewan",
+      "service_area": "Regina, Saskatchewan",
+      "temperature_label": "-22 °C",
+      "population_label": "226,000",
+      "highlights": [
+        "-22 °C",
+        "CaCl₂",
+        "−32 °C",
+        "226,000,"
+      ],
+      "supply": "When Regina winters bite to -22 °C, ordinary road salt quits — so Chloride.ca keeps local crews supplied with a deep-cold calcium grade that actually melts, alongside bulk salt and bagged product, delivered across Saskatchewan. Locally, Regina's −22 °C cold and the Ring Road keep calcium chloride staged for a long, hard prairie season.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/saskatoon"
+      ],
+      "image": "/images/cities/regina.webp"
+    },
+    {
+      "path": "/cities/richmond",
+      "language": "en-CA",
+      "city": "Richmond",
+      "region": "British Columbia",
+      "service_area": "Richmond, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "209,000",
+      "highlights": [
+        "1 °C",
+        "209,000,"
+      ],
+      "supply": "Chloride.ca matches Richmond's light winter with right-sized supply — bagged de-icer for the odd freeze, and steady industrial and water-treatment grades through the year in British Columbia. Locally, Richmond's low, dyke-protected terrain and port logistics favour low-corrosion grades for occasional ice.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/kelowna",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/richmond.webp"
+    },
+    {
+      "path": "/cities/saguenay",
+      "language": "en-CA",
+      "city": "Saguenay",
+      "region": "Quebec",
+      "service_area": "Saguenay, Quebec",
+      "temperature_label": "-22 °C",
+      "population_label": "145,000",
+      "highlights": [
+        "-22 °C",
+        "CaCl₂",
+        "−32 °C",
+        "145,000,"
+      ],
+      "supply": "When Saguenay winters bite to -22 °C, ordinary road salt quits — so Chloride.ca keeps local crews supplied with a deep-cold calcium grade that actually melts, alongside bulk salt and bagged product, delivered across Quebec. Locally, Saguenay's −22 °C deep cold puts it firmly in calcium-chloride territory for any reliable winter melt.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke"
+      ],
+      "image": "/images/cities/saguenay.webp"
+    },
+    {
+      "path": "/cities/saint-john",
+      "language": "en-CA",
+      "city": "Saint John",
+      "region": "New Brunswick",
+      "service_area": "Saint John, New Brunswick",
+      "temperature_label": "-13 °C",
+      "population_label": "69,000",
+      "highlights": [
+        "-13 °C",
+        "69,000,"
+      ],
+      "supply": "Winter supply for Saint John is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout New Brunswick. Locally, Saint John's Bay of Fundy fog and steep harbour streets pair coastal humidity with real ice grades.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/moncton",
+        "/cities/fredericton"
+      ],
+      "image": "/images/cities/saint-john.webp"
+    },
+    {
+      "path": "/cities/saskatoon",
+      "language": "en-CA",
+      "city": "Saskatoon",
+      "region": "Saskatchewan",
+      "service_area": "Saskatoon, Saskatchewan",
+      "temperature_label": "-22 °C",
+      "population_label": "266,000",
+      "highlights": [
+        "-22 °C",
+        "CaCl₂",
+        "266,000,"
+      ],
+      "supply": "Saskatoon cold reaches -22 °C, well past where plain salt works — Chloride.ca supplies the deep-cold and low-corrosion grades that keep its roads and lots clear throughout Saskatchewan. Locally, Saskatoon's −22 °C winters and South Saskatchewan River bridges pair extreme de-icing with prairie dust control.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [
+        "/cities/regina"
+      ],
+      "image": "/images/cities/saskatoon.webp"
+    },
+    {
+      "path": "/cities/sherbrooke",
+      "language": "en-CA",
+      "city": "Sherbrooke",
+      "region": "Quebec",
+      "service_area": "Sherbrooke, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "172,000",
+      "highlights": [
+        "-17 °C",
+        "172,000,"
+      ],
+      "supply": "Sherbrooke operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Quebec. Locally, the Eastern Townships' −17 °C cold and hilly terrain make calcium chloride essential for Sherbrooke grades.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/saguenay"
+      ],
+      "image": "/images/cities/sherbrooke.webp"
+    },
+    {
+      "path": "/cities/st-johns",
+      "language": "en-CA",
+      "city": "St. John's",
+      "region": "Newfoundland and Labrador",
+      "service_area": "St. John's, Newfoundland and Labrador",
+      "temperature_label": "-9 °C",
+      "population_label": "110,000",
+      "highlights": [
+        "-9 °C",
+        "110,000,"
+      ],
+      "supply": "Chloride.ca keeps St. John's, Newfoundland and Labrador stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, St. John's North Atlantic storms and famous freeze-thaw make responsive bulk delivery the priority.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [],
+      "image": "/images/cities/st-johns.webp"
+    },
+    {
+      "path": "/cities/sudbury",
+      "language": "en-CA",
+      "city": "Sudbury",
+      "region": "Ontario",
+      "service_area": "Sudbury, Ontario",
+      "temperature_label": "-18 °C",
+      "population_label": "166,000",
+      "highlights": [
+        "-18 °C",
+        "166,000,"
+      ],
+      "supply": "Chloride.ca supplies Sudbury and the wider Ontario region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Sudbury's mining operations and long northern winter pair heavy de-icing with year-round industrial chloride needs.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/sudbury.webp"
+    },
+    {
+      "path": "/cities/surrey",
+      "language": "en-CA",
+      "city": "Surrey",
+      "region": "British Columbia",
+      "service_area": "Surrey, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "0.6 million",
+      "highlights": [
+        "1 °C",
+        "0.6 million"
+      ],
+      "supply": "Surrey's winters are short, but ice still arrives — Chloride.ca keeps British Columbia buyers stocked with salt and low-corrosion grades for those events, plus year-round water-treatment and industrial chloride. Locally, Surrey's rapid growth and arterial expansion bring event-based de-icing across a mild Lower Mainland winter.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/surrey.webp"
+    },
+    {
+      "path": "/cities/thunder-bay",
+      "language": "en-CA",
+      "city": "Thunder Bay",
+      "region": "Ontario",
+      "service_area": "Thunder Bay, Ontario",
+      "temperature_label": "-20 °C",
+      "population_label": "108,000",
+      "highlights": [
+        "-20 °C",
+        "CaCl₂",
+        "108,000,"
+      ],
+      "supply": "Thunder Bay cold reaches -20 °C, well past where plain salt works — Chloride.ca supplies the deep-cold and low-corrosion grades that keep its roads and lots clear throughout Ontario. Locally, Thunder Bay's port and −20 °C cold snaps make calcium chloride a winter staple, not a backup.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/thunder-bay.webp"
+    },
+    {
+      "path": "/cities/toronto",
+      "language": "en-CA",
+      "city": "Toronto",
+      "region": "Ontario",
+      "service_area": "Toronto, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "2.9 million",
+      "highlights": [
+        "-10 °C",
+        "2.9 million"
+      ],
+      "supply": "Chloride.ca keeps Toronto, Ontario stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, the Gardiner, the 400-series highways and thousands of commercial lots keep Toronto's de-icing demand among the largest in the country.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london",
+        "/cities/markham"
+      ],
+      "image": "/images/cities/toronto.webp"
+    },
+    {
+      "path": "/cities/trois-rivieres",
+      "language": "en-CA",
+      "city": "Trois-Rivières",
+      "region": "Quebec",
+      "service_area": "Trois-Rivières, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "139,000",
+      "highlights": [
+        "-17 °C",
+        "139,000,"
+      ],
+      "supply": "Winter supply for Trois-Rivières is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Quebec. Locally, midway on the Québec City–Montréal corridor, Trois-Rivières runs a dependable bulk winter program.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/rock-salt",
+        "/products/sodium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/montreal",
+        "/cities/quebec-city",
+        "/cities/laval",
+        "/cities/gatineau",
+        "/cities/longueuil",
+        "/cities/sherbrooke"
+      ],
+      "image": "/images/cities/trois-rivieres.webp"
+    },
+    {
+      "path": "/cities/vancouver",
+      "language": "en-CA",
+      "city": "Vancouver",
+      "region": "British Columbia",
+      "service_area": "Vancouver, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "1 °C",
+        "MgCl₂",
+        "0.7 million"
+      ],
+      "supply": "Even with a mild Vancouver winter, the icy mornings come — Chloride.ca supplies event-scale ice melt and low-corrosion grades, plus water-treatment and industrial chloride year-round across British Columbia. Locally, Vancouver's mild, wet winters mean de-icing is occasional and event-driven, with low-corrosion grades favoured near the harbour.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/victoria",
+        "/cities/richmond",
+        "/cities/kelowna",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/vancouver.webp"
+    },
+    {
+      "path": "/cities/vaughan",
+      "language": "en-CA",
+      "city": "Vaughan",
+      "region": "Ontario",
+      "service_area": "Vaughan, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "323,000",
+      "highlights": [
+        "-11 °C",
+        "CaCl₂",
+        "323,000,"
+      ],
+      "supply": "In Vaughan, Ontario, the everyday mix is salt with a deep-cold reserve on standby — Chloride.ca supplies both, plus dust-control and water-treatment chloride in all formats. Locally, Vaughan's logistics and big-box corridors along Highway 400 anchor large-lot de-icing accounts.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/vaughan.webp"
+    },
+    {
+      "path": "/cities/victoria",
+      "language": "en-CA",
+      "city": "Victoria",
+      "region": "British Columbia",
+      "service_area": "Victoria, British Columbia",
+      "temperature_label": "2 °C",
+      "population_label": "92,000",
+      "highlights": [
+        "2 °C",
+        "92,000,"
+      ],
+      "supply": "Ice is occasional in Victoria, so Chloride.ca keeps buyers ready with small-format salt and low-corrosion product, while supplying water-treatment and industrial chloride to British Columbia all year. Locally, Victoria's near-frost-free winters make de-icing a rare-event purchase and water-treatment chloride the steadier need.",
+      "products": [
+        "/products/rock-salt",
+        "/products/magnesium-chloride",
+        "/products/ice-melt-blend"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/vancouver",
+        "/cities/surrey",
+        "/cities/burnaby",
+        "/cities/richmond",
+        "/cities/kelowna",
+        "/cities/abbotsford"
+      ],
+      "image": "/images/cities/victoria.webp"
+    },
+    {
+      "path": "/cities/whitehorse",
+      "language": "en-CA",
+      "city": "Whitehorse",
+      "region": "Yukon",
+      "service_area": "Whitehorse, Yukon",
+      "temperature_label": "-22 °C",
+      "population_label": "28,000",
+      "highlights": [
+        "-22 °C",
+        "MgCl₂",
+        "28,000,"
+      ],
+      "supply": "Deep cold defines winter here, so Chloride.ca builds Whitehorse's supply around the fast-acting CaCl₂ grades for the -22 °C days, backed by economical salt and bagged formats across Yukon. Locally, the Alaska Highway corridor and a winter that runs from October to April make Whitehorse supply planning about volume held in the territory, not trucked in mid-storm.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/industrial"
+      ],
+      "nearby": [],
+      "image": "/images/cities/whitehorse.webp"
+    },
+    {
+      "path": "/cities/windsor",
+      "language": "en-CA",
+      "city": "Windsor",
+      "region": "Ontario",
+      "service_area": "Windsor, Ontario",
+      "temperature_label": "-7 °C",
+      "population_label": "229,000",
+      "highlights": [
+        "229,000,"
+      ],
+      "supply": "Windsor buying runs to proportion, not panic: mostly economical ice melt, a little of the fast grade — and Chloride.ca supplies the whole spread across Ontario, winter and summer lines alike. Locally, Windsor's mild, lake-moderated winters mean rock salt covers most events, with calcium held for the rare deep freeze.",
+      "products": [
+        "/products/rock-salt",
+        "/products/sodium-chloride",
+        "/products/calcium-chloride"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/water-treatment"
+      ],
+      "nearby": [
+        "/cities/toronto",
+        "/cities/ottawa",
+        "/cities/mississauga",
+        "/cities/brampton",
+        "/cities/hamilton",
+        "/cities/london"
+      ],
+      "image": "/images/cities/windsor.webp"
+    },
+    {
+      "path": "/cities/winnipeg",
+      "language": "en-CA",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "service_area": "Winnipeg, Manitoba",
+      "temperature_label": "-23 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-23 °C",
+        "MgCl₂",
+        "0.7 million"
+      ],
+      "supply": "Deep cold defines winter here, so Chloride.ca builds Winnipeg's supply around the fast-acting CaCl₂ grades for the -23 °C days, backed by economical salt and bagged formats across Manitoba. Locally, Winnipeg's −23 °C deep cold and the Perimeter Highway make calcium chloride non-negotiable for any reliable melt.",
+      "products": [
+        "/products/calcium-chloride",
+        "/products/magnesium-chloride",
+        "/products/rock-salt"
+      ],
+      "applications": [
+        "/applications/de-icing",
+        "/applications/dust-control"
+      ],
+      "nearby": [],
+      "image": "/images/cities/winnipeg.webp"
+    },
+    {
+      "path": "/fr/villes/abbotsford",
+      "language": "fr-CA",
+      "city": "Abbotsford",
+      "region": "Colombie-Britannique",
+      "service_area": "Abbotsford, British Columbia",
+      "temperature_label": "0 °C",
+      "population_label": "153 000",
+      "highlights": [
+        "0 °C",
+        "153",
+        "000"
+      ],
+      "supply": "Les hivers de Abbotsford sont courts, mais la glace arrive quand même — Chloride.ca garde les acheteurs du Colombie-Britannique approvisionnés en sel et grades peu corrosifs, plus du chlorure de traitement des eaux à l'année. Localement, les terres agricoles d'Abbotsford et le brouillard de la vallée du Fraser amènent des épisodes de gel.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna"
+      ],
+      "image": "/images/cities/abbotsford.webp"
+    },
+    {
+      "path": "/fr/villes/barrie",
+      "language": "fr-CA",
+      "city": "Barrie",
+      "region": "Ontario",
+      "service_area": "Barrie, Ontario",
+      "temperature_label": "-14 °C",
+      "population_label": "147 000",
+      "highlights": [
+        "-14 °C",
+        "147",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Barrie et la région du Ontario avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Barrie au sud de la baie Georgienne amène d'abondantes chutes par effet de lac.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/barrie.webp"
+    },
+    {
+      "path": "/fr/villes/brampton",
+      "language": "fr-CA",
+      "city": "Brampton",
+      "region": "Ontario",
+      "service_area": "Brampton, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-11 °C",
+        "0.7 million"
+      ],
+      "supply": "Pour Brampton (Ontario), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, le vaste parc d'entrepôts de distribution de Brampton fait du déglaçage de stationnements un compte à l'année.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/hamilton",
+        "/fr/villes/london",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/brampton.webp"
+    },
+    {
+      "path": "/fr/villes/burnaby",
+      "language": "fr-CA",
+      "city": "Burnaby",
+      "region": "Colombie-Britannique",
+      "service_area": "Burnaby, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "249 000",
+      "highlights": [
+        "1 °C",
+        "MgCl₂",
+        "249",
+        "000"
+      ],
+      "supply": "Même avec un hiver doux à Burnaby, les matins glacés viennent — Chloride.ca fournit le déglaçant à l'échelle de l'événement et les grades peu corrosifs, plus le chlorure industriel à l'année au Colombie-Britannique. Localement, les campus vallonnés de Burnaby et les corridors du SkyTrain exigent un déglaçage réactif les rares matins glacés.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/burnaby.webp"
+    },
+    {
+      "path": "/fr/villes/calgary",
+      "language": "fr-CA",
+      "city": "Calgary",
+      "region": "Alberta",
+      "service_area": "Calgary, Alberta",
+      "temperature_label": "-15 °C",
+      "population_label": "1.3 million",
+      "highlights": [
+        "-15 °C",
+        "1.3 million"
+      ],
+      "supply": "Chloride.ca approvisionne Calgary et la région du Alberta avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les chinooks de Calgary provoquent de rapides cycles gel-dégel; les équipes gardent sel et chlorure de calcium prêts.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/edmonton",
+        "/fr/villes/red-deer",
+        "/fr/villes/lethbridge"
+      ],
+      "image": "/images/cities/calgary.webp"
+    },
+    {
+      "path": "/fr/villes/charlottetown",
+      "language": "fr-CA",
+      "city": "Charlottetown",
+      "region": "Île-du-Prince-Édouard",
+      "service_area": "Charlottetown, Prince Edward Island",
+      "temperature_label": "-13 °C",
+      "population_label": "39 000",
+      "highlights": [
+        "-13 °C",
+        "39",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Charlottetown et la région du Île-du-Prince-Édouard avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les hivers insulaires de Charlottetown et ses terres rouges mêlent déglaçage municipal et approvisionnement agricole.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [],
+      "image": "/images/cities/charlottetown.webp"
+    },
+    {
+      "path": "/fr/villes/coquitlam",
+      "language": "fr-CA",
+      "city": "Coquitlam",
+      "region": "Colombie-Britannique",
+      "service_area": "Coquitlam, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "148 000",
+      "highlights": [
+        "1 °C",
+        "148",
+        "000"
+      ],
+      "supply": "La glace est occasionnelle à Coquitlam, alors Chloride.ca garde les acheteurs prêts avec des petits formats et du produit peu corrosif, tout en fournissant le chlorure de traitement des eaux au Colombie-Britannique toute l'année. Localement, les quartiers de flanc de montagne de Coquitlam voient plus de glace que la vallée.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna"
+      ],
+      "image": "/images/cities/coquitlam.webp"
+    },
+    {
+      "path": "/fr/villes/edmonton",
+      "language": "fr-CA",
+      "city": "Edmonton",
+      "region": "Alberta",
+      "service_area": "Edmonton, Alberta",
+      "temperature_label": "-19 °C",
+      "population_label": "1.0 million",
+      "highlights": [
+        "-19 °C",
+        "CaCl₂",
+        "1.0 million"
+      ],
+      "supply": "Pour Edmonton et le Alberta, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -19 °C — tous les formats, sur contrat ou à la demande. Localement, le froid de −19 °C d'Edmonton et le périphérique Anthony Henday rendent le chlorure de calcium central.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/calgary",
+        "/fr/villes/red-deer",
+        "/fr/villes/lethbridge"
+      ],
+      "image": "/images/cities/edmonton.webp"
+    },
+    {
+      "path": "/fr/villes/fredericton",
+      "language": "fr-CA",
+      "city": "Fredericton",
+      "region": "Nouveau-Brunswick",
+      "service_area": "Fredericton, New Brunswick",
+      "temperature_label": "-15 °C",
+      "population_label": "63 000",
+      "highlights": [
+        "-15 °C",
+        "CaCl₂",
+        "63",
+        "000"
+      ],
+      "supply": "Pour Fredericton et le Nouveau-Brunswick, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -15 °C — tous les formats, sur contrat ou à la demande. Localement, le froid de la vallée fluviale de Fredericton et ses campus de capitale mènent des comptes hivernaux soignés.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/moncton",
+        "/fr/villes/saint-john"
+      ],
+      "image": "/images/cities/fredericton.webp"
+    },
+    {
+      "path": "/fr/villes/gatineau",
+      "language": "fr-CA",
+      "city": "Gatineau",
+      "region": "Québec",
+      "service_area": "Gatineau, Quebec",
+      "temperature_label": "-16 °C",
+      "population_label": "291 000",
+      "highlights": [
+        "-16 °C",
+        "291",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Gatineau et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les hivers de −16 °C de Gatineau et ses stationnements de campus fédéraux partagent le froid de la région d'Ottawa.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/gatineau.webp"
+    },
+    {
+      "path": "/fr/villes/guelph",
+      "language": "fr-CA",
+      "city": "Guelph",
+      "region": "Ontario",
+      "service_area": "Guelph, Ontario",
+      "temperature_label": "-12 °C",
+      "population_label": "144 000",
+      "highlights": [
+        "-12 °C",
+        "CaCl₂",
+        "144",
+        "000"
+      ],
+      "supply": "Pour Guelph et le Ontario, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -12 °C — tous les formats, sur contrat ou à la demande. Localement, l'université de Guelph et ses usines agroalimentaires mènent des programmes hivernaux soignés et documentés.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/guelph.webp"
+    },
+    {
+      "path": "/fr/villes/halifax",
+      "language": "fr-CA",
+      "city": "Halifax",
+      "region": "Nouvelle-Écosse",
+      "service_area": "Halifax, Nova Scotia",
+      "temperature_label": "-8 °C",
+      "population_label": "440 000",
+      "highlights": [
+        "-8 °C",
+        "440",
+        "000"
+      ],
+      "supply": "Pour Halifax (Nouvelle-Écosse), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, le gel-dégel côtier de Halifax et son infrastructure portuaire favorisent une livraison réactive.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [],
+      "image": "/images/cities/halifax.webp"
+    },
+    {
+      "path": "/fr/villes/hamilton",
+      "language": "fr-CA",
+      "city": "Hamilton",
+      "region": "Ontario",
+      "service_area": "Hamilton, Ontario",
+      "temperature_label": "-9 °C",
+      "population_label": "0.6 million",
+      "highlights": [
+        "-9 °C",
+        "0.6 million"
+      ],
+      "supply": "Chloride.ca garde Hamilton (Ontario) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les pentes de l'escarpement et le port industriel façonnent le mélange routier et industriel de Hamilton.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/london",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/hamilton.webp"
+    },
+    {
+      "path": "/fr/villes/kelowna",
+      "language": "fr-CA",
+      "city": "Kelowna",
+      "region": "Colombie-Britannique",
+      "service_area": "Kelowna, British Columbia",
+      "temperature_label": "-5 °C",
+      "population_label": "144 000",
+      "highlights": [
+        "-5 °C",
+        "144",
+        "000"
+      ],
+      "supply": "Pour Kelowna (Colombie-Britannique), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, les froids de l'Okanagan jusqu'à −5 °C donnent à Kelowna un vrai hiver, et les étés secs ajoutent l'abat-poussière.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/kelowna.webp"
+    },
+    {
+      "path": "/fr/villes/kingston",
+      "language": "fr-CA",
+      "city": "Kingston",
+      "region": "Ontario",
+      "service_area": "Kingston, Ontario",
+      "temperature_label": "-13 °C",
+      "population_label": "132 000",
+      "highlights": [
+        "-13 °C",
+        "132",
+        "000"
+      ],
+      "supply": "Les opérations de Kingston obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Ontario. Localement, les cycles de gel-dégel du Saint-Laurent à Kingston favorisent des choix tenant compte de la corrosion.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/kingston.webp"
+    },
+    {
+      "path": "/fr/villes/kitchener",
+      "language": "fr-CA",
+      "city": "Kitchener",
+      "region": "Ontario",
+      "service_area": "Kitchener, Ontario",
+      "temperature_label": "-12 °C",
+      "population_label": "257 000",
+      "highlights": [
+        "-12 °C",
+        "257",
+        "000"
+      ],
+      "supply": "L'approvisionnement hivernal de Kitchener tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Ontario. Localement, la base manufacturière de la région de Waterloo et son périphérique soutiennent un programme hivernal fiable.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/kitchener.webp"
+    },
+    {
+      "path": "/fr/villes/laval",
+      "language": "fr-CA",
+      "city": "Laval",
+      "region": "Québec",
+      "service_area": "Laval, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "438 000",
+      "highlights": [
+        "-14 °C",
+        "438",
+        "000"
+      ],
+      "supply": "Chloride.ca garde Laval approvisionnée à travers un vrai hiver du Québec : sel en vrac au quotidien, CaCl₂ pour les pointes à -14 °C, tous formats, toute la saison. Localement, les artères insulaires de Laval et ses corridors commerciaux gardent le déglaçage actif au nord de Montréal.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/laval.webp"
+    },
+    {
+      "path": "/fr/villes/lethbridge",
+      "language": "fr-CA",
+      "city": "Lethbridge",
+      "region": "Alberta",
+      "service_area": "Lethbridge, Alberta",
+      "temperature_label": "-14 °C",
+      "population_label": "101 000",
+      "highlights": [
+        "-14 °C",
+        "101",
+        "000"
+      ],
+      "supply": "Les opérations de Lethbridge obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Alberta. Localement, la position venteuse du sud de l'Alberta de Lethbridge mêle fontes par chinook et abat-poussière estival.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/calgary",
+        "/fr/villes/edmonton",
+        "/fr/villes/red-deer"
+      ],
+      "image": "/images/cities/lethbridge.webp"
+    },
+    {
+      "path": "/fr/villes/levis",
+      "language": "fr-CA",
+      "city": "Lévis",
+      "region": "Québec",
+      "service_area": "Lévis, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "149 000",
+      "highlights": [
+        "-17 °C",
+        "149",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Lévis et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Lévis sur la rive sud face à Québec partage le froid de −17 °C de la région.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke"
+      ],
+      "image": "/images/cities/levis.webp"
+    },
+    {
+      "path": "/fr/villes/london",
+      "language": "fr-CA",
+      "city": "London",
+      "region": "Ontario",
+      "service_area": "London, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "422 000",
+      "highlights": [
+        "-11 °C",
+        "CaCl₂",
+        "422",
+        "000"
+      ],
+      "supply": "À London (Ontario), le mélange courant est le sel avec une réserve grand-froid — Chloride.ca fournit les deux, plus le chlorure d'abat-poussière et de traitement des eaux dans tous les formats. Localement, la position de London dans la zone de neige du lac Huron amène des épisodes de neige par effet de lac.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/london.webp"
+    },
+    {
+      "path": "/fr/villes/longueuil",
+      "language": "fr-CA",
+      "city": "Longueuil",
+      "region": "Québec",
+      "service_area": "Longueuil, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "254 000",
+      "highlights": [
+        "-14 °C",
+        "254",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Longueuil et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les artères de la Rive-Sud de Longueuil et ses pôles de transport mènent un programme hivernal régulier.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/sherbrooke",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/longueuil.webp"
+    },
+    {
+      "path": "/fr/villes/markham",
+      "language": "fr-CA",
+      "city": "Markham",
+      "region": "Ontario",
+      "service_area": "Markham, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "338 000",
+      "highlights": [
+        "338",
+        "000"
+      ],
+      "supply": "L'achat à Markham relève de la proportion, pas de la panique : surtout du déglaçant économique, un peu de grade rapide — Chloride.ca fournit tout l'éventail au Ontario, gammes d'hiver comme d'été. Localement, les campus technologiques de Markham et le réseau artériel maintiennent un déglaçage commercial constant.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/markham.webp"
+    },
+    {
+      "path": "/fr/villes/mississauga",
+      "language": "fr-CA",
+      "city": "Mississauga",
+      "region": "Ontario",
+      "service_area": "Mississauga, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-10 °C",
+        "0.7 million"
+      ],
+      "supply": "Chloride.ca sert Mississauga avec le mélange qu'un hiver modéré du Ontario exige — sel en volume, CaCl₂ ciblé — plus le chlorure industriel et de traitement des eaux à l'année. Localement, les cours logistiques près de Pearson et la QEW génèrent un fort déglaçage de stationnements et d'entrepôts.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/mississauga.webp"
+    },
+    {
+      "path": "/fr/villes/moncton",
+      "language": "fr-CA",
+      "city": "Moncton",
+      "region": "Nouveau-Brunswick",
+      "service_area": "Moncton, New Brunswick",
+      "temperature_label": "-14 °C",
+      "population_label": "79 000",
+      "highlights": [
+        "-14 °C",
+        "79",
+        "000"
+      ],
+      "supply": "Les opérations de Moncton obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Nouveau-Brunswick. Localement, les hivers de −14 °C de Moncton et sa logistique de ville-carrefour ancrent un programme maritime fiable.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/fredericton",
+        "/fr/villes/saint-john"
+      ],
+      "image": "/images/cities/moncton.webp"
+    },
+    {
+      "path": "/fr/villes/montreal",
+      "language": "fr-CA",
+      "city": "Montréal",
+      "region": "Québec",
+      "service_area": "Montréal, Quebec",
+      "temperature_label": "-14 °C",
+      "population_label": "1.8 million",
+      "highlights": [
+        "-14 °C",
+        "CaCl₂",
+        "1.8 million"
+      ],
+      "supply": "Pour Montréal et le Québec, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -14 °C — tous les formats, sur contrat ou à la demande. Localement, les ponts de Montréal, la Métropolitaine et le réseau dense de rues mènent l'un des plus lourds programmes municipaux du Canada.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/montreal.webp"
+    },
+    {
+      "path": "/fr/villes/nanaimo",
+      "language": "fr-CA",
+      "city": "Nanaimo",
+      "region": "Colombie-Britannique",
+      "service_area": "Nanaimo, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "99 000",
+      "highlights": [
+        "99",
+        "000"
+      ],
+      "supply": "Pour Nanaimo, le chlorure d'hiver est un à-côté et le chlorure de procédé est l'affaire à l'année — Chloride.ca fournit les deux au Colombie-Britannique. Localement, les hivers insulaires doux de Nanaimo gardent le déglaçage léger, l'humidité marine influençant l'entreposage.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna"
+      ],
+      "image": "/images/cities/nanaimo.webp"
+    },
+    {
+      "path": "/fr/villes/oshawa",
+      "language": "fr-CA",
+      "city": "Oshawa",
+      "region": "Ontario",
+      "service_area": "Oshawa, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "175 000",
+      "highlights": [
+        "-10 °C",
+        "175",
+        "000"
+      ],
+      "supply": "Pour Oshawa (Ontario), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, les stationnements du secteur automobile de Durham et le corridor 401 soutiennent le volume de déglaçage.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/oshawa.webp"
+    },
+    {
+      "path": "/fr/villes/ottawa",
+      "language": "fr-CA",
+      "city": "Ottawa",
+      "region": "Ontario",
+      "service_area": "Ottawa, Ontario",
+      "temperature_label": "-15 °C",
+      "population_label": "1.0 million",
+      "highlights": [
+        "-15 °C",
+        "1.0 million"
+      ],
+      "supply": "Les opérations de Ottawa obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Ontario. Localement, le long gel de la capitale et le corridor Queensway exigent un volume hivernal constant et un vrai recours au prémouillage liquide.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/ottawa.webp"
+    },
+    {
+      "path": "/fr/villes/quebec-city",
+      "language": "fr-CA",
+      "city": "Québec",
+      "region": "Québec",
+      "service_area": "Québec, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "0.5 million",
+      "highlights": [
+        "-17 °C",
+        "CaCl₂",
+        "0.5 million"
+      ],
+      "supply": "Pour Québec et le Québec, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -17 °C — tous les formats, sur contrat ou à la demande. Localement, les creux de −17 °C de Québec et ses rues en pente exigent un chlorure de calcium à action rapide.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/quebec-city.webp"
+    },
+    {
+      "path": "/fr/villes/red-deer",
+      "language": "fr-CA",
+      "city": "Red Deer",
+      "region": "Alberta",
+      "service_area": "Red Deer, Alberta",
+      "temperature_label": "-18 °C",
+      "population_label": "100 000",
+      "highlights": [
+        "-18 °C",
+        "100",
+        "000"
+      ],
+      "supply": "L'approvisionnement hivernal de Red Deer tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Alberta. Localement, à mi-chemin sur la QEII entre Calgary et Edmonton, Red Deer connaît un hiver froid et une saison d'abat-poussière.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/calgary",
+        "/fr/villes/edmonton",
+        "/fr/villes/lethbridge"
+      ],
+      "image": "/images/cities/red-deer.webp"
+    },
+    {
+      "path": "/fr/villes/regina",
+      "language": "fr-CA",
+      "city": "Regina",
+      "region": "Saskatchewan",
+      "service_area": "Regina, Saskatchewan",
+      "temperature_label": "-22 °C",
+      "population_label": "226 000",
+      "highlights": [
+        "-22 °C",
+        "−32 °C",
+        "226",
+        "000"
+      ],
+      "supply": "Quand l'hiver de Regina mord jusqu'à -22 °C, le sel ordinaire abandonne — Chloride.ca garde les équipes locales approvisionnées en grade calcium grand-froid qui fond vraiment, avec sel en vrac et produit ensaché, livrés partout au Saskatchewan. Localement, le froid de −22 °C de Regina et son Ring Road gardent le chlorure de calcium prêt pour une longue saison.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/saskatoon"
+      ],
+      "image": "/images/cities/regina.webp"
+    },
+    {
+      "path": "/fr/villes/richmond",
+      "language": "fr-CA",
+      "city": "Richmond",
+      "region": "Colombie-Britannique",
+      "service_area": "Richmond, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "209 000",
+      "highlights": [
+        "1 °C",
+        "209",
+        "000"
+      ],
+      "supply": "Chloride.ca ajuste l'offre à l'hiver léger de Richmond — déglaçant ensaché pour le gel occasionnel, et grades industriels et de traitement des eaux réguliers toute l'année. Localement, le terrain bas de Richmond protégé par des digues et sa logistique portuaire favorisent des grades peu corrosifs.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/kelowna",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/richmond.webp"
+    },
+    {
+      "path": "/fr/villes/saguenay",
+      "language": "fr-CA",
+      "city": "Saguenay",
+      "region": "Québec",
+      "service_area": "Saguenay, Quebec",
+      "temperature_label": "-22 °C",
+      "population_label": "145 000",
+      "highlights": [
+        "-22 °C",
+        "−32 °C",
+        "145",
+        "000"
+      ],
+      "supply": "Quand l'hiver de Saguenay mord jusqu'à -22 °C, le sel ordinaire abandonne — Chloride.ca garde les équipes locales approvisionnées en grade calcium grand-froid qui fond vraiment, avec sel en vrac et produit ensaché, livrés partout au Québec. Localement, le grand froid de −22 °C de Saguenay le place résolument en territoire de chlorure de calcium.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke"
+      ],
+      "image": "/images/cities/saguenay.webp"
+    },
+    {
+      "path": "/fr/villes/saint-john",
+      "language": "fr-CA",
+      "city": "Saint-Jean",
+      "region": "Nouveau-Brunswick",
+      "service_area": "Saint-Jean, New Brunswick",
+      "temperature_label": "-13 °C",
+      "population_label": "69 000",
+      "highlights": [
+        "-13 °C",
+        "69",
+        "000"
+      ],
+      "supply": "L'approvisionnement hivernal de Saint-Jean tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Nouveau-Brunswick. Localement, le brouillard de la baie de Fundy de Saint-Jean et ses rues portuaires escarpées mêlent humidité et vraies pentes glacées.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/moncton",
+        "/fr/villes/fredericton"
+      ],
+      "image": "/images/cities/saint-john.webp"
+    },
+    {
+      "path": "/fr/villes/saskatoon",
+      "language": "fr-CA",
+      "city": "Saskatoon",
+      "region": "Saskatchewan",
+      "service_area": "Saskatoon, Saskatchewan",
+      "temperature_label": "-22 °C",
+      "population_label": "266 000",
+      "highlights": [
+        "-22 °C",
+        "CaCl₂",
+        "266",
+        "000"
+      ],
+      "supply": "Le froid de Saskatoon atteint -22 °C, bien au-delà du sel — Chloride.ca fournit les grades grand-froid et peu corrosifs qui gardent routes et stationnements dégagés partout au Saskatchewan. Localement, les hivers de −22 °C de Saskatoon et les ponts de la rivière jumellent déglaçage extrême et abat-poussière.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [
+        "/fr/villes/regina"
+      ],
+      "image": "/images/cities/saskatoon.webp"
+    },
+    {
+      "path": "/fr/villes/sherbrooke",
+      "language": "fr-CA",
+      "city": "Sherbrooke",
+      "region": "Québec",
+      "service_area": "Sherbrooke, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "172 000",
+      "highlights": [
+        "-17 °C",
+        "172",
+        "000"
+      ],
+      "supply": "Les opérations de Sherbrooke obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Québec. Localement, le froid de −17 °C des Cantons-de-l'Est et le relief vallonné rendent le chlorure de calcium essentiel à Sherbrooke.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/saguenay"
+      ],
+      "image": "/images/cities/sherbrooke.webp"
+    },
+    {
+      "path": "/fr/villes/st-johns",
+      "language": "fr-CA",
+      "city": "Saint-Jean (T.-N.)",
+      "region": "Terre-Neuve-et-Labrador",
+      "service_area": "Saint-Jean (T.-N.), Newfoundland and Labrador",
+      "temperature_label": "-9 °C",
+      "population_label": "110 000",
+      "highlights": [
+        "-9 °C",
+        "110",
+        "000"
+      ],
+      "supply": "Chloride.ca garde Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les tempêtes de l'Atlantique Nord de Saint-Jean et son gel-dégel célèbre font de la livraison réactive la priorité.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [],
+      "image": "/images/cities/st-johns.webp"
+    },
+    {
+      "path": "/fr/villes/sudbury",
+      "language": "fr-CA",
+      "city": "Sudbury",
+      "region": "Ontario",
+      "service_area": "Sudbury, Ontario",
+      "temperature_label": "-18 °C",
+      "population_label": "166 000",
+      "highlights": [
+        "-18 °C",
+        "166",
+        "000"
+      ],
+      "supply": "Chloride.ca approvisionne Sudbury et la région du Ontario avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les exploitations minières de Sudbury et le long hiver nordique jumellent déglaçage et besoins industriels.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/sudbury.webp"
+    },
+    {
+      "path": "/fr/villes/surrey",
+      "language": "fr-CA",
+      "city": "Surrey",
+      "region": "Colombie-Britannique",
+      "service_area": "Surrey, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "0.6 million",
+      "highlights": [
+        "1 °C",
+        "0.6 million"
+      ],
+      "supply": "Les hivers de Surrey sont courts, mais la glace arrive quand même — Chloride.ca garde les acheteurs du Colombie-Britannique approvisionnés en sel et grades peu corrosifs, plus du chlorure de traitement des eaux à l'année. Localement, la croissance rapide de Surrey amène un déglaçage ponctuel dans un hiver doux du Lower Mainland.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/surrey.webp"
+    },
+    {
+      "path": "/fr/villes/thunder-bay",
+      "language": "fr-CA",
+      "city": "Thunder Bay",
+      "region": "Ontario",
+      "service_area": "Thunder Bay, Ontario",
+      "temperature_label": "-20 °C",
+      "population_label": "108 000",
+      "highlights": [
+        "-20 °C",
+        "CaCl₂",
+        "108",
+        "000"
+      ],
+      "supply": "Le froid de Thunder Bay atteint -20 °C, bien au-delà du sel — Chloride.ca fournit les grades grand-froid et peu corrosifs qui gardent routes et stationnements dégagés partout au Ontario. Localement, le port de Thunder Bay et les froids de −20 °C font du chlorure de calcium un incontournable hivernal.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/thunder-bay.webp"
+    },
+    {
+      "path": "/fr/villes/toronto",
+      "language": "fr-CA",
+      "city": "Toronto",
+      "region": "Ontario",
+      "service_area": "Toronto, Ontario",
+      "temperature_label": "-10 °C",
+      "population_label": "2.9 million",
+      "highlights": [
+        "-10 °C",
+        "2.9 million"
+      ],
+      "supply": "Chloride.ca garde Toronto (Ontario) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, le Gardiner, les autoroutes de la série 400 et des milliers de stationnements commerciaux placent Toronto parmi les plus gros marchés de déglaçage au pays.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london",
+        "/fr/villes/markham"
+      ],
+      "image": "/images/cities/toronto.webp"
+    },
+    {
+      "path": "/fr/villes/trois-rivieres",
+      "language": "fr-CA",
+      "city": "Trois-Rivières",
+      "region": "Québec",
+      "service_area": "Trois-Rivières, Quebec",
+      "temperature_label": "-17 °C",
+      "population_label": "139 000",
+      "highlights": [
+        "-17 °C",
+        "139",
+        "000"
+      ],
+      "supply": "L'approvisionnement hivernal de Trois-Rivières tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Québec. Localement, à mi-chemin du corridor Québec–Montréal, Trois-Rivières mène un programme hivernal fiable en vrac.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/montreal",
+        "/fr/villes/quebec-city",
+        "/fr/villes/laval",
+        "/fr/villes/gatineau",
+        "/fr/villes/longueuil",
+        "/fr/villes/sherbrooke"
+      ],
+      "image": "/images/cities/trois-rivieres.webp"
+    },
+    {
+      "path": "/fr/villes/vancouver",
+      "language": "fr-CA",
+      "city": "Vancouver",
+      "region": "Colombie-Britannique",
+      "service_area": "Vancouver, British Columbia",
+      "temperature_label": "1 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "1 °C",
+        "MgCl₂",
+        "0.7 million"
+      ],
+      "supply": "Même avec un hiver doux à Vancouver, les matins glacés viennent — Chloride.ca fournit le déglaçant à l'échelle de l'événement et les grades peu corrosifs, plus le chlorure industriel à l'année au Colombie-Britannique. Localement, les hivers doux et pluvieux de Vancouver rendent le déglaçage occasionnel, avec des grades peu corrosifs près du port.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/victoria",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/vancouver.webp"
+    },
+    {
+      "path": "/fr/villes/vaughan",
+      "language": "fr-CA",
+      "city": "Vaughan",
+      "region": "Ontario",
+      "service_area": "Vaughan, Ontario",
+      "temperature_label": "-11 °C",
+      "population_label": "323 000",
+      "highlights": [
+        "-11 °C",
+        "CaCl₂",
+        "323",
+        "000"
+      ],
+      "supply": "À Vaughan (Ontario), le mélange courant est le sel avec une réserve grand-froid — Chloride.ca fournit les deux, plus le chlorure d'abat-poussière et de traitement des eaux dans tous les formats. Localement, les corridors logistiques de Vaughan le long de l'autoroute 400 ancrent de grands comptes de déglaçage.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/vaughan.webp"
+    },
+    {
+      "path": "/fr/villes/victoria",
+      "language": "fr-CA",
+      "city": "Victoria",
+      "region": "Colombie-Britannique",
+      "service_area": "Victoria, British Columbia",
+      "temperature_label": "2 °C",
+      "population_label": "92 000",
+      "highlights": [
+        "2 °C",
+        "92",
+        "000"
+      ],
+      "supply": "La glace est occasionnelle à Victoria, alors Chloride.ca garde les acheteurs prêts avec des petits formats et du produit peu corrosif, tout en fournissant le chlorure de traitement des eaux au Colombie-Britannique toute l'année. Localement, les hivers presque sans gel de Victoria font du déglaçage un achat rare et du chlorure de traitement des eaux le besoin constant.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/melange-deglacant"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/vancouver",
+        "/fr/villes/surrey",
+        "/fr/villes/burnaby",
+        "/fr/villes/richmond",
+        "/fr/villes/kelowna",
+        "/fr/villes/abbotsford"
+      ],
+      "image": "/images/cities/victoria.webp"
+    },
+    {
+      "path": "/fr/villes/whitehorse",
+      "language": "fr-CA",
+      "city": "Whitehorse",
+      "region": "Yukon",
+      "service_area": "Whitehorse, Yukon",
+      "temperature_label": "-22 °C",
+      "population_label": "28 000",
+      "highlights": [
+        "-22 °C",
+        "MgCl₂",
+        "28",
+        "000"
+      ],
+      "supply": "Le grand froid définit l'hiver ici; Chloride.ca bâtit l'approvisionnement de Whitehorse autour des grades CaCl₂ rapides pour les jours à -22 °C, avec sel économique et formats ensachés au Yukon. Localement, le corridor de la route de l'Alaska et un hiver d'octobre à avril font que l'approvisionnement de Whitehorse repose sur des stocks tenus dans le territoire.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/industriel"
+      ],
+      "nearby": [],
+      "image": "/images/cities/whitehorse.webp"
+    },
+    {
+      "path": "/fr/villes/windsor",
+      "language": "fr-CA",
+      "city": "Windsor",
+      "region": "Ontario",
+      "service_area": "Windsor, Ontario",
+      "temperature_label": "-7 °C",
+      "population_label": "229 000",
+      "highlights": [
+        "229",
+        "000"
+      ],
+      "supply": "L'achat à Windsor relève de la proportion, pas de la panique : surtout du déglaçant économique, un peu de grade rapide — Chloride.ca fournit tout l'éventail au Ontario, gammes d'hiver comme d'été. Localement, les hivers doux de Windsor, modérés par le lac, font que le sel de voirie suffit la plupart du temps.",
+      "products": [
+        "/fr/produits/sel-gemme",
+        "/fr/produits/chlorure-de-sodium",
+        "/fr/produits/chlorure-de-calcium"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/traitement-des-eaux"
+      ],
+      "nearby": [
+        "/fr/villes/toronto",
+        "/fr/villes/ottawa",
+        "/fr/villes/mississauga",
+        "/fr/villes/brampton",
+        "/fr/villes/hamilton",
+        "/fr/villes/london"
+      ],
+      "image": "/images/cities/windsor.webp"
+    },
+    {
+      "path": "/fr/villes/winnipeg",
+      "language": "fr-CA",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "service_area": "Winnipeg, Manitoba",
+      "temperature_label": "-23 °C",
+      "population_label": "0.7 million",
+      "highlights": [
+        "-23 °C",
+        "MgCl₂",
+        "0.7 million"
+      ],
+      "supply": "Le grand froid définit l'hiver ici; Chloride.ca bâtit l'approvisionnement de Winnipeg autour des grades CaCl₂ rapides pour les jours à -23 °C, avec sel économique et formats ensachés au Manitoba. Localement, le grand froid de −23 °C de Winnipeg et la route Perimeter rendent le chlorure de calcium indispensable.",
+      "products": [
+        "/fr/produits/chlorure-de-calcium",
+        "/fr/produits/chlorure-de-magnesium",
+        "/fr/produits/sel-gemme"
+      ],
+      "applications": [
+        "/fr/applications/deglacage",
+        "/fr/applications/abat-poussiere"
+      ],
+      "nearby": [],
+      "image": "/images/cities/winnipeg.webp"
+    }
+  ],
+  "mapPins": {
+    "/service-areas": [
+      {
+        "city": "Victoria",
+        "path": "/cities/victoria",
+        "style": "position:absolute;left:7.5%;top:74%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Vancouver",
+        "path": "/cities/vancouver",
+        "style": "position:absolute;left:10.5%;top:70%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Kelowna",
+        "path": "/cities/kelowna",
+        "style": "position:absolute;left:15%;top:71%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Edmonton",
+        "path": "/cities/edmonton",
+        "style": "position:absolute;left:22%;top:58%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Calgary",
+        "path": "/cities/calgary",
+        "style": "position:absolute;left:21.5%;top:66%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Saskatoon",
+        "path": "/cities/saskatoon",
+        "style": "position:absolute;left:28%;top:62%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Regina",
+        "path": "/cities/regina",
+        "style": "position:absolute;left:30%;top:67%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Winnipeg",
+        "path": "/cities/winnipeg",
+        "style": "position:absolute;left:35%;top:68%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Toronto",
+        "path": "/cities/toronto",
+        "style": "position:absolute;left:53%;top:83%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Ottawa",
+        "path": "/cities/ottawa",
+        "style": "position:absolute;left:57%;top:79%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Montréal",
+        "path": "/cities/montreal",
+        "style": "position:absolute;left:61%;top:76%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Québec",
+        "path": "/cities/quebec-city",
+        "style": "position:absolute;left:64%;top:72%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Fredericton",
+        "path": "/cities/fredericton",
+        "style": "position:absolute;left:70%;top:77%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Halifax",
+        "path": "/cities/halifax",
+        "style": "position:absolute;left:73%;top:79%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Charlottetown",
+        "path": "/cities/charlottetown",
+        "style": "position:absolute;left:75%;top:74%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "St. John's",
+        "path": "/cities/st-johns",
+        "style": "position:absolute;left:84%;top:66%;transform:translate(-50%,-50%);width:9px;height:9px"
+      }
+    ],
+    "/fr/zones-desservies": [
+      {
+        "city": "Victoria",
+        "path": "/fr/villes/victoria",
+        "style": "position:absolute;left:7.5%;top:74%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Vancouver",
+        "path": "/fr/villes/vancouver",
+        "style": "position:absolute;left:10.5%;top:70%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Kelowna",
+        "path": "/fr/villes/kelowna",
+        "style": "position:absolute;left:15%;top:71%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Edmonton",
+        "path": "/fr/villes/edmonton",
+        "style": "position:absolute;left:22%;top:58%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Calgary",
+        "path": "/fr/villes/calgary",
+        "style": "position:absolute;left:21.5%;top:66%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Saskatoon",
+        "path": "/fr/villes/saskatoon",
+        "style": "position:absolute;left:28%;top:62%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Regina",
+        "path": "/fr/villes/regina",
+        "style": "position:absolute;left:30%;top:67%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Winnipeg",
+        "path": "/fr/villes/winnipeg",
+        "style": "position:absolute;left:35%;top:68%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Toronto",
+        "path": "/fr/villes/toronto",
+        "style": "position:absolute;left:53%;top:83%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Ottawa",
+        "path": "/fr/villes/ottawa",
+        "style": "position:absolute;left:57%;top:79%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Montréal",
+        "path": "/fr/villes/montreal",
+        "style": "position:absolute;left:61%;top:76%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Québec",
+        "path": "/fr/villes/quebec-city",
+        "style": "position:absolute;left:64%;top:72%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Fredericton",
+        "path": "/fr/villes/fredericton",
+        "style": "position:absolute;left:70%;top:77%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "Halifax",
+        "path": "/fr/villes/halifax",
+        "style": "position:absolute;left:73%;top:79%;transform:translate(-50%,-50%);width:13px;height:13px"
+      },
+      {
+        "city": "Charlottetown",
+        "path": "/fr/villes/charlottetown",
+        "style": "position:absolute;left:75%;top:74%;transform:translate(-50%,-50%);width:9px;height:9px"
+      },
+      {
+        "city": "St. John's",
+        "path": "/fr/villes/st-johns",
+        "style": "position:absolute;left:84%;top:66%;transform:translate(-50%,-50%);width:9px;height:9px"
+      }
+    ]
+  }
+}

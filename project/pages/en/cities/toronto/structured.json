@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Toronto",
+        "item": "https://chloride.ca/cities/toronto"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Toronto",
+    "description": "Chloride.ca keeps Toronto, Ontario stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, the Gardiner, the 400-series highways and thousands of commercial lots keep Toronto's de-icing demand among the largest in the country.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Toronto, Ontario"
+    },
+    "url": "https://chloride.ca/cities/toronto"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Toronto",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Toronto",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Toronto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Toronto and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Toronto's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Toronto, rock salt and NaCl usually fit best given the -10 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

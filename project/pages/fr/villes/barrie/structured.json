@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Barrie",
+        "item": "https://chloride.ca/fr/villes/barrie"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Barrie",
+    "description": "Chloride.ca approvisionne Barrie et la région du Ontario avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Barrie au sud de la baie Georgienne amène d'abondantes chutes par effet de lac.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Barrie, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/barrie"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Barrie",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barrie",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Barrie ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Barrie et partout au Ontario, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Barrie ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Barrie, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -14 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

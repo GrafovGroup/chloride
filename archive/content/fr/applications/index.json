@@ -1,0 +1,1260 @@
+{
+  "url": "https://chloride.ca/fr/applications",
+  "path": "/fr/applications",
+  "language": "fr-CA",
+  "kind": "Directory",
+  "source": "site/fr/applications/index.html",
+  "sha256": "b99afbdb7ee49ef9545e837da30e67f3045da60d6fdb5a9a0be10380a64e600a",
+  "title": "Applications du chlorure | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Chimie du chlorure pour le déglaçage, l'abat-poussière, le traitement des eaux et les procédés industriels — en vrac, liquide et ensaché."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Applications du chlorure"
+    },
+    {
+      "property": "og:description",
+      "content": "Chimie du chlorure pour le déglaçage, l'abat-poussière, le traitement des eaux et les procédés industriels — en vrac, liquide et ensaché."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/applications"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Applications du chlorure"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Chimie du chlorure pour le déglaçage, l'abat-poussière, le traitement des eaux et les procédés industriels — en vrac, liquide et ensaché."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/applications"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/applications"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/applications"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/applications"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Applications du chlorure",
+          "item": "https://chloride.ca/fr/applications"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Applications du chlorure",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sel de déglaçage et déglaçants",
+          "url": "https://chloride.ca/fr/applications/deglacage"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Abat-poussière",
+          "url": "https://chloride.ca/fr/applications/abat-poussiere"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Traitement des eaux et sel adoucisseur",
+          "url": "https://chloride.ca/fr/applications/traitement-des-eaux"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Procédés industriels",
+          "url": "https://chloride.ca/fr/applications/industriel"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Chlorure de qualité alimentaire",
+          "url": "https://chloride.ca/fr/applications/qualite-alimentaire"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Béton et construction",
+          "url": "https://chloride.ca/fr/applications/beton"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Réfrigération et saumure",
+          "url": "https://chloride.ca/fr/applications/saumure-refrigeration"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Dessiccant et séchage",
+          "url": "https://chloride.ca/fr/applications/dessiccant"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelles sont les principales utilisations du chlorure ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les quatre plus importantes sont le déglaçage hivernal, l’abat-poussière sur surfaces non pavées, le traitement des eaux et la saumure, et les procédés industriels comme l’accélération du béton, la saumure de réfrigération et le séchage. Chacune emploie un grade et un format différents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel chlorure convient le mieux à l’abat-poussière ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le chlorure de calcium et de magnésium sont les suppresseurs de poussière standards. Ils captent l’humidité de l’air pour lier les routes et terrains de gravier, réduisant la poussière tout au long de la saison sèche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un même produit peut-il servir à plusieurs applications ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Souvent, oui — le chlorure de calcium, par exemple, sert au déglaçage, à l’abat-poussière et au béton. Nous adaptons le grade, la pureté et le format à chaque application."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Applications du chlorure"
+    },
+    {
+      "tag": "h2",
+      "text": "Sel de déglaçage et déglaçants"
+    },
+    {
+      "tag": "h2",
+      "text": "Abat-poussière"
+    },
+    {
+      "tag": "h2",
+      "text": "Traitement des eaux et sel adoucisseur"
+    },
+    {
+      "tag": "h2",
+      "text": "Procédés industriels"
+    },
+    {
+      "tag": "h2",
+      "text": "Chlorure de qualité alimentaire"
+    },
+    {
+      "tag": "h2",
+      "text": "Béton et construction"
+    },
+    {
+      "tag": "h2",
+      "text": "Réfrigération et saumure"
+    },
+    {
+      "tag": "h2",
+      "text": "Dessiccant et séchage"
+    },
+    {
+      "tag": "h2",
+      "text": "Une chimie, de multiples applications"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Applications du chlorure"
+        },
+        {
+          "tag": "h1",
+          "text": "Applications du chlorure"
+        },
+        {
+          "tag": "p",
+          "text": "Des routes hivernales à la poussière estivale jusqu'aux eaux de procédé — trouvez la chimie du chlorure conçue pour la tâche."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Sel de déglaçage et déglaçants"
+        },
+        {
+          "tag": "p",
+          "text": "Sel de déglaçage, déglaçant et fondant à glace pour garder routes, stationnements et trottoirs dégagés tout l'hiver."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Abat-poussière"
+        },
+        {
+          "tag": "p",
+          "text": "Fixez les fines des routes de gravier pendant des semaines."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Traitement des eaux et sel adoucisseur"
+        },
+        {
+          "tag": "p",
+          "text": "Sel adoucisseur, sel pour adoucisseur d'eau, régénération et eaux de procédé."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Procédés industriels"
+        },
+        {
+          "tag": "p",
+          "text": "Séchage, saumure et chimie de procédé."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Chlorure de qualité alimentaire"
+        },
+        {
+          "tag": "p",
+          "text": "Chlorure de calcium pour fermeté, saumurage et fromagerie."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Béton et construction"
+        },
+        {
+          "tag": "p",
+          "text": "Accélération de prise et bétonnage par temps froid."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Réfrigération et saumure"
+        },
+        {
+          "tag": "p",
+          "text": "Saumure caloporteuse pour le refroidissement industriel."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "h2",
+          "text": "Dessiccant et séchage"
+        },
+        {
+          "tag": "p",
+          "text": "Absorption d'humidité et séchage industriel."
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Une chimie, de multiples applications"
+        },
+        {
+          "tag": "p",
+          "text": "La même famille de sels de chlorure résout un éventail étonnant de problèmes dans l’économie canadienne. L’hiver, le chlorure de calcium, de sodium et de magnésium garde routes, stationnements et trottoirs dégagés; l’été, le calcium et le magnésium suppriment la poussière des routes de gravier et chemins de halage. Le sodium et le potassium de haute pureté adoucissent et traitent l’eau; le calcium et le potassium de qualité alimentaire servent à la transformation; et les grades industriels alimentent saumures de réfrigération, séchage et fluides pétroliers. Chaque application ci-dessous précise le grade, le format et le taux qui conviennent."
+        },
+        {
+          "tag": "p",
+          "text": "Ce qui change d’une application à l’autre, c’est le grade, la pureté et le format — pas le fournisseur. Un sel de déglaçage ne convient pas à un adoucisseur, et un grade technique n’a pas sa place dans la production alimentaire; adapter le produit à l’usage est donc tout l’enjeu. Chloride.ca fournit chaque grade en vrac, liquide, en bac et ensaché partout au pays, avec certificats d’analyse au besoin, pour qu’un seul compte couvre déglaçage, abat-poussière, traitement des eaux et besoins industriels."
+        },
+        {
+          "tag": "p",
+          "text": "Chaque page d’application ci-dessous va plus loin — les grades qui conviennent, les formats offerts, les taux d’application typiques et la documentation qu’exigent les usages réglementés — et renvoie aux produits correspondants, de sorte que le chemin de l’application à la commande est court."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Quelles sont les principales utilisations du chlorure ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Les quatre plus importantes sont le déglaçage hivernal, l’abat-poussière sur surfaces non pavées, le traitement des eaux et la saumure, et les procédés industriels comme l’accélération du béton, la saumure de réfrigération et le séchage. Chacune emploie un grade et un format différents."
+        },
+        {
+          "tag": "button",
+          "text": "Quel chlorure convient le mieux à l’abat-poussière ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Le chlorure de calcium et de magnésium sont les suppresseurs de poussière standards. Ils captent l’humidité de l’air pour lier les routes et terrains de gravier, réduisant la poussière tout au long de la saison sèche."
+        },
+        {
+          "tag": "button",
+          "text": "Un même produit peut-il servir à plusieurs applications ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Souvent, oui — le chlorure de calcium, par exemple, sert au déglaçage, à l’abat-poussière et au béton. Nous adaptons le grade, la pureté et le format à chaque application."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quelles sont les principales utilisations du chlorure ?",
+      "answer": "Les quatre plus importantes sont le déglaçage hivernal, l’abat-poussière sur surfaces non pavées, le traitement des eaux et la saumure, et les procédés industriels comme l’accélération du béton, la saumure de réfrigération et le séchage. Chacune emploie un grade et un format différents.",
+      "expanded": true
+    },
+    {
+      "question": "Quel chlorure convient le mieux à l’abat-poussière ?",
+      "answer": "Le chlorure de calcium et de magnésium sont les suppresseurs de poussière standards. Ils captent l’humidité de l’air pour lier les routes et terrains de gravier, réduisant la poussière tout au long de la saison sèche.",
+      "expanded": false
+    },
+    {
+      "question": "Un même produit peut-il servir à plusieurs applications ?",
+      "answer": "Souvent, oui — le chlorure de calcium, par exemple, sert au déglaçage, à l’abat-poussière et au béton. Nous adaptons le grade, la pureté et le format à chaque application.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_1anpfeivb_-panel-0",
+        "id": "_R_1anpfeivb_-btn-0"
+      },
+      "label": "Quelles sont les principales utilisations du chlorure ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_1anpfeivb_-panel-1",
+        "id": "_R_1anpfeivb_-btn-1"
+      },
+      "label": "Quel chlorure convient le mieux à l’abat-poussière ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_1anpfeivb_-panel-2",
+        "id": "_R_1anpfeivb_-btn-2"
+      },
+      "label": "Un même produit peut-il servir à plusieurs applications ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/applications/de-icing.webp",
+      "attributes": {
+        "alt": "Contrôle de la glace routière hivernale au chlorure, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Fde-icing.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/dust-control.webp",
+      "attributes": {
+        "alt": "Chlorure de magnésium pour l’abat-poussière des routes de gravier, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Fdust-control.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/water-treatment.webp",
+      "attributes": {
+        "alt": "Chlorure de sodium pour le traitement et l’adoucissement des eaux, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Fwater-treatment.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/industrial.webp",
+      "attributes": {
+        "alt": "Épandeur de sel chargeant du chlorure, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Findustrial.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/food-grade.webp",
+      "attributes": {
+        "alt": "Chlorure de calcium de qualité alimentaire en production, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Ffood-grade.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/concrete.webp",
+      "attributes": {
+        "alt": "Accélérateur de chlorure de calcium ajouté au béton frais, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Fconcrete.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/refrigeration-brine.webp",
+      "attributes": {
+        "alt": "Réservoirs de saumure de chlorure de calcium en réfrigération, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Frefrigeration-brine.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/applications/desiccant.webp",
+      "attributes": {
+        "alt": "Granules dessiccantes de chlorure de calcium industriel, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fapplications%2Fdesiccant.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Sel de déglaçage et déglaçants Sel de déglaçage, déglaçant et fondant à glace pour garder routes, stationnements et trottoirs dégagés tout l'hiver. →",
+      "attributes": {
+        "href": "/fr/applications/deglacage"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Abat-poussière Fixez les fines des routes de gravier pendant des semaines. →",
+      "attributes": {
+        "href": "/fr/applications/abat-poussiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Traitement des eaux et sel adoucisseur Sel adoucisseur, sel pour adoucisseur d'eau, régénération et eaux de procédé. →",
+      "attributes": {
+        "href": "/fr/applications/traitement-des-eaux"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Procédés industriels Séchage, saumure et chimie de procédé. →",
+      "attributes": {
+        "href": "/fr/applications/industriel"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Chlorure de qualité alimentaire Chlorure de calcium pour fermeté, saumurage et fromagerie. →",
+      "attributes": {
+        "href": "/fr/applications/qualite-alimentaire"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Béton et construction Accélération de prise et bétonnage par temps froid. →",
+      "attributes": {
+        "href": "/fr/applications/beton"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Réfrigération et saumure Saumure caloporteuse pour le refroidissement industriel. →",
+      "attributes": {
+        "href": "/fr/applications/saumure-refrigeration"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Dessiccant et séchage Absorption d'humidité et séchage industriel. →",
+      "attributes": {
+        "href": "/fr/applications/dessiccant"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_1anpfeivb_-btn-0",
+    "_R_1anpfeivb_-panel-0",
+    "_R_1anpfeivb_-btn-1",
+    "_R_1anpfeivb_-panel-1",
+    "_R_1anpfeivb_-btn-2",
+    "_R_1anpfeivb_-panel-2"
+  ],
+  "highlights": []
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Moncton",
+        "item": "https://chloride.ca/cities/moncton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Moncton",
+    "description": "Moncton operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across New Brunswick. Locally, Moncton's −14 °C winters and hub-city logistics anchor a dependable Maritime de-icing program.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Moncton, New Brunswick"
+    },
+    "url": "https://chloride.ca/cities/moncton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Moncton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Moncton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Moncton?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Moncton and across New Brunswick in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Moncton's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Moncton's -14 °C winters generally point to CaCl₂ and rock salt — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

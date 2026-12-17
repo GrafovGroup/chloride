@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Storing & Handling Chloride",
+        "item": "https://chloride.ca/guides/storage-handling"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Storing & Handling Chloride",
+    "description": "Chloride products are hygroscopic — they actively pull moisture out of the air — which is exactly what makes them work as de-icers and dust suppressants, and exactly why poor storage turns a good pallet into a caked, unusable block. The difference between product that flows freely all season and product that has to be broken up with a bar comes down to a few storage and handling basics. Calcium chloride is the most moisture-hungry of the common grades, rock salt the most forgiving, and liquid brine has its own freezing and contamination concerns — so the right practice differs by product and format, whether you keep a bulk dome, a few pallets of bags or a brine tank on site.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/storage-handling"
+  }
+]

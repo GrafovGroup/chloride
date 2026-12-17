@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Coquitlam",
+        "item": "https://chloride.ca/fr/villes/coquitlam"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Coquitlam",
+    "description": "La glace est occasionnelle à Coquitlam, alors Chloride.ca garde les acheteurs prêts avec des petits formats et du produit peu corrosif, tout en fournissant le chlorure de traitement des eaux au Colombie-Britannique toute l'année. Localement, les quartiers de flanc de montagne de Coquitlam voient plus de glace que la vallée.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Coquitlam, British Columbia"
+    },
+    "url": "https://chloride.ca/fr/villes/coquitlam"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Coquitlam",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Coquitlam",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Coquitlam ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le chlorure est livré à Coquitlam et partout au Colombie-Britannique en vrac, liquide, en bac et ensaché, sur contrat saisonnier pour les gros volumes ou à la demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Coquitlam ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les hivers à 1 °C de Coquitlam orientent généralement vers rock salt et MgCl₂ — et nous adaptons grade, format et livraison à votre façon d'épandre et d'entreposer."
+        }
+      }
+    ]
+  }
+]

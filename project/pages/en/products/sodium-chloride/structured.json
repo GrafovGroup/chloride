@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sodium Chloride",
+        "item": "https://chloride.ca/products/sodium-chloride"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Sodium Chloride Supplier in Canada",
+    "description": "Sodium chloride (NaCl) is the workhorse of the chloride family — the same salt used for high-volume road de-icing and for water softening, depending on grade. As a de-icer it is the most economical option per tonne and clears the majority of winter events down to about −9 °C, which is why it is the default for municipal road networks and large commercial lots. Softener and treatment grades run to 99 % purity, alongside the standard de-icing grade effective to −9 °C.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/sodium-chloride",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the molar mass of sodium chloride?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The sodium chloride molar mass (formula mass) is 58.44 g/mol — 22.99 for sodium plus 35.45 for chlorine. That low formula mass is why salt delivers so many melting ions per kilogram, and why it stays the most economical de-icer per tonne in every market we serve."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How cold is NaCl effective for de-icing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "NaCl works to about −9 °C. Above that it is the most economical choice; in colder conditions crews switch to calcium chloride, often pre-wetting the salt with brine to extend its range."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is NaCl the same as rock salt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rock salt is mined NaCl used for de-icing. The same compound, refined to higher purity, is used as water-softener and treatment salt — we supply both grades."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you supply high-purity NaCl for water treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — evaporated and pellet grades for softeners and brine systems, with a certificate of analysis, in bagged and bulk quantities across Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you deliver bulk NaCl for road de-icing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — bulk road salt for municipalities and contractors plus bagged product for smaller sites, on contract volume pricing nationwide."
+        }
+      }
+    ]
+  }
+]

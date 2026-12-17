@@ -1,0 +1,1505 @@
+{
+  "url": "https://chloride.ca/faq",
+  "path": "/faq",
+  "language": "en-CA",
+  "kind": "FAQ",
+  "source": "site/faq/index.html",
+  "sha256": "89fc2ea8db8b2c8b3a17e9399fc75c8b4ae3725b8f1aee71e7ac971a973abae0",
+  "title": "Chloride FAQ | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Answers to common questions about calcium, magnesium and sodium chloride products, bulk and bagged delivery, contract pricing and ordering across Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Chloride FAQ"
+    },
+    {
+      "property": "og:description",
+      "content": "Answers to common questions about calcium, magnesium and sodium chloride products, bulk and bagged delivery, contract pricing and ordering across Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/faq"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Chloride FAQ"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Answers to common questions about calcium, magnesium and sodium chloride products, bulk and bagged delivery, contract pricing and ordering across Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/faq"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/faq"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/faq"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/faq"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Frequently Asked Questions",
+          "item": "https://chloride.ca/faq"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ice melter vs salt — what is the actual difference?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the ice melt vs salt debate, 'salt' means plain NaCl and 'ice melter' usually means a blend or a premium chloride. Salt is cheapest and works to about −9 °C; a blended driveway product adds CaCl₂ or MgCl₂ to reach lower temperatures and act faster. The right answer follows your coldest week, not the bag price. Volume and contract pricing beat any retail ice melter sale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ice melter is best for concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The best ice melter for concrete is the magnesium grade applied thin — or CMA (calcium magnesium acetate) melter, the specialty low-corrosion option often specified for parkades and new infrastructure. We supply the magnesium grade; CMA is a niche product we can discuss for specification work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can calcium chloride be used in pools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — calcium chloride pool grade is the standard product for raising calcium hardness in pool water, protecting plaster and preventing corrosive water balance. Dose to your test kit's target range and use a product with a purity statement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find the MSDS sodium chloride sheet — or any SDS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Search MSDS sodium chloride and you will land on the modern equivalent: the SDS. Every product we ship — salt, calcium, magnesium and potassium grades — comes with a current SDS, and we email any sheet on request before you order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a concrete safe ice melt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The closest thing to a concrete safe ice melt is the magnesium grade — lowest chemical attack on properly cured, air-entrained concrete — applied thinly. No de-icer is fully harmless on concrete under one year old or poorly finished slabs; there, use sand for traction and remove slush promptly. Calibrating your ice melter spreader matters as much as the chemistry: over-application is what damages most slabs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you supply water treatment chemicals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We supply the chloride side of water treatment chemicals — high-purity softener salt, KCl for sodium-restricted systems and brine-grade product — with certificates of analysis. Coagulants, polymers and disinfection chemicals are outside our range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is calcium chloride used in pickling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — food-grade calcium chloride pickling salt keeps cucumbers and other vegetables crisp without the sodium, and it is the firming agent behind most commercial pickle brands. Only ever use the food grade; we ship it with a certificate of analysis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about roof de-icing cables — do you sell them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — roof de-icing cable systems are electrical heat-trace products, a different trade. Where de-icing cables solve ice dams with electricity, our answer is chemistry: calcium-based puck or sock products laid in the trouble spots. Both approaches work; cables cost more up front, chloride costs a little every winter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use your products for de-icing car lots and driveways?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — de-icing car parks, driveways and walkways is exactly what the bagged range is for. An SDS for every grade — sodium, calcium and magnesium — ships with each order, and the same product that clears a municipal lot works at house scale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is calcium chloride, and what is its chemical formula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "What is calcium chloride? A hygroscopic salt of calcium and chlorine used for de-icing, dust suppression and industrial drying. The CaCl₂ formula is CaCl₂ — the chemical formula of CaCl₂ pairs one calcium ion with two chloride ions, and you will see the CaCl₂ molecular formula written CaCl₂ on every SDS and spec sheet we ship. The formula of CaCl₂ matters practically: those two chloride ions per unit are why it melts ice so aggressively and pulls moisture from the air."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is sodium chloride, and what is its formula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "What is a sodium chloride product in our catalogue? Plain salt — the same compound as table salt, in de-icing, softener and food grades. The formula of sodium chloride is NaCl, and the sodium chloride formula mass (molar mass) works out to 58.44 g/mol. An SDS — what older documentation calls an MSDS — ships with every order, covering handling, storage and first-aid measures."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ice melter is the safest ice melt for pets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The safest ice melt for pets in our range is the magnesium-based blend — it is less irritating to paws and gentler on the vegetation dogs walk through than straight rock salt. No chloride is edible, so the practical rule for any pet friendly ice melt is the same: spread thin, sweep up excess, and wipe paws after walks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do chlorides work for aircraft de-icing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — and it is worth being precise. Plane de-icing uses heated glycol sprayed on the airframe, and airport runways use acetate and formate products, because chloride corrodes aircraft aluminum. If you searched de-icing plane or aircraft de-icing looking for glycol, we are not that supplier. Our chloride serves roads, parking lots, walkways and driveway or car-park de-icing — everything on the ground outside the airfield fence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is salt brine, and why do crews pre-wet with it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Salt brine is simply salt dissolved in water at about 23 % concentration. Sprayed on pavement before a storm, it prevents ice from bonding, and used to pre-wet dry salt at the spinner it keeps granules on the road instead of bouncing off. We supply ready-made brine in liquid totes and the bulk salt to make your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is calcium chloride good for dust control?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calcium chloride dust control is one of the two standard programs for gravel roads — flake or liquid applied after grading holds moisture in the surface and binds fines all season. Magnesium chloride does the same job with lower corrosion. One treatment usually carries a road through the dry months; our dust-control application guide covers rates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which calcium product should I pick as an ice melter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you want an ice melter calcium chloride is the strongest chemistry available — a calcium chloride ice melter works to about −32 °C and generates heat as it dissolves. Buyers choosing calcium chloride for ice melting on priority surfaces — hospital entrances, loading docks, steep lots — accept the higher per-tonne price because it clears fastest when temperatures crash."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is magnesium chloride sold as flakes, and does it work as ice melt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — magnesium chloride flakes are the standard dry format, and magnesium chloride as ice melt is effective to about −15 °C. As a magnesium chloride ice melter it trades some deep-cold power for noticeably lower corrosion, which is why property managers pick it for newer concrete, metal thresholds and landscaped edges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver across all of Canada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We deliver bulk, liquid, tote and bagged chloride to every province and territory across the country, with contract schedules for municipalities and contractors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between calcium, magnesium and sodium chloride?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calcium chloride works to −32 °C and melts fastest; magnesium chloride is lower-corrosion to about −15 °C; sodium chloride (rock salt) is the economical high-volume option to about −9 °C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer contract or volume pricing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — seasonal and volume contract pricing is available for municipalities, contractors and industrial buyers, with priority restock for established accounts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats and packaging do you supply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bulk pneumatic and live-bottom, one-tonne totes, palletized bags, and liquid brine. We match the format to your storage and handling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide SDS and certificates of analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every shipment includes a current Safety Data Sheet and certificate of analysis. Documentation for any product is available on request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can I get a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most quotes are returned the same business day. Use the Request a Quote form or call 1-833-40-CHLOR."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Need a quote on bulk or bagged chloride?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "FAQ"
+        },
+        {
+          "tag": "h1",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "p",
+          "text": "Answers to the questions we hear most about chloride products, delivery and ordering. Don't see yours? Call us at 1-833-40-CHLOR."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "button",
+          "text": "Ice melter vs salt — what is the actual difference? –"
+        },
+        {
+          "tag": "p",
+          "text": "In the ice melt vs salt debate, 'salt' means plain NaCl and 'ice melter' usually means a blend or a premium chloride. Salt is cheapest and works to about −9 °C; a blended driveway product adds CaCl₂ or MgCl₂ to reach lower temperatures and act faster. The right answer follows your coldest week, not the bag price. Volume and contract pricing beat any retail ice melter sale."
+        },
+        {
+          "tag": "button",
+          "text": "Which ice melter is best for concrete? +"
+        },
+        {
+          "tag": "p",
+          "text": "The best ice melter for concrete is the magnesium grade applied thin — or CMA (calcium magnesium acetate) melter, the specialty low-corrosion option often specified for parkades and new infrastructure. We supply the magnesium grade; CMA is a niche product we can discuss for specification work."
+        },
+        {
+          "tag": "button",
+          "text": "Can calcium chloride be used in pools? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — calcium chloride pool grade is the standard product for raising calcium hardness in pool water, protecting plaster and preventing corrosive water balance. Dose to your test kit's target range and use a product with a purity statement."
+        },
+        {
+          "tag": "button",
+          "text": "Where can I find the MSDS sodium chloride sheet — or any SDS? +"
+        },
+        {
+          "tag": "p",
+          "text": "Search MSDS sodium chloride and you will land on the modern equivalent: the SDS. Every product we ship — salt, calcium, magnesium and potassium grades — comes with a current SDS, and we email any sheet on request before you order."
+        },
+        {
+          "tag": "button",
+          "text": "Is there a concrete safe ice melt? +"
+        },
+        {
+          "tag": "p",
+          "text": "The closest thing to a concrete safe ice melt is the magnesium grade — lowest chemical attack on properly cured, air-entrained concrete — applied thinly. No de-icer is fully harmless on concrete under one year old or poorly finished slabs; there, use sand for traction and remove slush promptly. Calibrating your ice melter spreader matters as much as the chemistry: over-application is what damages most slabs."
+        },
+        {
+          "tag": "button",
+          "text": "Do you supply water treatment chemicals? +"
+        },
+        {
+          "tag": "p",
+          "text": "We supply the chloride side of water treatment chemicals — high-purity softener salt, KCl for sodium-restricted systems and brine-grade product — with certificates of analysis. Coagulants, polymers and disinfection chemicals are outside our range."
+        },
+        {
+          "tag": "button",
+          "text": "Is calcium chloride used in pickling? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — food-grade calcium chloride pickling salt keeps cucumbers and other vegetables crisp without the sodium, and it is the firming agent behind most commercial pickle brands. Only ever use the food grade; we ship it with a certificate of analysis."
+        },
+        {
+          "tag": "button",
+          "text": "What about roof de-icing cables — do you sell them? +"
+        },
+        {
+          "tag": "p",
+          "text": "No — roof de-icing cable systems are electrical heat-trace products, a different trade. Where de-icing cables solve ice dams with electricity, our answer is chemistry: calcium-based puck or sock products laid in the trouble spots. Both approaches work; cables cost more up front, chloride costs a little every winter."
+        },
+        {
+          "tag": "button",
+          "text": "Can I use your products for de-icing car lots and driveways? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — de-icing car parks, driveways and walkways is exactly what the bagged range is for. An SDS for every grade — sodium, calcium and magnesium — ships with each order, and the same product that clears a municipal lot works at house scale."
+        },
+        {
+          "tag": "button",
+          "text": "What is calcium chloride, and what is its chemical formula? +"
+        },
+        {
+          "tag": "p",
+          "text": "What is calcium chloride? A hygroscopic salt of calcium and chlorine used for de-icing, dust suppression and industrial drying. The CaCl₂ formula is CaCl₂ — the chemical formula of CaCl₂ pairs one calcium ion with two chloride ions, and you will see the CaCl₂ molecular formula written CaCl₂ on every SDS and spec sheet we ship. The formula of CaCl₂ matters practically: those two chloride ions per unit are why it melts ice so aggressively and pulls moisture from the air."
+        },
+        {
+          "tag": "button",
+          "text": "What is sodium chloride, and what is its formula? +"
+        },
+        {
+          "tag": "p",
+          "text": "What is a sodium chloride product in our catalogue? Plain salt — the same compound as table salt, in de-icing, softener and food grades. The formula of sodium chloride is NaCl, and the sodium chloride formula mass (molar mass) works out to 58.44 g/mol. An SDS — what older documentation calls an MSDS — ships with every order, covering handling, storage and first-aid measures."
+        },
+        {
+          "tag": "button",
+          "text": "Which ice melter is the safest ice melt for pets? +"
+        },
+        {
+          "tag": "p",
+          "text": "The safest ice melt for pets in our range is the magnesium-based blend — it is less irritating to paws and gentler on the vegetation dogs walk through than straight rock salt. No chloride is edible, so the practical rule for any pet friendly ice melt is the same: spread thin, sweep up excess, and wipe paws after walks."
+        },
+        {
+          "tag": "button",
+          "text": "Do chlorides work for aircraft de-icing? +"
+        },
+        {
+          "tag": "p",
+          "text": "No — and it is worth being precise. Plane de-icing uses heated glycol sprayed on the airframe, and airport runways use acetate and formate products, because chloride corrodes aircraft aluminum. If you searched de-icing plane or aircraft de-icing looking for glycol, we are not that supplier. Our chloride serves roads, parking lots, walkways and driveway or car-park de-icing — everything on the ground outside the airfield fence."
+        },
+        {
+          "tag": "button",
+          "text": "What is salt brine, and why do crews pre-wet with it? +"
+        },
+        {
+          "tag": "p",
+          "text": "Salt brine is simply salt dissolved in water at about 23 % concentration. Sprayed on pavement before a storm, it prevents ice from bonding, and used to pre-wet dry salt at the spinner it keeps granules on the road instead of bouncing off. We supply ready-made brine in liquid totes and the bulk salt to make your own."
+        },
+        {
+          "tag": "button",
+          "text": "Is calcium chloride good for dust control? +"
+        },
+        {
+          "tag": "p",
+          "text": "Calcium chloride dust control is one of the two standard programs for gravel roads — flake or liquid applied after grading holds moisture in the surface and binds fines all season. Magnesium chloride does the same job with lower corrosion. One treatment usually carries a road through the dry months; our dust-control application guide covers rates."
+        },
+        {
+          "tag": "button",
+          "text": "Which calcium product should I pick as an ice melter? +"
+        },
+        {
+          "tag": "p",
+          "text": "If you want an ice melter calcium chloride is the strongest chemistry available — a calcium chloride ice melter works to about −32 °C and generates heat as it dissolves. Buyers choosing calcium chloride for ice melting on priority surfaces — hospital entrances, loading docks, steep lots — accept the higher per-tonne price because it clears fastest when temperatures crash."
+        },
+        {
+          "tag": "button",
+          "text": "Is magnesium chloride sold as flakes, and does it work as ice melt? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — magnesium chloride flakes are the standard dry format, and magnesium chloride as ice melt is effective to about −15 °C. As a magnesium chloride ice melter it trades some deep-cold power for noticeably lower corrosion, which is why property managers pick it for newer concrete, metal thresholds and landscaped edges."
+        },
+        {
+          "tag": "button",
+          "text": "Do you deliver across all of Canada? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We deliver bulk, liquid, tote and bagged chloride to every province and territory across the country, with contract schedules for municipalities and contractors."
+        },
+        {
+          "tag": "button",
+          "text": "What's the difference between calcium, magnesium and sodium chloride? +"
+        },
+        {
+          "tag": "p",
+          "text": "Calcium chloride works to −32 °C and melts fastest; magnesium chloride is lower-corrosion to about −15 °C; sodium chloride (rock salt) is the economical high-volume option to about −9 °C."
+        },
+        {
+          "tag": "button",
+          "text": "Do you offer contract or volume pricing? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — seasonal and volume contract pricing is available for municipalities, contractors and industrial buyers, with priority restock for established accounts."
+        },
+        {
+          "tag": "button",
+          "text": "What formats and packaging do you supply? +"
+        },
+        {
+          "tag": "p",
+          "text": "Bulk pneumatic and live-bottom, one-tonne totes, palletized bags, and liquid brine. We match the format to your storage and handling."
+        },
+        {
+          "tag": "button",
+          "text": "Do you provide SDS and certificates of analysis? +"
+        },
+        {
+          "tag": "p",
+          "text": "Every shipment includes a current Safety Data Sheet and certificate of analysis. Documentation for any product is available on request."
+        },
+        {
+          "tag": "button",
+          "text": "How fast can I get a quote? +"
+        },
+        {
+          "tag": "p",
+          "text": "Most quotes are returned the same business day. Use the Request a Quote form or call 1-833-40-CHLOR."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Need a quote on bulk or bagged chloride?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the product, volume and delivery point. Most quotes go out the same business day."
+        },
+        {
+          "tag": "a",
+          "text": "Request a Quote"
+        },
+        {
+          "tag": "a",
+          "text": "Call 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ice melter vs salt — what is the actual difference?",
+      "answer": "In the ice melt vs salt debate, 'salt' means plain NaCl and 'ice melter' usually means a blend or a premium chloride. Salt is cheapest and works to about −9 °C; a blended driveway product adds CaCl₂ or MgCl₂ to reach lower temperatures and act faster. The right answer follows your coldest week, not the bag price. Volume and contract pricing beat any retail ice melter sale.",
+      "expanded": true
+    },
+    {
+      "question": "Which ice melter is best for concrete?",
+      "answer": "The best ice melter for concrete is the magnesium grade applied thin — or CMA (calcium magnesium acetate) melter, the specialty low-corrosion option often specified for parkades and new infrastructure. We supply the magnesium grade; CMA is a niche product we can discuss for specification work.",
+      "expanded": false
+    },
+    {
+      "question": "Can calcium chloride be used in pools?",
+      "answer": "Yes — calcium chloride pool grade is the standard product for raising calcium hardness in pool water, protecting plaster and preventing corrosive water balance. Dose to your test kit's target range and use a product with a purity statement.",
+      "expanded": false
+    },
+    {
+      "question": "Where can I find the MSDS sodium chloride sheet — or any SDS?",
+      "answer": "Search MSDS sodium chloride and you will land on the modern equivalent: the SDS. Every product we ship — salt, calcium, magnesium and potassium grades — comes with a current SDS, and we email any sheet on request before you order.",
+      "expanded": false
+    },
+    {
+      "question": "Is there a concrete safe ice melt?",
+      "answer": "The closest thing to a concrete safe ice melt is the magnesium grade — lowest chemical attack on properly cured, air-entrained concrete — applied thinly. No de-icer is fully harmless on concrete under one year old or poorly finished slabs; there, use sand for traction and remove slush promptly. Calibrating your ice melter spreader matters as much as the chemistry: over-application is what damages most slabs.",
+      "expanded": false
+    },
+    {
+      "question": "Do you supply water treatment chemicals?",
+      "answer": "We supply the chloride side of water treatment chemicals — high-purity softener salt, KCl for sodium-restricted systems and brine-grade product — with certificates of analysis. Coagulants, polymers and disinfection chemicals are outside our range.",
+      "expanded": false
+    },
+    {
+      "question": "Is calcium chloride used in pickling?",
+      "answer": "Yes — food-grade calcium chloride pickling salt keeps cucumbers and other vegetables crisp without the sodium, and it is the firming agent behind most commercial pickle brands. Only ever use the food grade; we ship it with a certificate of analysis.",
+      "expanded": false
+    },
+    {
+      "question": "What about roof de-icing cables — do you sell them?",
+      "answer": "No — roof de-icing cable systems are electrical heat-trace products, a different trade. Where de-icing cables solve ice dams with electricity, our answer is chemistry: calcium-based puck or sock products laid in the trouble spots. Both approaches work; cables cost more up front, chloride costs a little every winter.",
+      "expanded": false
+    },
+    {
+      "question": "Can I use your products for de-icing car lots and driveways?",
+      "answer": "Yes — de-icing car parks, driveways and walkways is exactly what the bagged range is for. An SDS for every grade — sodium, calcium and magnesium — ships with each order, and the same product that clears a municipal lot works at house scale.",
+      "expanded": false
+    },
+    {
+      "question": "What is calcium chloride, and what is its chemical formula?",
+      "answer": "What is calcium chloride? A hygroscopic salt of calcium and chlorine used for de-icing, dust suppression and industrial drying. The CaCl₂ formula is CaCl₂ — the chemical formula of CaCl₂ pairs one calcium ion with two chloride ions, and you will see the CaCl₂ molecular formula written CaCl₂ on every SDS and spec sheet we ship. The formula of CaCl₂ matters practically: those two chloride ions per unit are why it melts ice so aggressively and pulls moisture from the air.",
+      "expanded": false
+    },
+    {
+      "question": "What is sodium chloride, and what is its formula?",
+      "answer": "What is a sodium chloride product in our catalogue? Plain salt — the same compound as table salt, in de-icing, softener and food grades. The formula of sodium chloride is NaCl, and the sodium chloride formula mass (molar mass) works out to 58.44 g/mol. An SDS — what older documentation calls an MSDS — ships with every order, covering handling, storage and first-aid measures.",
+      "expanded": false
+    },
+    {
+      "question": "Which ice melter is the safest ice melt for pets?",
+      "answer": "The safest ice melt for pets in our range is the magnesium-based blend — it is less irritating to paws and gentler on the vegetation dogs walk through than straight rock salt. No chloride is edible, so the practical rule for any pet friendly ice melt is the same: spread thin, sweep up excess, and wipe paws after walks.",
+      "expanded": false
+    },
+    {
+      "question": "Do chlorides work for aircraft de-icing?",
+      "answer": "No — and it is worth being precise. Plane de-icing uses heated glycol sprayed on the airframe, and airport runways use acetate and formate products, because chloride corrodes aircraft aluminum. If you searched de-icing plane or aircraft de-icing looking for glycol, we are not that supplier. Our chloride serves roads, parking lots, walkways and driveway or car-park de-icing — everything on the ground outside the airfield fence.",
+      "expanded": false
+    },
+    {
+      "question": "What is salt brine, and why do crews pre-wet with it?",
+      "answer": "Salt brine is simply salt dissolved in water at about 23 % concentration. Sprayed on pavement before a storm, it prevents ice from bonding, and used to pre-wet dry salt at the spinner it keeps granules on the road instead of bouncing off. We supply ready-made brine in liquid totes and the bulk salt to make your own.",
+      "expanded": false
+    },
+    {
+      "question": "Is calcium chloride good for dust control?",
+      "answer": "Calcium chloride dust control is one of the two standard programs for gravel roads — flake or liquid applied after grading holds moisture in the surface and binds fines all season. Magnesium chloride does the same job with lower corrosion. One treatment usually carries a road through the dry months; our dust-control application guide covers rates.",
+      "expanded": false
+    },
+    {
+      "question": "Which calcium product should I pick as an ice melter?",
+      "answer": "If you want an ice melter calcium chloride is the strongest chemistry available — a calcium chloride ice melter works to about −32 °C and generates heat as it dissolves. Buyers choosing calcium chloride for ice melting on priority surfaces — hospital entrances, loading docks, steep lots — accept the higher per-tonne price because it clears fastest when temperatures crash.",
+      "expanded": false
+    },
+    {
+      "question": "Is magnesium chloride sold as flakes, and does it work as ice melt?",
+      "answer": "Yes — magnesium chloride flakes are the standard dry format, and magnesium chloride as ice melt is effective to about −15 °C. As a magnesium chloride ice melter it trades some deep-cold power for noticeably lower corrosion, which is why property managers pick it for newer concrete, metal thresholds and landscaped edges.",
+      "expanded": false
+    },
+    {
+      "question": "Do you deliver across all of Canada?",
+      "answer": "Yes. We deliver bulk, liquid, tote and bagged chloride to every province and territory across the country, with contract schedules for municipalities and contractors.",
+      "expanded": false
+    },
+    {
+      "question": "What's the difference between calcium, magnesium and sodium chloride?",
+      "answer": "Calcium chloride works to −32 °C and melts fastest; magnesium chloride is lower-corrosion to about −15 °C; sodium chloride (rock salt) is the economical high-volume option to about −9 °C.",
+      "expanded": false
+    },
+    {
+      "question": "Do you offer contract or volume pricing?",
+      "answer": "Yes — seasonal and volume contract pricing is available for municipalities, contractors and industrial buyers, with priority restock for established accounts.",
+      "expanded": false
+    },
+    {
+      "question": "What formats and packaging do you supply?",
+      "answer": "Bulk pneumatic and live-bottom, one-tonne totes, palletized bags, and liquid brine. We match the format to your storage and handling.",
+      "expanded": false
+    },
+    {
+      "question": "Do you provide SDS and certificates of analysis?",
+      "answer": "Every shipment includes a current Safety Data Sheet and certificate of analysis. Documentation for any product is available on request.",
+      "expanded": false
+    },
+    {
+      "question": "How fast can I get a quote?",
+      "answer": "Most quotes are returned the same business day. Use the Request a Quote form or call 1-833-40-CHLOR.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_qnpfeivb_-panel-0",
+        "id": "_R_qnpfeivb_-btn-0"
+      },
+      "label": "Ice melter vs salt — what is the actual difference? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-1",
+        "id": "_R_qnpfeivb_-btn-1"
+      },
+      "label": "Which ice melter is best for concrete? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-2",
+        "id": "_R_qnpfeivb_-btn-2"
+      },
+      "label": "Can calcium chloride be used in pools? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-3",
+        "id": "_R_qnpfeivb_-btn-3"
+      },
+      "label": "Where can I find the MSDS sodium chloride sheet — or any SDS? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-4",
+        "id": "_R_qnpfeivb_-btn-4"
+      },
+      "label": "Is there a concrete safe ice melt? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-5",
+        "id": "_R_qnpfeivb_-btn-5"
+      },
+      "label": "Do you supply water treatment chemicals? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-6",
+        "id": "_R_qnpfeivb_-btn-6"
+      },
+      "label": "Is calcium chloride used in pickling? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-7",
+        "id": "_R_qnpfeivb_-btn-7"
+      },
+      "label": "What about roof de-icing cables — do you sell them? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-8",
+        "id": "_R_qnpfeivb_-btn-8"
+      },
+      "label": "Can I use your products for de-icing car lots and driveways? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-9",
+        "id": "_R_qnpfeivb_-btn-9"
+      },
+      "label": "What is calcium chloride, and what is its chemical formula? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-10",
+        "id": "_R_qnpfeivb_-btn-10"
+      },
+      "label": "What is sodium chloride, and what is its formula? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-11",
+        "id": "_R_qnpfeivb_-btn-11"
+      },
+      "label": "Which ice melter is the safest ice melt for pets? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-12",
+        "id": "_R_qnpfeivb_-btn-12"
+      },
+      "label": "Do chlorides work for aircraft de-icing? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-13",
+        "id": "_R_qnpfeivb_-btn-13"
+      },
+      "label": "What is salt brine, and why do crews pre-wet with it? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-14",
+        "id": "_R_qnpfeivb_-btn-14"
+      },
+      "label": "Is calcium chloride good for dust control? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-15",
+        "id": "_R_qnpfeivb_-btn-15"
+      },
+      "label": "Which calcium product should I pick as an ice melter? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-16",
+        "id": "_R_qnpfeivb_-btn-16"
+      },
+      "label": "Is magnesium chloride sold as flakes, and does it work as ice melt? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-17",
+        "id": "_R_qnpfeivb_-btn-17"
+      },
+      "label": "Do you deliver across all of Canada? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-18",
+        "id": "_R_qnpfeivb_-btn-18"
+      },
+      "label": "What's the difference between calcium, magnesium and sodium chloride? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-19",
+        "id": "_R_qnpfeivb_-btn-19"
+      },
+      "label": "Do you offer contract or volume pricing? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-20",
+        "id": "_R_qnpfeivb_-btn-20"
+      },
+      "label": "What formats and packaging do you supply? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-21",
+        "id": "_R_qnpfeivb_-btn-21"
+      },
+      "label": "Do you provide SDS and certificates of analysis? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_qnpfeivb_-panel-22",
+        "id": "_R_qnpfeivb_-btn-22"
+      },
+      "label": "How fast can I get a quote? +"
+    }
+  ],
+  "media": [],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Call 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_qnpfeivb_-btn-0",
+    "_R_qnpfeivb_-panel-0",
+    "_R_qnpfeivb_-btn-1",
+    "_R_qnpfeivb_-panel-1",
+    "_R_qnpfeivb_-btn-2",
+    "_R_qnpfeivb_-panel-2",
+    "_R_qnpfeivb_-btn-3",
+    "_R_qnpfeivb_-panel-3",
+    "_R_qnpfeivb_-btn-4",
+    "_R_qnpfeivb_-panel-4",
+    "_R_qnpfeivb_-btn-5",
+    "_R_qnpfeivb_-panel-5",
+    "_R_qnpfeivb_-btn-6",
+    "_R_qnpfeivb_-panel-6",
+    "_R_qnpfeivb_-btn-7",
+    "_R_qnpfeivb_-panel-7",
+    "_R_qnpfeivb_-btn-8",
+    "_R_qnpfeivb_-panel-8",
+    "_R_qnpfeivb_-btn-9",
+    "_R_qnpfeivb_-panel-9",
+    "_R_qnpfeivb_-btn-10",
+    "_R_qnpfeivb_-panel-10",
+    "_R_qnpfeivb_-btn-11",
+    "_R_qnpfeivb_-panel-11",
+    "_R_qnpfeivb_-btn-12",
+    "_R_qnpfeivb_-panel-12",
+    "_R_qnpfeivb_-btn-13",
+    "_R_qnpfeivb_-panel-13",
+    "_R_qnpfeivb_-btn-14",
+    "_R_qnpfeivb_-panel-14",
+    "_R_qnpfeivb_-btn-15",
+    "_R_qnpfeivb_-panel-15",
+    "_R_qnpfeivb_-btn-16",
+    "_R_qnpfeivb_-panel-16",
+    "_R_qnpfeivb_-btn-17",
+    "_R_qnpfeivb_-panel-17",
+    "_R_qnpfeivb_-btn-18",
+    "_R_qnpfeivb_-panel-18",
+    "_R_qnpfeivb_-btn-19",
+    "_R_qnpfeivb_-panel-19",
+    "_R_qnpfeivb_-btn-20",
+    "_R_qnpfeivb_-panel-20",
+    "_R_qnpfeivb_-btn-21",
+    "_R_qnpfeivb_-panel-21",
+    "_R_qnpfeivb_-btn-22",
+    "_R_qnpfeivb_-panel-22"
+  ],
+  "highlights": []
+}

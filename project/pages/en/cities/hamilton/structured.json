@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hamilton",
+        "item": "https://chloride.ca/cities/hamilton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Hamilton",
+    "description": "Chloride.ca keeps Hamilton, Ontario stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, the escarpment's grades and the industrial harbour shape Hamilton's mix of road and heavy-site de-icing.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Hamilton, Ontario"
+    },
+    "url": "https://chloride.ca/cities/hamilton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Hamilton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hamilton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Hamilton?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Hamilton and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Hamilton's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Hamilton, rock salt and NaCl usually fit best given the -9 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

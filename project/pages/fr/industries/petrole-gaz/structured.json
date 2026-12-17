@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pétrole et gaz",
+        "item": "https://chloride.ca/fr/industries/petrole-gaz"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Pétrole et gaz",
+    "description": "Les opérateurs de forage, complétion et entretien de puits choisissent Chloride.ca pour les fluides de saumure, le contrôle de densité et la stabilisation des argiles. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/petrole-gaz"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les pétrole et gaz ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les pétrole et gaz partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux pétrole et gaz ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure servent aux fluides de forage et de complétion ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le chlorure de calcium pour la densité et le contrôle de pression et le chlorure de potassium pour la stabilisation des argiles sont les deux piliers; nous fournissons les deux en solide vrac et liquide concentré pour mélange au puits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous aux zones de service pétrolières éloignées ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous coordonnons la logistique vers des sites éloignés de l'Ouest canadien et des territoires selon l'accès aux baux et les fenêtres d'intervention, avec documentation complète à chaque chargement."
+        }
+      }
+    ]
+  }
+]

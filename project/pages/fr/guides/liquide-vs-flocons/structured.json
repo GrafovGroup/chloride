@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides et ressources",
+        "item": "https://chloride.ca/fr/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Déglaçant liquide ou en flocons",
+        "item": "https://chloride.ca/fr/guides/liquide-vs-flocons"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Déglaçant liquide ou en flocons",
+    "description": "La saumure liquide et les flocons solides sont moins des concurrents que deux outils pour deux moments différents. La question décisive est le moment : cherchez-vous à empêcher la glace d'adhérer au pavé avant une tempête (antigivrage) ou à faire fondre la glace et la neige déjà au sol (déglaçage)? Bien saisir cette distinction et le choix entre chlorure liquide et en flocons se fait presque tout seul. La plupart des opérations finissent par utiliser les deux — la saumure pour empêcher la glace d'adhérer et les flocons pour fondre ce qui est déjà au sol — si bien que la vraie décision porte moins sur lequel acheter que sur le ratio entre les deux pour vos routes et votre équipement.",
+    "inLanguage": "fr-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/fr/guides/liquide-vs-flocons"
+  }
+]

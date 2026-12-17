@@ -1,0 +1,7140 @@
+[
+ {
+  "device": "desktop",
+  "path": "/",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 52,
+  "size": [
+   1440,
+   6896
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0.00555,
+   "changed": 234,
+   "bounds": [
+    0,
+    98,
+    1270,
+    3258
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/about",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   1440,
+   2237
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   1440,
+   3764
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00577,
+   "changed": 8,
+   "bounds": [
+    171,
+    407,
+    1269,
+    2128
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/concrete",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2542
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/de-icing",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   1440,
+   2623
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00553,
+   "changed": 1,
+   "bounds": [
+    847,
+    223,
+    1269,
+    486
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/desiccant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2407
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 4e-05,
+   "changed": 8,
+   "bounds": [
+    170,
+    247,
+    1269,
+    558
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/dust-control",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   1440,
+   2919
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.0001,
+   "changed": 8,
+   "bounds": [
+    170,
+    203,
+    1270,
+    456
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/food-grade",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   1440,
+   2547
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/industrial",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   1440,
+   2405
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/refrigeration-brine",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2252
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/applications/water-treatment",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   1440,
+   2461
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 4e-05,
+   "changed": 10,
+   "bounds": [
+    170,
+    221,
+    1269,
+    558
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 83,
+  "size": [
+   1440,
+   4001
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/abbotsford",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2020
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/barrie",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/brampton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/burnaby",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00022,
+   "changed": 12,
+   "bounds": [
+    170,
+    184,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/calgary",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/charlottetown",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1968
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/coquitlam",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/edmonton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/fredericton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00029,
+   "changed": 11,
+   "bounds": [
+    170,
+    167,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/gatineau",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/guelph",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/halifax",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1870
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/hamilton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/kelowna",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1992
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/kingston",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/kitchener",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/laval",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00034,
+   "changed": 8,
+   "bounds": [
+    170,
+    150,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/lethbridge",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00028,
+   "changed": 10,
+   "bounds": [
+    170,
+    167,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/levis",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.01008,
+   "changed": 10,
+   "bounds": [
+    170,
+    160,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/london",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/longueuil",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00699,
+   "changed": 0,
+   "bounds": [
+    847,
+    147,
+    1269,
+    410
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/markham",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/mississauga",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00023,
+   "changed": 12,
+   "bounds": [
+    170,
+    165,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/moncton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00026,
+   "changed": 8,
+   "bounds": [
+    170,
+    168,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/montreal",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00465,
+   "changed": 1,
+   "bounds": [
+    847,
+    147,
+    1269,
+    410
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/nanaimo",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/oshawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/ottawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/quebec-city",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00021,
+   "changed": 10,
+   "bounds": [
+    170,
+    201,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/red-deer",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/regina",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   1440,
+   2048
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/richmond",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/saguenay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/saint-john",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00024,
+   "changed": 8,
+   "bounds": [
+    170,
+    195,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/saskatoon",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/sherbrooke",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/st-johns",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1915
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/sudbury",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 8,
+   "bounds": [
+    170,
+    235,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/surrey",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2020
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/thunder-bay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1941
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/toronto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/trois-rivieres",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00029,
+   "changed": 8,
+   "bounds": [
+    170,
+    215,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/vancouver",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/vaughan",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1969
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00025,
+   "changed": 8,
+   "bounds": [
+    170,
+    163,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/victoria",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1966
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/whitehorse",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1870
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/windsor",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1994
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/cities/winnipeg",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1870
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00769,
+   "changed": 8,
+   "bounds": [
+    170,
+    160,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/contact",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 34,
+  "size": [
+   1440,
+   1384
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/faq",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   1440,
+   2479
+  ],
+  "faq": 23,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   1440,
+   3880
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/application-rates",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2078
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/cacl2-vs-mgcl2",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2185
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 5e-05,
+   "changed": 0,
+   "bounds": [
+    847,
+    202,
+    1269,
+    401
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/dust-control-howto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2134
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.0001,
+   "changed": 1,
+   "bounds": [
+    847,
+    187,
+    1270,
+    418
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/ice-melt-coverage",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2109
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 0,
+   "bounds": [
+    847,
+    180,
+    1269,
+    405
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/liquid-vs-flake",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2137
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/road-salt-vs-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2132
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00019,
+   "changed": 0,
+   "bounds": [
+    847,
+    198,
+    1269,
+    431
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/storage-handling",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2078
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/guides/water-softener-salt-guide",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2106
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   1440,
+   2621
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00025,
+   "changed": 9,
+   "bounds": [
+    171,
+    407,
+    1269,
+    877
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/agriculture-food",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2389
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/municipalities",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 46,
+  "size": [
+   1440,
+   2585
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 4,
+   "bounds": [
+    847,
+    136,
+    1269,
+    389
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/oil-gas",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2445
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 7e-05,
+   "changed": 4,
+   "bounds": [
+    847,
+    142,
+    1269,
+    389
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/road-construction",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2389
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/snow-ice-contractors",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2389
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/industries/water-treatment-facilities",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2417
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/privacy",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1702
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   1440,
+   2834
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00035,
+   "changed": 50,
+   "bounds": [
+    419,
+    594,
+    498,
+    1066
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3295
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3355
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0.0,
+   "changed": 0,
+   "bounds": [
+    395,
+    401,
+    396,
+    402
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3278
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3375
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3215
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 9e-05,
+   "changed": 14,
+   "bounds": [
+    170,
+    146,
+    1270,
+    630
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/products/sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3330
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/request-a-quote?product=sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/service-areas",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 53,
+  "size": [
+   1440,
+   2891
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00082,
+   "changed": 85,
+   "bounds": [
+    369,
+    730,
+    465,
+    740
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/terms",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1702
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 52,
+  "size": [
+   1440,
+   6956
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0.00472,
+   "changed": 600,
+   "bounds": [
+    0,
+    151,
+    1361,
+    3421
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/a-propos",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   1440,
+   2239
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   1440,
+   3871
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00043,
+   "changed": 8,
+   "bounds": [
+    171,
+    407,
+    1269,
+    2166
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/abat-poussiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   1440,
+   2593
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00011,
+   "changed": 8,
+   "bounds": [
+    170,
+    203,
+    1270,
+    456
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/beton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2573
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 3e-05,
+   "changed": 7,
+   "bounds": [
+    170,
+    216,
+    1270,
+    533
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/deglacage",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   1440,
+   2560
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/dessiccant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2457
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/industriel",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   1440,
+   2487
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/qualite-alimentaire",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   1440,
+   2410
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/saumure-refrigeration",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   1440,
+   2545
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/applications/traitement-des-eaux",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   1440,
+   2592
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 4e-05,
+   "changed": 10,
+   "bounds": [
+    170,
+    493,
+    1269,
+    602
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/conditions",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1674
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/confidentialite",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1727
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/contact",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 34,
+  "size": [
+   1440,
+   1384
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 7e-05,
+   "changed": 0,
+   "bounds": [
+    199,
+    457,
+    1270,
+    1077
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/demander-une-soumission?product=sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   1440,
+   1485
+  ]
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/faq",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   1440,
+   1422
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   1440,
+   3939
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00036,
+   "changed": 11,
+   "bounds": [
+    171,
+    407,
+    1269,
+    2199
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/cacl2-vs-mgcl2",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2325
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 0,
+   "bounds": [
+    847,
+    215,
+    1270,
+    414
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/couverture-deglacant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2208
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00669,
+   "changed": 0,
+   "bounds": [
+    847,
+    176,
+    1269,
+    439
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/entreposage-manutention",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2234
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/guide-abat-poussiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2262
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 2e-05,
+   "changed": 1,
+   "bounds": [
+    847,
+    200,
+    1270,
+    452
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/guide-sel-adoucisseur",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2109
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 4e-05,
+   "changed": 0,
+   "bounds": [
+    847,
+    191,
+    1270,
+    418
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/liquide-vs-flocons",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2193
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/sel-voirie-vs-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2262
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 2e-05,
+   "changed": 1,
+   "bounds": [
+    847,
+    217,
+    1270,
+    452
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/guides/taux-application",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   2290
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   1440,
+   2651
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00025,
+   "changed": 9,
+   "bounds": [
+    171,
+    407,
+    1269,
+    877
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/agriculture-alimentation",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2607
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 4e-05,
+   "changed": 2,
+   "bounds": [
+    847,
+    159,
+    1269,
+    399
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/construction-routiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2551
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 6e-05,
+   "changed": 0,
+   "bounds": [
+    847,
+    160,
+    1269,
+    399
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/entrepreneurs-deneigement",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2607
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00543,
+   "changed": 4,
+   "bounds": [
+    847,
+    136,
+    1269,
+    399
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/municipalites",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 46,
+  "size": [
+   1440,
+   2616
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 4,
+   "bounds": [
+    847,
+    136,
+    1269,
+    389
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/petrole-gaz",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2588
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/industries/usines-traitement-eaux",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2607
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00618,
+   "changed": 0,
+   "bounds": [
+    847,
+    136,
+    1269,
+    399
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   1440,
+   2915
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00043,
+   "changed": 62,
+   "bounds": [
+    455,
+    591,
+    498,
+    1066
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/chlorure-de-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3239
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 39,
+   "bounds": [
+    170,
+    151,
+    1270,
+    630
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/chlorure-de-magnesium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3241
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/chlorure-de-potassium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3272
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 7e-05,
+   "changed": 14,
+   "bounds": [
+    170,
+    211,
+    1270,
+    630
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/chlorure-de-sodium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3247
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/melange-deglacant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3191
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 14,
+   "bounds": [
+    170,
+    146,
+    1270,
+    630
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/produits/sel-gemme",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   3191
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 83,
+  "size": [
+   1440,
+   4088
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/abbotsford",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/barrie",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 8,
+   "bounds": [
+    170,
+    188,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/brampton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00018,
+   "changed": 8,
+   "bounds": [
+    170,
+    163,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/burnaby",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/calgary",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/charlottetown",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1974
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/coquitlam",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00011,
+   "changed": 9,
+   "bounds": [
+    170,
+    208,
+    1269,
+    502
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/edmonton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/fredericton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2044
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/gatineau",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/guelph",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00032,
+   "changed": 10,
+   "bounds": [
+    170,
+    176,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/halifax",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1929
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/hamilton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 8,
+   "bounds": [
+    170,
+    171,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/kelowna",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2070
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/kingston",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/kitchener",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00028,
+   "changed": 8,
+   "bounds": [
+    170,
+    151,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/laval",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/lethbridge",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   1972
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/levis",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1972
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00024,
+   "changed": 8,
+   "bounds": [
+    170,
+    155,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/london",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00018,
+   "changed": 8,
+   "bounds": [
+    170,
+    242,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/longueuil",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00017,
+   "changed": 12,
+   "bounds": [
+    170,
+    204,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/markham",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00021,
+   "changed": 11,
+   "bounds": [
+    170,
+    190,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/mississauga",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/moncton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2070
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/montreal",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00024,
+   "changed": 8,
+   "bounds": [
+    170,
+    234,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/nanaimo",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2016
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00034,
+   "changed": 8,
+   "bounds": [
+    170,
+    240,
+    1270,
+    476
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/oshawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/ottawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/quebec-city",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1972
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/red-deer",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/regina",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   1440,
+   2053
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/richmond",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2016
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/saguenay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2053
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/saint-john",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   1440,
+   2070
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/saskatoon",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 10,
+   "bounds": [
+    170,
+    207,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/sherbrooke",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1997
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/st-johns",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1974
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00096,
+   "changed": 24,
+   "bounds": [
+    170,
+    242,
+    1269,
+    702
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/sudbury",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 8e-05,
+   "changed": 8,
+   "bounds": [
+    170,
+    235,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/surrey",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 10,
+   "bounds": [
+    170,
+    227,
+    1269,
+    502
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/thunder-bay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   1997
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/toronto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/trois-rivieres",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2000
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00029,
+   "changed": 8,
+   "bounds": [
+    170,
+    215,
+    1270,
+    432
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/vancouver",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00011,
+   "changed": 8,
+   "bounds": [
+    170,
+    226,
+    1269,
+    502
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/vaughan",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/victoria",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2042
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/whitehorse",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1957
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 9e-05,
+   "changed": 8,
+   "bounds": [
+    170,
+    195,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/windsor",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   1440,
+   2025
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/villes/winnipeg",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   1440,
+   1957
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 8,
+   "bounds": [
+    170,
+    185,
+    1269,
+    457
+   ]
+  }
+ },
+ {
+  "device": "desktop",
+  "path": "/fr/zones-desservies",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 53,
+  "size": [
+   1440,
+   3003
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00049,
+   "changed": 54,
+   "bounds": [
+    458,
+    756,
+    465,
+    765
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 52,
+  "size": [
+   390,
+   13168
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0.00159,
+   "changed": 1,
+   "bounds": [
+    21,
+    1714,
+    370,
+    5304
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/about",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   390,
+   4027
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   390,
+   6240
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/concrete",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4278
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/de-icing",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   390,
+   4616
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.0001,
+   "changed": 12,
+   "bounds": [
+    20,
+    769,
+    370,
+    1070
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/desiccant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4263
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/dust-control",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   390,
+   5113
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/food-grade",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   390,
+   4655
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/industrial",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   390,
+   4428
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/refrigeration-brine",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4003
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/applications/water-treatment",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   390,
+   4485
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 7e-05,
+   "changed": 10,
+   "bounds": [
+    20,
+    692,
+    369,
+    993
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 83,
+  "size": [
+   390,
+   7134
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/abbotsford",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3612
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00018,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/barrie",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3519
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/brampton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3578
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.01564,
+   "changed": 0,
+   "bounds": [
+    21,
+    555,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/burnaby",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3496
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/calgary",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3503
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 12,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/charlottetown",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3483
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00015,
+   "changed": 13,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/coquitlam",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3559
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/edmonton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3424
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/fredericton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3493
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00015,
+   "changed": 15,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/gatineau",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3550
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/guelph",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3438
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 14,
+   "bounds": [
+    20,
+    419,
+    370,
+    720
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/halifax",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3379
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 12,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/hamilton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3489
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/kelowna",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3549
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/kingston",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/kitchener",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3492
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 9,
+   "bounds": [
+    20,
+    419,
+    370,
+    720
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/laval",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3414
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/lethbridge",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3459
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/levis",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3491
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/london",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/longueuil",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3578
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00015,
+   "changed": 16,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/markham",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3543
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 13,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/mississauga",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3527
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/moncton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3465
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00011,
+   "changed": 8,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/montreal",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3464
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/nanaimo",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3498
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 11,
+   "bounds": [
+    20,
+    454,
+    369,
+    755
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/oshawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3517
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/ottawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/quebec-city",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3473
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/red-deer",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3477
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 9,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/regina",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   390,
+   3565
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/richmond",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3559
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/saguenay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3578
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 12,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/saint-john",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3484
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/saskatoon",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   390,
+   3484
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/sherbrooke",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00017,
+   "changed": 16,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/st-johns",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3413
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/sudbury",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3515
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/surrey",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3553
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/thunder-bay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 11,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/toronto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3489
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/trois-rivieres",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3552
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/vancouver",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3496
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/vaughan",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3499
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00012,
+   "changed": 12,
+   "bounds": [
+    20,
+    445,
+    370,
+    746
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/victoria",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3531
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/whitehorse",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3414
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/windsor",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3543
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.0001,
+   "changed": 10,
+   "bounds": [
+    20,
+    470,
+    369,
+    771
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/cities/winnipeg",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3416
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/contact",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 34,
+  "size": [
+   390,
+   2538
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/faq",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   390,
+   3648
+  ],
+  "faq": 23,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   390,
+   6578
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00387,
+   "changed": 0,
+   "bounds": [
+    21,
+    2107,
+    369,
+    2302
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/application-rates",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4486
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/cacl2-vs-mgcl2",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4641
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/dust-control-howto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4544
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/ice-melt-coverage",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4561
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/liquid-vs-flake",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4505
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/road-salt-vs-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4574
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/storage-handling",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4453
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/guides/water-softener-salt-guide",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4678
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   390,
+   5222
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/agriculture-food",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   4446
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/municipalities",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 46,
+  "size": [
+   390,
+   4705
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/oil-gas",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4493
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/road-construction",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4500
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/snow-ice-contractors",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   4600
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/industries/water-treatment-facilities",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4527
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/privacy",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2802
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   390,
+   5993
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 9e-05,
+   "changed": 7,
+   "bounds": [
+    115,
+    727,
+    118,
+    735
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5654
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0.00039,
+   "changed": 44,
+   "bounds": [
+    20,
+    280,
+    369,
+    726
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5752
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0.00436,
+   "changed": 44,
+   "bounds": [
+    20,
+    280,
+    370,
+    1240
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5725
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0.00038,
+   "changed": 44,
+   "bounds": [
+    20,
+    280,
+    369,
+    726
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5797
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5430
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00046,
+   "changed": 44,
+   "bounds": [
+    20,
+    280,
+    370,
+    1240
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/products/sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5717
+  ],
+  "faq": 5,
+  "pixels": {
+   "mean": 0.00564,
+   "changed": 44,
+   "bounds": [
+    20,
+    280,
+    370,
+    1262
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/request-a-quote?product=sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2493
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/service-areas",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 53,
+  "size": [
+   390,
+   5343
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00232,
+   "changed": 88,
+   "bounds": [
+    20,
+    723,
+    360,
+    1007
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/terms",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2746
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 52,
+  "size": [
+   390,
+   13437
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0.00187,
+   "changed": 59,
+   "bounds": [
+    21,
+    717,
+    370,
+    4992
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/a-propos",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   390,
+   3998
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   390,
+   6603
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00521,
+   "changed": 0,
+   "bounds": [
+    21,
+    888,
+    369,
+    1083
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/abat-poussiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   390,
+   4614
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/beton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4387
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/deglacage",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   390,
+   4612
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/dessiccant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4340
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 7e-05,
+   "changed": 8,
+   "bounds": [
+    20,
+    736,
+    369,
+    1037
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/industriel",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 40,
+  "size": [
+   390,
+   4538
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 6e-05,
+   "changed": 7,
+   "bounds": [
+    20,
+    778,
+    369,
+    1079
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/qualite-alimentaire",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   390,
+   4541
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/saumure-refrigeration",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 38,
+  "size": [
+   390,
+   4542
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/applications/traitement-des-eaux",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 39,
+  "size": [
+   390,
+   4673
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/conditions",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2780
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/confidentialite",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2974
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/contact",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 34,
+  "size": [
+   390,
+   2599
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=calcium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=ice-melt-blend",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=magnesium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=potassium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=rock-salt",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/demander-une-soumission?product=sodium-chloride",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 33,
+  "size": [
+   390,
+   2553
+  ]
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/faq",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 35,
+  "size": [
+   390,
+   2307
+  ],
+  "faq": 6,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides",
+  "diff": {},
+  "errors": [],
+  "images": 8,
+  "links": 43,
+  "size": [
+   390,
+   6932
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/cacl2-vs-mgcl2",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4822
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/couverture-deglacant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4700
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/entreposage-manutention",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4687
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/guide-abat-poussiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4648
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/guide-sel-adoucisseur",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4672
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/liquide-vs-flocons",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4728
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/sel-voirie-vs-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4734
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/guides/taux-application",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   4790
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   390,
+   5324
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.00456,
+   "changed": 528,
+   "bounds": [
+    15,
+    420,
+    375,
+    1315
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/agriculture-alimentation",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   4884
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/construction-routiere",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4856
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/entrepreneurs-deneigement",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   4886
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/municipalites",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 46,
+  "size": [
+   390,
+   4994
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/petrole-gaz",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4865
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/industries/usines-traitement-eaux",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   4825
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits",
+  "diff": {},
+  "errors": [],
+  "images": 6,
+  "links": 41,
+  "size": [
+   390,
+   6144
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0.01014,
+   "changed": 666,
+   "bounds": [
+    15,
+    368,
+    375,
+    2889
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/chlorure-de-calcium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5707
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/chlorure-de-magnesium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5684
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00025,
+   "changed": 39,
+   "bounds": [
+    20,
+    367,
+    370,
+    1372
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/chlorure-de-potassium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5677
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00025,
+   "changed": 40,
+   "bounds": [
+    20,
+    333,
+    369,
+    778
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/chlorure-de-sodium",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5678
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0.00026,
+   "changed": 40,
+   "bounds": [
+    20,
+    315,
+    369,
+    760
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/melange-deglacant",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5551
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/produits/sel-gemme",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   5490
+  ],
+  "faq": 4,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes",
+  "diff": {},
+  "errors": [],
+  "images": 0,
+  "links": 83,
+  "size": [
+   390,
+   7213
+  ],
+  "faq": 3,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/abbotsford",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3716
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/barrie",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3649
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/brampton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3712
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.01526,
+   "changed": 8,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/burnaby",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3688
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/calgary",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3663
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00033,
+   "changed": 12,
+   "bounds": [
+    20,
+    530,
+    369,
+    831
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/charlottetown",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3634
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/coquitlam",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3656
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00031,
+   "changed": 10,
+   "bounds": [
+    20,
+    539,
+    370,
+    840
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/edmonton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3619
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/fredericton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3642
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00016,
+   "changed": 15,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/gatineau",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/guelph",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3659
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 14,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/halifax",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3541
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/hamilton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/kelowna",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3772
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/kingston",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3624
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/kitchener",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3677
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/laval",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3617
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/lethbridge",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3584
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/levis",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3621
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/london",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3624
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.0001,
+   "changed": 8,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/longueuil",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00017,
+   "changed": 16,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/markham",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3649
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/mississauga",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3624
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00017,
+   "changed": 16,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/moncton",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3581
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/montreal",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/nanaimo",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3630
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    514,
+    369,
+    815
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/oshawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3677
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/ottawa",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3649
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/quebec-city",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3631
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/red-deer",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 45,
+  "size": [
+   390,
+   3665
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/regina",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   390,
+   3719
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/richmond",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/saguenay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3712
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00014,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/saint-john",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 44,
+  "size": [
+   390,
+   3637
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/saskatoon",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 43,
+  "size": [
+   390,
+   3698
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/sherbrooke",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3621
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/st-johns",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3630
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/sudbury",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3621
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/surrey",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3628
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00033,
+   "changed": 13,
+   "bounds": [
+    20,
+    539,
+    370,
+    840
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/thunder-bay",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3684
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 11,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/toronto",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3710
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/trois-rivieres",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3652
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/vancouver",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3688
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/vaughan",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3649
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0.00013,
+   "changed": 12,
+   "bounds": [
+    20,
+    505,
+    370,
+    806
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/victoria",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3653
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/whitehorse",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3539
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/windsor",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 48,
+  "size": [
+   390,
+   3649
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 0,
+   "changed": 0
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/villes/winnipeg",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 42,
+  "size": [
+   390,
+   3516
+  ],
+  "faq": 2,
+  "pixels": {
+   "mean": 9e-05,
+   "changed": 8,
+   "bounds": [
+    20,
+    479,
+    370,
+    780
+   ]
+  }
+ },
+ {
+  "device": "mobile",
+  "path": "/fr/zones-desservies",
+  "diff": {},
+  "errors": [],
+  "images": 1,
+  "links": 53,
+  "size": [
+   390,
+   5573
+  ],
+  "faq": 0,
+  "pixels": {
+   "mean": 0.00098,
+   "changed": 54,
+   "bounds": [
+    308,
+    764,
+    315,
+    773
+   ]
+  }
+ }
+]

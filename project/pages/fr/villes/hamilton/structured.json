@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hamilton",
+        "item": "https://chloride.ca/fr/villes/hamilton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Hamilton",
+    "description": "Chloride.ca garde Hamilton (Ontario) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les pentes de l'escarpement et le port industriel façonnent le mélange routier et industriel de Hamilton.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Hamilton, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/hamilton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Hamilton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hamilton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Hamilton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Hamilton et tout le Ontario sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Hamilton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Hamilton, rock salt et NaCl conviennent habituellement vu les creux de -9 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

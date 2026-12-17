@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Gatineau",
+        "item": "https://chloride.ca/cities/gatineau"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Gatineau",
+    "description": "Chloride.ca supplies Gatineau and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Gatineau's −16 °C winters and federal-campus lots share the Ottawa-region cold and its long season.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Gatineau, Quebec"
+    },
+    "url": "https://chloride.ca/cities/gatineau"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Gatineau",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gatineau",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Gatineau?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Gatineau and throughout Quebec, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Gatineau's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Gatineau, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -16 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

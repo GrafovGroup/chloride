@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Agriculture et alimentaire",
+        "item": "https://chloride.ca/fr/industries/agriculture-alimentation"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Agriculture et alimentaire",
+    "description": "Les fermes, parcs d'engraissement et transformateurs alimentaires choisissent Chloride.ca pour le sel pour bétail, le chlorure de qualité alimentaire et l'abat-poussière des chemins de ferme. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/agriculture-alimentation"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les agriculture et alimentaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les agriculture et alimentaire partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux agriculture et alimentaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — chlorure de sodium et de potassium de qualité alimentaire pour le saumurage, la salaison et la transformation, conformes aux normes de pureté reconnues avec certificat d'analyse, distincts du grade technique de déglaçage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le sel et le chlorure aux exploitations rurales ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — en sacs, en bacs et en vrac partout au pays, avec prix saisonniers pour les grands comptes agricoles et de transformation et documentation alimentaire au besoin."
+        }
+      }
+    ]
+  }
+]

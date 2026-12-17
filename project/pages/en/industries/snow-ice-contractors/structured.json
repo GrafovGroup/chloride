@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries We Supply",
+        "item": "https://chloride.ca/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Snow & Ice Contractors",
+        "item": "https://chloride.ca/industries/snow-ice-contractors"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply for Snow & Ice Contractors",
+    "description": "Snow-and-ice management contractors choose Chloride.ca for keeping commercial lots, walkways and entrances clear and liability-free. We match the right products and formats to the job and deliver to every province and territory.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/industries/snow-ice-contractors"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you offer contract pricing for snow & ice contractors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We hold seasonal and volume contract pricing for snow & ice contractors across Canada, with priority restock for established accounts. Contact us to set up an account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride products are best for snow & ice contractors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your application and climate — our team will recommend the right grade and format. The products listed on this page are the most common starting point."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I order bulk and bagged de-icer on one delivery?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — contractors routinely take bulk rock salt for the yard and palletized bagged ice melt for the trucks on a single delivery, so the whole route is stocked from one order."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you guarantee restock during back-to-back storms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contracted contractor accounts get priority restock and locked seasonal pricing, specifically so a consecutive-storm cycle does not leave crews short when liability is highest."
+        }
+      }
+    ]
+  }
+]

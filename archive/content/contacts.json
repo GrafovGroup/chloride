@@ -1,0 +1,122 @@
+{
+  "browser_phone": "1-833-40-CHLOR",
+  "tel": "tel:18334024567",
+  "pages_with_email": [
+    {
+      "path": "/contact",
+      "language": "en-CA",
+      "emails": [
+        "sales@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Call"
+      ],
+      "structured": []
+    },
+    {
+      "path": "/fr/conditions",
+      "language": "fr-CA",
+      "emails": [
+        "sales@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Appeler"
+      ],
+      "structured": []
+    },
+    {
+      "path": "/fr/confidentialite",
+      "language": "fr-CA",
+      "emails": [
+        "sales@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Appeler"
+      ],
+      "structured": []
+    },
+    {
+      "path": "/fr/contact",
+      "language": "fr-CA",
+      "emails": [
+        "ventes@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Appeler"
+      ],
+      "structured": []
+    },
+    {
+      "path": "/privacy",
+      "language": "en-CA",
+      "emails": [
+        "sales@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Call"
+      ],
+      "structured": []
+    },
+    {
+      "path": "/terms",
+      "language": "en-CA",
+      "emails": [
+        "sales@chloride.ca"
+      ],
+      "phone": [
+        "tel:18334024567"
+      ],
+      "displayed": [
+        "1-833-40-CHLOR",
+        "Call"
+      ],
+      "structured": []
+    }
+  ],
+  "schema_organizations": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca",
+      "description": "Canada-wide B2B supplier of bulk and bagged chloride products for de-icing, dust control and water treatment.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "telephone": "+1-833-402-4567"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca",
+      "description": "Canada-wide B2B supplier of bulk and bagged chloride products for de-icing, dust control and water treatment.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "telephone": "+1-833-402-4567"
+    }
+  ]
+}

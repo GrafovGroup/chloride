@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Water Softener Salt Guide",
+        "item": "https://chloride.ca/guides/water-softener-salt-guide"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Water Softener Salt Guide",
+    "description": "Water softener salt all does the same basic job — it recharges the resin that pulls hardness minerals out of your water — but the grade you buy changes how clean your brine tank stays, how often it bridges or mushes, and whether any sodium ends up in the softened water. Sodium chloride softener salt is the standard; potassium chloride is the low-sodium alternative. The choice affects running cost, how often you top up the brine tank and the quality of your softened water, so it is worth a moment's thought rather than grabbing whatever bag is nearest — especially for hard-water homes and multi-softener commercial sites that go through salt by the pallet.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/water-softener-salt-guide"
+  }
+]

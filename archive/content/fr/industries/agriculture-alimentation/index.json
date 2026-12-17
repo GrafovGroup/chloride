@@ -1,0 +1,1153 @@
+{
+  "url": "https://chloride.ca/fr/industries/agriculture-alimentation",
+  "path": "/fr/industries/agriculture-alimentation",
+  "language": "fr-CA",
+  "kind": "Industry",
+  "source": "site/fr/industries/agriculture-alimentation/index.html",
+  "sha256": "c8717e67cfe5908f6d7a65416e8239200cb8c32a7e1bc83b2d297dafc48ca1cb",
+  "title": "Chlorure pour Agriculture et alimentaire | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Chlorure en vrac, liquide et ensaché pour agriculture et alimentaire — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Chlorure pour Agriculture et alimentaire"
+    },
+    {
+      "property": "og:description",
+      "content": "Chlorure en vrac, liquide et ensaché pour agriculture et alimentaire — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/industries/agriculture-alimentation"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Chlorure pour Agriculture et alimentaire"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Chlorure en vrac, liquide et ensaché pour agriculture et alimentaire — déglaçage, abat-poussière et traitement des eaux, partout au Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/industries/agriculture-alimentation"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/industries/agriculture-food"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/industries/agriculture-alimentation"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/industries/agriculture-food"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries desservies",
+          "item": "https://chloride.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agriculture et alimentaire",
+          "item": "https://chloride.ca/fr/industries/agriculture-alimentation"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Approvisionnement en chlorure pour Agriculture et alimentaire",
+      "description": "Les fermes, parcs d'engraissement et transformateurs alimentaires choisissent Chloride.ca pour le sel pour bétail, le chlorure de qualité alimentaire et l'abat-poussière des chemins de ferme. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "url": "https://chloride.ca/fr/industries/agriculture-alimentation"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Offrez-vous des prix contractuels pour les agriculture et alimentaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les agriculture et alimentaire partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels produits de chlorure conviennent le mieux aux agriculture et alimentaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui — chlorure de sodium et de potassium de qualité alimentaire pour le saumurage, la salaison et la transformation, conformes aux normes de pureté reconnues avec certificat d'analyse, distincts du grade technique de déglaçage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Livrez-vous le sel et le chlorure aux exploitations rurales ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui — en sacs, en bacs et en vrac partout au pays, avec prix saisonniers pour les grands comptes agricoles et de transformation et documentation alimentaire au besoin."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Approvisionnement en chlorure pour agriculture et alimentaire"
+    },
+    {
+      "tag": "h2",
+      "text": "Ce sur quoi comptent les agriculture et alimentaire"
+    },
+    {
+      "tag": "h2",
+      "text": "Comment nous vous approvisionnons"
+    },
+    {
+      "tag": "h2",
+      "text": "Du sel pour bétail au chlorure alimentaire"
+    },
+    {
+      "tag": "h2",
+      "text": "Livraison rurale et documentation alimentaire"
+    },
+    {
+      "tag": "h2",
+      "text": "Produits recommandés"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Industries desservies"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Agriculture et alimentaire"
+        },
+        {
+          "tag": "h1",
+          "text": "Approvisionnement en chlorure pour agriculture et alimentaire"
+        },
+        {
+          "tag": "p",
+          "text": "Les fermes, parcs d'engraissement et transformateurs alimentaires choisissent Chloride.ca pour le sel pour bétail, le chlorure de qualité alimentaire et l'abat-poussière des chemins de ferme. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Ce sur quoi comptent les agriculture et alimentaire"
+        },
+        {
+          "tag": "p",
+          "text": "L'agriculture utilise le chlorure de bien des façons : sel en vrac et en blocs pour le bétail, chlorure de sodium de qualité alimentaire pour la transformation et la saumure, chlorure de potassium comme substitut au sodium, et chlorure de calcium pour l'abat-poussière des allées et cours de ferme. Les exploitations déplacent le sel en sacs de 20 kg et en blocs, tandis que les usines alimentaires reçoivent le NaCl et le KCl de pureté alimentaire avec certificats d'analyse."
+        },
+        {
+          "tag": "h2",
+          "text": "Comment nous vous approvisionnons"
+        },
+        {
+          "tag": "p",
+          "text": "Chloride.ca livre en sacs, en bacs et en vrac aux exploitations rurales partout au pays, avec certification de qualité alimentaire au besoin et prix saisonniers pour les grands comptes agricoles et de transformation."
+        },
+        {
+          "tag": "h2",
+          "text": "Du sel pour bétail au chlorure alimentaire"
+        },
+        {
+          "tag": "p",
+          "text": "Les besoins agricoles en chlorure couvrent un large éventail de grades. Le chlorure de sodium en vrac et en blocs nourrit le bétail; le sodium et le potassium de qualité alimentaire servent à la transformation, au saumurage et à la salaison; le chlorure de potassium fait double emploi comme alternative faible en sodium et apport de potasse; et le chlorure de calcium maîtrise la poussière des allées et cours de ferme. Adapter le bon grade à chaque usage — alimentation animale, aliments ou champ — importe, car un grade technique de déglaçage n'a pas sa place dans un procédé alimentaire."
+        },
+        {
+          "tag": "h2",
+          "text": "Livraison rurale et documentation alimentaire"
+        },
+        {
+          "tag": "p",
+          "text": "Fermes et transformateurs sont dispersés à travers le pays et souvent hors des sentiers battus, alors une livraison rurale fiable fait partie de la valeur. Nous expédions en sacs, en bacs et en vrac aux exploitations rurales partout au pays, avec certification de qualité alimentaire et certificat d'analyse là où l'application l'exige, et prix saisonniers pour les grands comptes. Un seul fournisseur pour les grades d'alimentation, d'aliments et de champ garde commandes et documentation simples."
+        },
+        {
+          "tag": "h2",
+          "text": "Produits recommandés"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de sodium"
+        },
+        {
+          "tag": "span",
+          "text": "KCl"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de potassium"
+        },
+        {
+          "tag": "div",
+          "text": "Applications connexes"
+        },
+        {
+          "tag": "a",
+          "text": "Abat-poussière"
+        },
+        {
+          "tag": "a",
+          "text": "Traitement des eaux et sel adoucisseur"
+        },
+        {
+          "tag": "div",
+          "text": "Industries desservies"
+        },
+        {
+          "tag": "a",
+          "text": "Municipalités"
+        },
+        {
+          "tag": "a",
+          "text": "Entrepreneurs en déneigement"
+        },
+        {
+          "tag": "a",
+          "text": "Construction routière"
+        },
+        {
+          "tag": "a",
+          "text": "Usines de traitement des eaux"
+        },
+        {
+          "tag": "a",
+          "text": "Pétrole et gaz"
+        },
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Offrez-vous des prix contractuels pour les agriculture et alimentaire ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les agriculture et alimentaire partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        },
+        {
+          "tag": "button",
+          "text": "Quels produits de chlorure conviennent le mieux aux agriculture et alimentaire ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        },
+        {
+          "tag": "button",
+          "text": "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Oui — chlorure de sodium et de potassium de qualité alimentaire pour le saumurage, la salaison et la transformation, conformes aux normes de pureté reconnues avec certificat d'analyse, distincts du grade technique de déglaçage."
+        },
+        {
+          "tag": "button",
+          "text": "Livrez-vous le sel et le chlorure aux exploitations rurales ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Oui — en sacs, en bacs et en vrac partout au pays, avec prix saisonniers pour les grands comptes agricoles et de transformation et documentation alimentaire au besoin."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Offrez-vous des prix contractuels pour les agriculture et alimentaire ?",
+      "answer": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les agriculture et alimentaire partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte.",
+      "expanded": true
+    },
+    {
+      "question": "Quels produits de chlorure conviennent le mieux aux agriculture et alimentaire ?",
+      "answer": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant.",
+      "expanded": false
+    },
+    {
+      "question": "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ?",
+      "answer": "Oui — chlorure de sodium et de potassium de qualité alimentaire pour le saumurage, la salaison et la transformation, conformes aux normes de pureté reconnues avec certificat d'analyse, distincts du grade technique de déglaçage.",
+      "expanded": false
+    },
+    {
+      "question": "Livrez-vous le sel et le chlorure aux exploitations rurales ?",
+      "answer": "Oui — en sacs, en bacs et en vrac partout au pays, avec prix saisonniers pour les grands comptes agricoles et de transformation et documentation alimentaire au besoin.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-0",
+        "id": "_R_5dbsnpfeivb_-btn-0"
+      },
+      "label": "Offrez-vous des prix contractuels pour les agriculture et alimentaire ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-1",
+        "id": "_R_5dbsnpfeivb_-btn-1"
+      },
+      "label": "Quels produits de chlorure conviennent le mieux aux agriculture et alimentaire ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-2",
+        "id": "_R_5dbsnpfeivb_-btn-2"
+      },
+      "label": "Fournissez-vous du chlorure de qualité alimentaire pour la transformation ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-3",
+        "id": "_R_5dbsnpfeivb_-btn-3"
+      },
+      "label": "Livrez-vous le sel et le chlorure aux exploitations rurales ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/industries/agriculture-food.webp",
+      "attributes": {
+        "alt": "Chlorure ensaché et produits de traction pour l’agriculture, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-food.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/industries/agriculture-food"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/industries/agriculture-food"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Industries desservies",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Chlorure de sodium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "KCl Chlorure de potassium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-potassium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Abat-poussière",
+      "attributes": {
+        "href": "/fr/applications/abat-poussiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Traitement des eaux et sel adoucisseur",
+      "attributes": {
+        "href": "/fr/applications/traitement-des-eaux"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Municipalités",
+      "attributes": {
+        "href": "/fr/industries/municipalites"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Entrepreneurs en déneigement",
+      "attributes": {
+        "href": "/fr/industries/entrepreneurs-deneigement"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Construction routière",
+      "attributes": {
+        "href": "/fr/industries/construction-routiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Usines de traitement des eaux",
+      "attributes": {
+        "href": "/fr/industries/usines-traitement-eaux"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Pétrole et gaz",
+      "attributes": {
+        "href": "/fr/industries/petrole-gaz"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_5dbsnpfeivb_-btn-0",
+    "_R_5dbsnpfeivb_-panel-0",
+    "_R_5dbsnpfeivb_-btn-1",
+    "_R_5dbsnpfeivb_-panel-1",
+    "_R_5dbsnpfeivb_-btn-2",
+    "_R_5dbsnpfeivb_-panel-2",
+    "_R_5dbsnpfeivb_-btn-3",
+    "_R_5dbsnpfeivb_-panel-3"
+  ],
+  "highlights": [
+    "20 kg",
+    "NaCl",
+    "KCl"
+  ]
+}

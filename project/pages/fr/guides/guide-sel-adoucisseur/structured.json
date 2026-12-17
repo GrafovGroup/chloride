@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides et ressources",
+        "item": "https://chloride.ca/fr/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guide du sel adoucisseur",
+        "item": "https://chloride.ca/fr/guides/guide-sel-adoucisseur"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Guide du sel adoucisseur",
+    "description": "Le sel adoucisseur fait tous le même travail de base — il régénère la résine qui retire les minéraux de dureté de l'eau — mais le grade choisi change la propreté du bac à saumure, la fréquence des ponts de sel et la présence éventuelle de sodium dans l'eau adoucie. Le chlorure de sodium est la norme; le chlorure de potassium est l'option faible en sodium. Le choix influence le coût d'exploitation, la fréquence de remplissage du bac à saumure et la qualité de l'eau adoucie; il vaut donc une réflexion plutôt que de saisir le sac le plus proche — surtout pour les maisons à eau dure et les sites commerciaux à plusieurs adoucisseurs qui consomment le sel à la palette.",
+    "inLanguage": "fr-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/fr/guides/guide-sel-adoucisseur"
+  }
+]

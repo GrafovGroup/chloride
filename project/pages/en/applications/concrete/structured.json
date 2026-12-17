@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Concrete & Construction",
+        "item": "https://chloride.ca/applications/concrete"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Concrete & Construction",
+    "description": "CaCl₂ is the original concrete set-accelerator — it speeds early strength gain and lets crews place concrete in cold weather without waiting days for it to cure. Chloride.ca supplies accelerator-grade CaCl₂ in flake, pellet and liquid to ready-mix plants, precasters and contractors across Canada. It is the go-to admixture for keeping winter pours on schedule, but it has to be dosed correctly and used with care in reinforced work — so the right supply is as much about matching the product and rate to your concrete spec as it is about getting flake, pellet or liquid to the plant on time.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/concrete"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does CaCl₂ speed up concrete setting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — CaCl₂ is a set-accelerator that shortens setting time and increases early strength, widely used for cold-weather concreting and faster form turnover."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can CaCl₂ be used in reinforced concrete?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It can, within dosage limits that manage chloride-induced corrosion risk; many specs restrict it in reinforced or prestressed work. We help match the right product and rate to your spec."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries We Supply",
+        "item": "https://chloride.ca/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Oil & Gas",
+        "item": "https://chloride.ca/industries/oil-gas"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply for Oil & Gas",
+    "description": "Drilling, completion and well-servicing operators choose Chloride.ca for brine fluids, density control and clay stabilization. We match the right products and formats to the job and deliver to every province and territory.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/industries/oil-gas"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you offer contract pricing for oil & gas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We hold seasonal and volume contract pricing for oil & gas across Canada, with priority restock for established accounts. Contact us to set up an account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride products are best for oil & gas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your application and climate — our team will recommend the right grade and format. The products listed on this page are the most common starting point."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What chloride products are used in drilling and completion fluids?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Calcium chloride for density and pressure control and potassium chloride for clay stabilization are the two workhorses; we supply both as bulk solid and concentrated liquid for wellsite blending."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you deliver to remote oilfield service areas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we coordinate logistics to remote sites across Western Canada and the territories around lease access and turnaround windows, with full documentation on every load."
+        }
+      }
+    ]
+  }
+]

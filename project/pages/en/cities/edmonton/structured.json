@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Edmonton",
+        "item": "https://chloride.ca/cities/edmonton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Edmonton",
+    "description": "For Edmonton and Alberta, Chloride.ca pairs bulk road salt with fast calcium chloride for the -19 °C stretches — every format, on contract or on demand. Locally, Edmonton's −19 °C cold and the Anthony Henday ring road make calcium chloride central to its long winter program.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Edmonton, Alberta"
+    },
+    "url": "https://chloride.ca/cities/edmonton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Edmonton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Edmonton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Edmonton?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Edmonton and the rest of Alberta are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Edmonton's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Edmonton, CaCl₂ and rock salt usually fit best given the -19 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

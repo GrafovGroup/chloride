@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de sodium",
+        "item": "https://chloride.ca/fr/produits/chlorure-de-sodium"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de chlorure de sodium au Canada",
+    "description": "Le chlorure de sodium (NaCl) est la bête de somme de la famille du chlorure — le même sel sert au déglaçage routier à grand volume et à l'adoucissement de l'eau, selon le grade. Comme déglaçant, c'est l'option la plus économique à la tonne et il dégage la majorité des épisodes hivernaux jusqu'à environ −9 °C, d'où son rôle par défaut pour les réseaux routiers municipaux et les grands stationnements. Les grades adoucisseur et traitement atteignent 99 % de pureté, aux côtés du grade de déglaçage efficace jusqu'à −9 °C.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/chlorure-de-sodium",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Jusqu'à quelle température le chlorure de sodium déglace-t-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il agit jusqu'à environ −9 °C. Au-dessus, c'est le choix le plus économique; par grand froid, on passe au chlorure de calcium, souvent en prémouillant le sel à la saumure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le chlorure de sodium est-il la même chose que le sel gemme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le sel gemme est du chlorure de sodium extrait, utilisé pour le déglaçage. Le même composé, raffiné à plus haute pureté, sert de sel adoucisseur et de traitement — nous offrons les deux grades."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous du chlorure de sodium de haute pureté pour le traitement ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — grades évaporé et en granules pour adoucisseurs et systèmes de saumure, avec certificat d'analyse, en formats ensaché et vrac partout au Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le sel de voirie en vrac pour le déglaçage ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — sel de voirie en vrac pour municipalités et entrepreneurs et produit ensaché pour les plus petits sites, à prix contractuel partout au pays."
+        }
+      }
+    ]
+  }
+]

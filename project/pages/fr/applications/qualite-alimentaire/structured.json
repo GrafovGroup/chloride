@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Applications du chlorure",
+        "item": "https://chloride.ca/fr/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de qualité alimentaire",
+        "item": "https://chloride.ca/fr/applications/qualite-alimentaire"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chlorure pour Chlorure de qualité alimentaire",
+    "description": "Le chlorure de calcium de qualité alimentaire est essentiel à la production alimentaire commerciale — agent de fermeté pour les conserves et les marinés, sel de saumurage et de fromagerie, et électrolyte dans les boissons. Chloride.ca fournit un chlorure de calcium de qualité alimentaire conforme aux normes de pureté du codex, en vrac et ensaché, partout au Canada. Comme ce produit aboutit dans les aliments et boissons, la norme de pureté est plus élevée et la documentation compte plus qu'avec tout grade technique — chaque commande alimentaire est donc bâtie autour d'une pureté vérifiée et d'un certificat d'analyse sur lequel votre programme de salubrité peut s'appuyer.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/applications/qualite-alimentaire"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Votre chlorure de calcium est-il de qualité alimentaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous fournissons un chlorure de calcium de qualité alimentaire conforme aux normes de pureté reconnues, distinct du grade technique de déglaçage, avec certificat d'analyse à chaque livraison."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le chlorure alimentaire pour fromagerie et marinage partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — en vrac et ensaché, partout au pays, avec les quantités et la documentation adaptées aux transformateurs alimentaires."
+        }
+      }
+    ]
+  }
+]

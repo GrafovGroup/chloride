@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Saskatoon",
+        "item": "https://chloride.ca/cities/saskatoon"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Saskatoon",
+    "description": "Saskatoon cold reaches -22 °C, well past where plain salt works — Chloride.ca supplies the deep-cold and low-corrosion grades that keep its roads and lots clear throughout Saskatchewan. Locally, Saskatoon's −22 °C winters and South Saskatchewan River bridges pair extreme de-icing with prairie dust control.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Saskatoon, Saskatchewan"
+    },
+    "url": "https://chloride.ca/cities/saskatoon"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Saskatoon",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saskatoon",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Saskatoon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Saskatoon and the rest of Saskatchewan are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Saskatoon's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Saskatoon, CaCl₂ and MgCl₂ usually fit best given the -22 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

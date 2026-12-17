@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Laval",
+        "item": "https://chloride.ca/cities/laval"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Laval",
+    "description": "Chloride.ca keeps Laval stocked through a real Quebec winter: bulk salt for the everyday, CaCl₂ for the -14 °C outbreaks, all formats, all season. Locally, Laval's island arterials and big-box corridors keep commercial and municipal de-icing busy north of Montréal.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Laval, Quebec"
+    },
+    "url": "https://chloride.ca/cities/laval"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Laval",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Laval",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Laval?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Laval and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Laval's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Laval, CaCl₂ and rock salt usually fit best given the -14 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

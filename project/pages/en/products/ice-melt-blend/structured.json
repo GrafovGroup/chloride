@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Ice Melt Blend",
+        "item": "https://chloride.ca/products/ice-melt-blend"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Ice Melt Blend Supplier in Canada",
+    "description": "Ice melt blend pairs sodium chloride with calcium chloride to land between the two on both price and performance. The salt keeps the cost down; the calcium chloride extends the working range and speeds the melt, so a single bagged product covers a wider band of conditions than rock salt alone — effective to about −25 °C. The blend is formulated to work to about −25 °C — between plain salt (−9 °C) and straight CaCl₂ (−32 °C) — in 20 kg bags.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/ice-melt-blend",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you have a pet friendly ice melt — and what about roofs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — our pet-safe ice melt option is the magnesium-based blend, widely regarded as the pet friendly ice melt choice because it is less irritating to paws than straight rock salt. For roof ice melt (ice dams), use a calcium-based puck or bagged product in a breathable sock rather than spreading granules on shingles. Liquid ice melt (brine) is also available for pre-treating walkways before a storm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is ice melt blend made of?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a blend of sodium chloride and CaCl₂ — the salt keeps the cost down while the CaCl₂ extends the working temperature and speeds the melt, effective to about −25 °C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use a blend instead of rock salt or CaCl₂?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A blend suits commercial sites that want one all-purpose bagged product: colder-rated and faster than plain rock salt, more economical and easier to handle than straight CaCl₂."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is ice melt blend good for walkways and entrances?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — it spreads cleanly by hand or walk-behind spreader and handles lots, stairs, entrances and walkways from one pallet, which is why contractors favour it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply ice melt blend bagged and in bulk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — palletized bags for crews and routes and bulk for higher-volume accounts, delivered nationwide with contract pricing and priority restock."
+        }
+      }
+    ]
+  }
+]

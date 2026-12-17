@@ -1,0 +1,122 @@
+{
+  "file": "site/_next/static/chunks/09nto0gkbm7no.js",
+  "sha256": "25c70f400514ba208e384b36c005fa10f28ecfe84e6921ea8d24d9c6fec5b566",
+  "PHONE": "1-833-40-CHLOR",
+  "PHONE_HREF": "tel:18334024567",
+  "routes": {
+    "home": {
+      "en": "/",
+      "fr": "/fr"
+    },
+    "products": {
+      "en": "/products",
+      "fr": "/fr/produits"
+    },
+    "product": {
+      "en": "/products",
+      "fr": "/fr/produits"
+    },
+    "applications": {
+      "en": "/applications",
+      "fr": "/fr/applications"
+    },
+    "application": {
+      "en": "/applications",
+      "fr": "/fr/applications"
+    },
+    "industries": {
+      "en": "/industries",
+      "fr": "/fr/industries"
+    },
+    "industry": {
+      "en": "/industries",
+      "fr": "/fr/industries"
+    },
+    "serviceAreas": {
+      "en": "/service-areas",
+      "fr": "/fr/zones-desservies"
+    },
+    "guides": {
+      "en": "/guides",
+      "fr": "/fr/guides"
+    },
+    "guide": {
+      "en": "/guides",
+      "fr": "/fr/guides"
+    },
+    "cities": {
+      "en": "/cities",
+      "fr": "/fr/villes"
+    },
+    "city": {
+      "en": "/cities",
+      "fr": "/fr/villes"
+    },
+    "about": {
+      "en": "/about",
+      "fr": "/fr/a-propos"
+    },
+    "contact": {
+      "en": "/contact",
+      "fr": "/fr/contact"
+    },
+    "quote": {
+      "en": "/request-a-quote",
+      "fr": "/fr/demander-une-soumission"
+    },
+    "faq": {
+      "en": "/faq",
+      "fr": "/fr/faq"
+    },
+    "privacy": {
+      "en": "/privacy",
+      "fr": "/fr/confidentialite"
+    },
+    "terms": {
+      "en": "/terms",
+      "fr": "/fr/conditions"
+    }
+  },
+  "slugs": {
+    "product": {
+      "calcium-chloride": "chlorure-de-calcium",
+      "magnesium-chloride": "chlorure-de-magnesium",
+      "sodium-chloride": "chlorure-de-sodium",
+      "potassium-chloride": "chlorure-de-potassium",
+      "rock-salt": "sel-gemme",
+      "ice-melt-blend": "melange-deglacant"
+    },
+    "application": {
+      "de-icing": "deglacage",
+      "dust-control": "abat-poussiere",
+      "water-treatment": "traitement-des-eaux",
+      "industrial": "industriel",
+      "food-grade": "qualite-alimentaire",
+      "concrete": "beton",
+      "refrigeration-brine": "saumure-refrigeration",
+      "desiccant": "dessiccant"
+    },
+    "industry": {
+      "municipalities": "municipalites",
+      "snow-ice-contractors": "entrepreneurs-deneigement",
+      "road-construction": "construction-routiere",
+      "water-treatment-facilities": "usines-traitement-eaux",
+      "oil-gas": "petrole-gaz",
+      "agriculture-food": "agriculture-alimentation"
+    },
+    "guide": {
+      "cacl2-vs-mgcl2": "cacl2-vs-mgcl2",
+      "ice-melt-coverage": "couverture-deglacant",
+      "liquid-vs-flake": "liquide-vs-flocons",
+      "dust-control-howto": "guide-abat-poussiere",
+      "water-softener-salt-guide": "guide-sel-adoucisseur",
+      "road-salt-vs-calcium": "sel-voirie-vs-calcium",
+      "storage-handling": "entreposage-manutention",
+      "application-rates": "taux-application"
+    }
+  },
+  "extraMessageFiles": [
+    "site/_next/static/chunks/0ikj502foisga.js",
+    "site/_next/static/chunks/0bct_y8kg9.yx.js"
+  ]
+}

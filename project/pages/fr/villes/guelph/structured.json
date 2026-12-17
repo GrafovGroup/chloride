@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guelph",
+        "item": "https://chloride.ca/fr/villes/guelph"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Guelph",
+    "description": "Pour Guelph et le Ontario, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -12 °C — tous les formats, sur contrat ou à la demande. Localement, l'université de Guelph et ses usines agroalimentaires mènent des programmes hivernaux soignés et documentés.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Guelph, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/guelph"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Guelph",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guelph",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Guelph ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Guelph et tout le Ontario sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Guelph ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Guelph, CaCl₂ et rock salt conviennent habituellement vu les creux de -12 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

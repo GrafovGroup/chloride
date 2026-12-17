@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Construction routière",
+        "item": "https://chloride.ca/fr/industries/construction-routiere"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Construction routière",
+    "description": "Les constructeurs routiers, niveleuses et exploitations de granulats choisissent Chloride.ca pour maîtriser la poussière et stabiliser les chemins de halage et surfaces de gravier. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/construction-routiere"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les construction routière ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les construction routière partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux construction routière ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps tient un traitement d'abat-poussière sur un chemin de halage ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Une application de chlorure de calcium ou de magnésium bien synchronisée tient généralement la majeure partie d'une saison sèche, un trafic intense exigeant parfois une retouche légère de mi-saison plutôt qu'un traitement complet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous du chlorure pour la stabilisation de fondation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — le même chlorure de calcium et de magnésium qui supprime la poussière aide à la compaction et à la stabilisation par temps sec; nous le fournissons en liquide et flocons, en vrac et en bac, et conseillons sur les taux."
+        }
+      }
+    ]
+  }
+]

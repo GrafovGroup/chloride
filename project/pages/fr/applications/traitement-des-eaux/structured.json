@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Applications du chlorure",
+        "item": "https://chloride.ca/fr/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Traitement des eaux et sel adoucisseur",
+        "item": "https://chloride.ca/fr/applications/traitement-des-eaux"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chlorure pour Traitement des eaux et sel adoucisseur",
+    "description": "Des usines municipales aux adoucisseurs commerciaux, les sels de chlorure gardent l'eau traitée propre, douce et conforme. Chloride.ca fournit du chlorure de sodium et de potassium de haute pureté pour l'adoucissement, la régénération de saumure et l'eau de procédé — en vrac, en bac et ensaché, avec certificats d'analyse pour les installations qui doivent documenter ce qui entre dans l'eau. La dureté, le débit et les règles de rejet diffèrent d'un site à l'autre, alors le sel choisi — un chlorure de sodium de haute pureté pour la plupart des adoucisseurs, ou du chlorure de potassium là où le sodium doit rester hors de l'eau ou des eaux usées — devrait suivre le système et la réglementation, pas seulement le prix le plus bas.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/applications/traitement-des-eaux"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel sel utilise-t-on dans les adoucisseurs d'eau ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La plupart des adoucisseurs utilisent du chlorure de sodium de haute pureté — grade solaire, évaporé ou en granules. Le chlorure de potassium est l'option faible en sodium. Nous fournissons les deux en formats ensaché et vrac, avec certificat d'analyse au besoin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous du chlorure de traitement des eaux avec documentation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — chlorure de sodium et de potassium pour traitement des eaux, livrés partout au pays avec FDS à jour et certificats d'analyse, adaptés aux usines municipales et installations commerciales."
+        }
+      }
+    ]
+  }
+]

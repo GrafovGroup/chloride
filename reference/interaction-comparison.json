@@ -1,0 +1,1994 @@
+{
+  "tested": "2026-12-17T06:22:30+00:00",
+  "exactMatches": 34,
+  "states": [
+    {
+      "id": "state-answer-en-desktop",
+      "route": "/faq",
+      "state": "answer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "7296c7df96f9bf831ee6ab7bb8c35173516b145992d04aba5c268c724ffeac33",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-answer-en-mobile",
+      "route": "/faq",
+      "state": "answer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "24806116d772e5c6b9f8b6a98224bb8a9adfff6f5821a264d951948ec7986126",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-answer-fr-desktop",
+      "route": "/fr/faq",
+      "state": "answer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "1f0b0256762a3f3342db562002738dc186c1f14aa7496b04ec4157dcd4f06885",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-answer-fr-mobile",
+      "route": "/fr/faq",
+      "state": "answer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "9a93ad36521520751a03291a2e27670f763747ecb02374b3bfdd5a10a1e8c079",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-card-en-desktop",
+      "route": "/",
+      "state": "card",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "7b454c18054e9f44b5342b81449ef1c690aaf46e83b4d7617a865e9a1338b9e2",
+        "changed": 21019,
+        "changedMoreThan8": 85,
+        "bounds": [
+          421,
+          313,
+          896,
+          948
+        ],
+        "meanAbsChannel": 0.00786
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-card-en-mobile",
+      "route": "/",
+      "state": "card",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "a8ad08c85d4c92104e6dcc38d7105b85aa9613dea4ecfea9cf4ed1aee5d59d7d",
+        "changed": 31,
+        "changedMoreThan8": 22,
+        "bounds": [
+          261,
+          461,
+          268,
+          470
+        ],
+        "meanAbsChannel": 0.00148
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-card-fr-desktop",
+      "route": "/fr",
+      "state": "card",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "920145b2e8cbe3a6792d676c69284bdc2047d0f7aec98b9a2903c1f6d22144af",
+        "changed": 92,
+        "changedMoreThan8": 66,
+        "bounds": [
+          457,
+          528,
+          500,
+          957
+        ],
+        "meanAbsChannel": 0.0012
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-card-fr-mobile",
+      "route": "/fr",
+      "state": "card",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "0c1c9ad0392ad9987d1bd20df6184b1665cf6683d6225da2f4364cde3d08ae8f",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-choice-en-desktop",
+      "route": "/",
+      "state": "choice",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "6fa4d15c556393fab8784efe30b9c516a0ff0109aa9b35c7b362b559a60dceba",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-choice-en-mobile",
+      "route": "/",
+      "state": "choice",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "0f68bfabbcb2cb0d988ead2dda285dab0c32690d09366f1c67d06afa1d78fe1e",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-choice-fr-desktop",
+      "route": "/fr",
+      "state": "choice",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "32865362c1bc50be1a10f5d45a6183ee040980c4a59bc45b2becb80190ea5a0a",
+        "changed": 470,
+        "changedMoreThan8": 383,
+        "bounds": [
+          352,
+          175,
+          1361,
+          533
+        ],
+        "meanAbsChannel": 0.00738
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-choice-fr-mobile",
+      "route": "/fr",
+      "state": "choice",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "64c290a007a9649b27dc0d9f96da608bf3bd6cf62305cf6b0bf8fb5682709894",
+        "changed": 74,
+        "changedMoreThan8": 54,
+        "bounds": [
+          202,
+          452,
+          277,
+          462
+        ],
+        "meanAbsChannel": 0.00443
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-contact-edit-en-desktop",
+      "route": "/contact",
+      "state": "contact-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "c180a79dd37e33f6c61d4a3eb46ed13baf1f706d5a3b4c3c1197382f626744a3",
+        "changed": 87532,
+        "changedMoreThan8": 86649,
+        "bounds": [
+          0,
+          789,
+          1440,
+          1000
+        ],
+        "meanAbsChannel": 8.67829
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            1440,
+            1384
+          ],
+          "local": [
+            1440,
+            1419
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-contact-edit-en-mobile",
+      "route": "/contact",
+      "state": "contact-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "9e1d946ebaa13e90fd7d1897f694f511582dbd16843a57f01a243af11afa3661",
+        "changed": 13399,
+        "changedMoreThan8": 13308,
+        "bounds": [
+          20,
+          709,
+          370,
+          753
+        ],
+        "meanAbsChannel": 0.68255
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            390,
+            2538
+          ],
+          "local": [
+            390,
+            2574
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-contact-edit-fr-desktop",
+      "route": "/fr/contact",
+      "state": "contact-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "2f45f14b82f3629c0a79032f51d268cbef05b644440530f533cd5ac8aa54c7cf",
+        "changed": 87980,
+        "changedMoreThan8": 87076,
+        "bounds": [
+          0,
+          788,
+          1440,
+          1000
+        ],
+        "meanAbsChannel": 8.71576
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            1440,
+            1384
+          ],
+          "local": [
+            1440,
+            1419
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-contact-edit-fr-mobile",
+      "route": "/fr/contact",
+      "state": "contact-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "494058e3a0f645d82644898d20a6e856499def4a5f31d044fa025ef33fa3a154",
+        "changed": 16012,
+        "changedMoreThan8": 15905,
+        "bounds": [
+          20,
+          707,
+          370,
+          759
+        ],
+        "meanAbsChannel": 0.87306
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            390,
+            2599
+          ],
+          "local": [
+            390,
+            2654
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-contact-empty-en-desktop",
+      "route": "/contact",
+      "state": "contact-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "42ce08c9839afe26bcca8ad28db70abbe59de7437f722d267bdb34154cbb0a84",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-contact-empty-en-mobile",
+      "route": "/contact",
+      "state": "contact-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "c0bacccb3216025479bd726dae3d3debd7730dd5ae4250379e60fe7be041fb37",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-contact-empty-fr-desktop",
+      "route": "/fr/contact",
+      "state": "contact-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "3860e33b4b922570e5c71f85b5b9a2a343497e8e2081eee1e3afbd198f511e26",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-contact-empty-fr-mobile",
+      "route": "/fr/contact",
+      "state": "contact-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "b7ec774c1e2890c42e1a0ad14c764570e95c8b3eafb84401e2e1a37be0b4775f",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-footer-en-desktop",
+      "route": "/",
+      "state": "footer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "fe358ad08d8f71db24d05e08ff929b544c15c2e7fbcd3a7a2882ff3dce237c1e",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-footer-en-mobile",
+      "route": "/",
+      "state": "footer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "b0d33cf1b875426ef29c128352103a4a060babe2cca24e39f9ace780edf2cd90",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-footer-fr-desktop",
+      "route": "/fr",
+      "state": "footer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "a7eb7ca4b32e3083ae052932b6d76476b61c81499d4d46545078edb5ef7b7598",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-footer-fr-mobile",
+      "route": "/fr",
+      "state": "footer",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "17e79f663705094e0d7bddeb42c13ab96bea367c4cb0089a048b350441d071aa",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-map-en-desktop",
+      "route": "/service-areas",
+      "state": "map",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "613f056bc310853846343fd5c304ea49ec7ea9941ae04a74b3293a0144f474c4",
+        "changed": 104,
+        "changedMoreThan8": 86,
+        "bounds": [
+          369,
+          490,
+          465,
+          500
+        ],
+        "meanAbsChannel": 0.0023
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-map-en-mobile",
+      "route": "/service-areas",
+      "state": "map",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "888447f19b3dabf3b405a74d9d6524629cf01570b347e6ffdc7b61b8726312cd",
+        "changed": 104,
+        "changedMoreThan8": 86,
+        "bounds": [
+          219,
+          163,
+          315,
+          173
+        ],
+        "meanAbsChannel": 0.01008
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-map-fr-desktop",
+      "route": "/fr/zones-desservies",
+      "state": "map",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "cbc368c2f946ee5a0793f19c31f55a6d17d82064a22360f83d300f2b6b21484c",
+        "changed": 55,
+        "changedMoreThan8": 54,
+        "bounds": [
+          458,
+          491,
+          465,
+          500
+        ],
+        "meanAbsChannel": 0.00144
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-map-fr-mobile",
+      "route": "/fr/zones-desservies",
+      "state": "map",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "725ac8f38a5660cc1d0ae93afe0e4ba88624941148fc114dffafab42d00a673c",
+        "changed": 55,
+        "changedMoreThan8": 54,
+        "bounds": [
+          308,
+          162,
+          315,
+          171
+        ],
+        "meanAbsChannel": 0.00628
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-applications-en-desktop",
+      "route": "/",
+      "state": "nav-applications",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "f1175fbb2920262c520c4a0990f49cde32cba01fa55976fc8c87be4409ddc663",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-applications-en-mobile",
+      "route": "/",
+      "state": "nav-applications",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "a5d46872e47b0c4598d617e5ac06152f39eee3a9eb576f55933b6e7e2dfc590c",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-applications-fr-desktop",
+      "route": "/fr",
+      "state": "nav-applications",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "fea56e04a1498d536c7b4b1eeeee3e35d3f40b42e66d8e55d95be7309ba29bb9",
+        "changed": 429,
+        "changedMoreThan8": 312,
+        "bounds": [
+          352,
+          442,
+          1328,
+          703
+        ],
+        "meanAbsChannel": 0.00577
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-applications-fr-mobile",
+      "route": "/fr",
+      "state": "nav-applications",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "faac293dc0b616d92004f0cf73ddeb9ab4df9a965c066a960492b2ffe29ee88b",
+        "changed": 1329,
+        "changedMoreThan8": 0,
+        "bounds": [
+          24,
+          387,
+          64,
+          547
+        ],
+        "meanAbsChannel": 0.00198
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-en-mobile",
+      "route": "/",
+      "state": "nav",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "abbfa1a97cf3e3aaed0d58278639af45fe45cc9274681585a9d494a4ea720d4f",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-fr-mobile",
+      "route": "/fr",
+      "state": "nav",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "538357a18a4d9ac96f895380aa4cec499547eb11de7026b898726dac8388aa67",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-guides-en-desktop",
+      "route": "/",
+      "state": "nav-guides",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "069d3e574148e1ec150905757b44722f359f718ef34464b56367c1f6e152c5e7",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-guides-en-mobile",
+      "route": "/",
+      "state": "nav-guides",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "a34629d4df3ec62ee071ff51f4df09be8c0e95f514f1831312fcae3ac6efd9f6",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-guides-fr-desktop",
+      "route": "/fr",
+      "state": "nav-guides",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "d663eefc9b59c176f9f32f8f4ca4891052b993d74595806a3f0a57ff640a8b72",
+        "changed": 429,
+        "changedMoreThan8": 312,
+        "bounds": [
+          352,
+          442,
+          1328,
+          703
+        ],
+        "meanAbsChannel": 0.00593
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-guides-fr-mobile",
+      "route": "/fr",
+      "state": "nav-guides",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "6a9c0a7ced3a1f65e8f642d9548ca44cbfca8f961a90eb60cda4a5ad305fdeda",
+        "changed": 488,
+        "changedMoreThan8": 0,
+        "bounds": [
+          24,
+          344,
+          64,
+          372
+        ],
+        "meanAbsChannel": 0.00063
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-industries-en-desktop",
+      "route": "/",
+      "state": "nav-industries",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "38df64d40449b54608978724679eb3e1f8cb13cc563242fccf986a595c0fe585",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-industries-en-mobile",
+      "route": "/",
+      "state": "nav-industries",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "c3243bad7ca131aa8848d50bedd7704861fbca2133a76da40501573044348f67",
+        "changed": 630,
+        "changedMoreThan8": 0,
+        "bounds": [
+          24,
+          432,
+          64,
+          460
+        ],
+        "meanAbsChannel": 0.00085
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-industries-fr-desktop",
+      "route": "/fr",
+      "state": "nav-industries",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "c2b32afd929164abded89708a74cc712644aaefe23d92d9e8aba0565b98605a9",
+        "changed": 2509,
+        "changedMoreThan8": 426,
+        "bounds": [
+          178,
+          211,
+          1361,
+          703
+        ],
+        "meanAbsChannel": 0.00895
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-industries-fr-mobile",
+      "route": "/fr",
+      "state": "nav-industries",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "ea80aee1e8dee48692b83961c5e1ffda069f37cd458ab4d720a4418e34c4144d",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-products-en-desktop",
+      "route": "/",
+      "state": "nav-products",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "8b2e5d92c9617aae3ab01dfd97cbcfe1ae86abb357eb8b734a4cd3529e4a8502",
+        "changed": 1864,
+        "changedMoreThan8": 0,
+        "bounds": [
+          178,
+          139,
+          613,
+          255
+        ],
+        "meanAbsChannel": 0.00054
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-products-en-mobile",
+      "route": "/",
+      "state": "nav-products",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "21286ae3573ccc4c961f2eb6b6c6baeca87fe69d4a397bd1416f6b3d8a877858",
+        "changed": 319,
+        "changedMoreThan8": 0,
+        "bounds": [
+          24,
+          211,
+          64,
+          239
+        ],
+        "meanAbsChannel": 0.0004
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-products-fr-desktop",
+      "route": "/fr",
+      "state": "nav-products",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "66ca2d1e762a1c1a0a1bc3537636eb261b7fd1b95c53e67f428a456c8ec1f541",
+        "changed": 558,
+        "changedMoreThan8": 420,
+        "bounds": [
+          352,
+          347,
+          1361,
+          703
+        ],
+        "meanAbsChannel": 0.00786
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-nav-products-fr-mobile",
+      "route": "/fr",
+      "state": "nav-products",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "4466ce1eaab8fa0d9fea23f8b20f820129b17f2a9514e97330fe9c3857ad173d",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-edit-en-desktop",
+      "route": "/request-a-quote",
+      "state": "quote-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "6166f13f0ab66169846f3b3abe75fb11c23648236af9981f575555e6d1556f69",
+        "changed": 92346,
+        "changedMoreThan8": 91069,
+        "bounds": [
+          0,
+          767,
+          1440,
+          1000
+        ],
+        "meanAbsChannel": 8.88369
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            1440,
+            1485
+          ],
+          "local": [
+            1440,
+            1520
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-quote-edit-en-mobile",
+      "route": "/request-a-quote",
+      "state": "quote-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "c73dca8a2efa4bb2c1067e3c785d906323eed6fc7dd16cb2c4a9035f5e4d519a",
+        "changed": 42614,
+        "changedMoreThan8": 41554,
+        "bounds": [
+          20,
+          0,
+          370,
+          759
+        ],
+        "meanAbsChannel": 10.65844
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            390,
+            2493
+          ],
+          "local": [
+            390,
+            2529
+          ]
+        },
+        "scroll": {
+          "original": [
+            0,
+            493
+          ],
+          "local": [
+            0,
+            490
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-quote-edit-fr-desktop",
+      "route": "/fr/demander-une-soumission",
+      "state": "quote-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "d43b10f31b2cec5516eeed71736818ec7fc1d7ca48b05ba2892e710e5eb3a427",
+        "changed": 93671,
+        "changedMoreThan8": 92275,
+        "bounds": [
+          0,
+          766,
+          1440,
+          1000
+        ],
+        "meanAbsChannel": 8.96583
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            1440,
+            1485
+          ],
+          "local": [
+            1440,
+            1520
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-quote-edit-fr-mobile",
+      "route": "/fr/demander-une-soumission",
+      "state": "quote-edit",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "9e5a40c47d8331eff486ae3b675bc8c6665488048dbf7b81852b47bc9ccf36ec",
+        "changed": 40639,
+        "changedMoreThan8": 39712,
+        "bounds": [
+          20,
+          0,
+          370,
+          759
+        ],
+        "meanAbsChannel": 9.17961
+      },
+      "deltas": {
+        "pageSize": {
+          "original": [
+            390,
+            2553
+          ],
+          "local": [
+            390,
+            2608
+          ]
+        },
+        "scroll": {
+          "original": [
+            0,
+            552
+          ],
+          "local": [
+            0,
+            553
+          ]
+        }
+      }
+    },
+    {
+      "id": "state-quote-empty-en-desktop",
+      "route": "/request-a-quote",
+      "state": "quote-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "31cca6a233b42988410115190d0567a17312118deb69932abef1d259df25a655",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-empty-en-mobile",
+      "route": "/request-a-quote",
+      "state": "quote-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "04cec15a7715dbf680185532ab9c54f05f74e5dc43c857f26e298ed2cb9042ef",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-empty-fr-desktop",
+      "route": "/fr/demander-une-soumission",
+      "state": "quote-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "fa14220e4b5e27e0a173f0502b1afd909b74e9b06b6e48cc0e29328724167d6c",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-empty-fr-mobile",
+      "route": "/fr/demander-une-soumission",
+      "state": "quote-empty",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "e65bf0254aacabdca7f9a47ba752d28d2362f1208835e8f58db836e43401e0ed",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-preset-en-desktop",
+      "route": "/request-a-quote?product=magnesium-chloride#quote-form",
+      "state": "quote-preset",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "3e3d30249a5a37051dd1fbba8a83242389ffeb5020b8ed072de52fa2b3ff92b6",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-preset-en-mobile",
+      "route": "/request-a-quote?product=magnesium-chloride#quote-form",
+      "state": "quote-preset",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "bb3a1206a4393f10431e4fabd4fe03fa45d9325f7f851fc99d46c73ee7bd1dd0",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-preset-fr-desktop",
+      "route": "/fr/demander-une-soumission?product=magnesium-chloride#quote-form",
+      "state": "quote-preset",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "4fad9bef2b39e2e8c4f9458c624a017c9b691c539080d29c90ec64e69f12e306",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-quote-preset-fr-mobile",
+      "route": "/fr/demander-une-soumission?product=magnesium-chloride#quote-form",
+      "state": "quote-preset",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "be3943b9cf871a728eb745c5f7afe979ec1093c57476c4ab82e9af0a7c8c4295",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-skip-en-desktop",
+      "route": "/",
+      "state": "skip",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "699f6e38a235b1828285b99b563f47d98b90375380a96000ba54679a420323a6",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-skip-en-mobile",
+      "route": "/",
+      "state": "skip",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "8858fd6f95f88610ead0755a2f7bb436611a63b53a436bfff9ee171227ea5214",
+        "changed": 0,
+        "changedMoreThan8": 0,
+        "bounds": null,
+        "meanAbsChannel": 0.0
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-skip-fr-desktop",
+      "route": "/fr",
+      "state": "skip",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          1440,
+          1000
+        ],
+        "rgbSha256": "a8c83931e2a67523a6a576f96390fdacd2b47497b6d66b8fe386fed45bd8b785",
+        "changed": 558,
+        "changedMoreThan8": 420,
+        "bounds": [
+          352,
+          347,
+          1361,
+          703
+        ],
+        "meanAbsChannel": 0.00786
+      },
+      "deltas": {}
+    },
+    {
+      "id": "state-skip-fr-mobile",
+      "route": "/fr",
+      "state": "skip",
+      "browser": "159.0.8154.107",
+      "errors": [],
+      "pixels": {
+        "size": [
+          390,
+          844
+        ],
+        "rgbSha256": "fb03cf6dfb4ad4c8598333f1bd32a2900cc68a6756210dde5a6784c374c372ff",
+        "changed": 102,
+        "changedMoreThan8": 58,
+        "bounds": [
+          202,
+          717,
+          312,
+          725
+        ],
+        "meanAbsChannel": 0.00445
+      },
+      "deltas": {}
+    }
+  ],
+  "responsiveChecks": [
+    {
+      "lang": "en",
+      "viewport": 320,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 324,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 325,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 360,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 375,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 390,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 412,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 540,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 639,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 640,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 641,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 767,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 768,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 769,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 820,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 960,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1023,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1024,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1080,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1120,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1151,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1152,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1180,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1200,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1279,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1280,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1336,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1337,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1338,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1355,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1356,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1366,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1440,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1535,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1536,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1600,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1605,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1606,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1728,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "en",
+      "viewport": 1920,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 320,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 324,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 325,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 360,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 375,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 390,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 412,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 540,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 639,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 640,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 641,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 767,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 768,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 769,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 820,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 960,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1023,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1024,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1080,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1120,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1151,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1152,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1180,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1200,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1279,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1280,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1336,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1337,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1338,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1355,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1356,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1366,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1440,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1535,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1536,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1600,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1605,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1606,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1728,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    },
+    {
+      "lang": "fr",
+      "viewport": 1920,
+      "header_clip": 0,
+      "hero_clip": 0,
+      "h1_overflow": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+/* Preview-specific guardrails are isolated from the preserved stylesheet. */
+form > .simulation { display: none; color: var(--navy-700); font-size: 13px; }
+form:focus-within > .simulation { display: block; }
+/* Ignore the extra hidden simulation notice when calculating vertical spacing. */
+form:not(:focus-within) > button[type="submit"]:has(+ .simulation:last-child) { margin-block-end: 0; }
+
+/* The original header clips its last control at small and intermediate widths.
+   Preserve every link and the desktop/mobile navigation breakpoint. */
+@media (max-width: 360px) {
+  header > .mx-auto > a:first-child { margin-right: 8px !important; }
+}
+@media (min-width: 1024px) and (max-width: 1180px) {
+  header > .mx-auto { padding-inline: 12px !important; }
+  header > .mx-auto > a:first-child { margin-right: 12px !important; }
+  header nav { gap: 10px; }
+  header nav + div { margin-left: 10px !important; gap: 10px; }
+  header:lang(fr) nav { gap: 7px; font-size: 11.5px !important; letter-spacing: .03em !important; }
+  header:lang(fr) .btn-accent { padding-inline: 10px !important; font-size: 11px !important; }
+}
+@media (min-width: 1181px) and (max-width: 1380px), (min-width: 1536px) and (max-width: 1640px) {
+  header:lang(fr) nav { gap: 12px; }
+  header:lang(fr) > .mx-auto > a:first-child { margin-right: 16px !important; }
+  header:lang(fr) nav + div { margin-left: 14px !important; }
+}
+/* Keep the French supply card inside its column at small desktop widths. */
+@media (min-width: 1024px) and (max-width: 1360px) {
+  main:lang(fr) .grid:has(.hq-card) h1 { font-size: min(5.55vw, 66px) !important; }
+}

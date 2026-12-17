@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Abbotsford",
+        "item": "https://chloride.ca/cities/abbotsford"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Abbotsford",
+    "description": "Abbotsford's winters are short, but ice still arrives — Chloride.ca keeps British Columbia buyers stocked with salt and low-corrosion grades for those events, plus year-round water-treatment and industrial chloride. Locally, Abbotsford's farmland and Fraser Valley fog bring freeze events and a steady agricultural chloride base.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Abbotsford, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/abbotsford"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Abbotsford",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abbotsford",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Abbotsford?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Abbotsford and throughout British Columbia, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Abbotsford's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Abbotsford, we typically recommend rock salt and MgCl₂ — matched to your spreader, storage and the 0 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

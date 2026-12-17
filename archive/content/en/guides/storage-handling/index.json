@@ -1,0 +1,999 @@
+{
+  "url": "https://chloride.ca/guides/storage-handling",
+  "path": "/guides/storage-handling",
+  "language": "en-CA",
+  "kind": "Guide",
+  "source": "site/guides/storage-handling/index.html",
+  "sha256": "8981a6b3d7e4a10b3388537633a43751c9434dd698af3b4762ff87dd606a665d",
+  "title": "Storing & Handling Chloride | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Keep product dry, free-flowing and safe through the season. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Storing & Handling Chloride"
+    },
+    {
+      "property": "og:description",
+      "content": "Keep product dry, free-flowing and safe through the season. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/guides/storage-handling"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Storing & Handling Chloride"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Keep product dry, free-flowing and safe through the season. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/guides/storage-handling"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/guides/storage-handling"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/guides/entreposage-manutention"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/guides/storage-handling"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides & Resources",
+          "item": "https://chloride.ca/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Storing & Handling Chloride",
+          "item": "https://chloride.ca/guides/storage-handling"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Storing & Handling Chloride",
+      "description": "Chloride products are hygroscopic — they actively pull moisture out of the air — which is exactly what makes them work as de-icers and dust suppressants, and exactly why poor storage turns a good pallet into a caked, unusable block. The difference between product that flows freely all season and product that has to be broken up with a bar comes down to a few storage and handling basics. Calcium chloride is the most moisture-hungry of the common grades, rock salt the most forgiving, and liquid brine has its own freezing and contamination concerns — so the right practice differs by product and format, whether you keep a bulk dome, a few pallets of bags or a brine tank on site.",
+      "inLanguage": "en-CA",
+      "author": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Chloride.ca",
+        "url": "https://chloride.ca"
+      },
+      "mainEntityOfPage": "https://chloride.ca/guides/storage-handling"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Storing & Handling Chloride"
+    },
+    {
+      "tag": "h2",
+      "text": "Keep it dry and covered"
+    },
+    {
+      "tag": "h2",
+      "text": "Bulk vs bagged storage"
+    },
+    {
+      "tag": "h2",
+      "text": "Liquid brine storage"
+    },
+    {
+      "tag": "h2",
+      "text": "Handling and safety"
+    },
+    {
+      "tag": "h2",
+      "text": "Season-end and inventory"
+    },
+    {
+      "tag": "h2",
+      "text": "Need a quote on bulk or bagged chloride?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Guides & Resources"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Storing & Handling Chloride"
+        },
+        {
+          "tag": "h1",
+          "text": "Storing & Handling Chloride"
+        },
+        {
+          "tag": "p",
+          "text": "Chloride products are hygroscopic — they actively pull moisture out of the air — which is exactly what makes them work as de-icers and dust suppressants, and exactly why poor storage turns a good pallet into a caked, unusable block. The difference between product that flows freely all season and product that has to be broken up with a bar comes down to a few storage and handling basics. Calcium chloride is the most moisture-hungry of the common grades, rock salt the most forgiving, and liquid brine has its own freezing and contamination concerns — so the right practice differs by product and format, whether you keep a bulk dome, a few pallets of bags or a brine tank on site."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Keep it dry and covered"
+        },
+        {
+          "tag": "p",
+          "text": "Store solid chloride in a covered salt dome, a dry building, or sealed bags kept off the ground on pallets and away from humidity. Calcium chloride is the most aggressive moisture-absorber of the common grades and will clump fastest if left open, so reseal opened bags promptly and keep bulk piles covered. Good airflow plus a roof beats a damp, sealed corner that traps condensation."
+        },
+        {
+          "tag": "h2",
+          "text": "Bulk vs bagged storage"
+        },
+        {
+          "tag": "p",
+          "text": "Bulk solid keeps best in a dedicated dome or bin where it stays dry and can be loaded mechanically. Bagged and tote product is more forgiving for sites without bulk handling — the packaging itself is the moisture barrier — provided the bags stay sealed and are stored out of standing water. Rotate stock so older product is used first rather than sitting through a humid summer."
+        },
+        {
+          "tag": "h2",
+          "text": "Liquid brine storage"
+        },
+        {
+          "tag": "p",
+          "text": "Liquid chloride needs tanks kept above freezing and protected from contamination. Check the concentration before each application, since dilution or stratification changes how the brine performs. Keep pumps and lines clear, and store tanks where a leak will not reach drains or watercourses."
+        },
+        {
+          "tag": "h2",
+          "text": "Handling and safety"
+        },
+        {
+          "tag": "p",
+          "text": "Always work from the Safety Data Sheet for each product, wear the appropriate PPE, and avoid mixing different grades or contaminating one with another. Clean up spills promptly — chloride left on equipment accelerates corrosion. Chloride.ca provides a current SDS with every order and can advise on storage setup for bulk, tote and bagged supply."
+        },
+        {
+          "tag": "h2",
+          "text": "Season-end and inventory"
+        },
+        {
+          "tag": "p",
+          "text": "What you do at season's end decides what you find next fall. Calcium chloride and blended grades left loose or in opened bags over a humid summer will cake hardest, so seal, consolidate and cover remaining stock before warm weather arrives. Take an honest inventory rather than guessing — knowing what carried over lets you order only the top-up you need and avoid a yard full of product that has gone solid. Rotate any carryover to the front so it is used first. A quick end-of-season tidy of the dome or bin, and a check that liquid tanks are clean and protected, keeps the whole operation ready to load the moment the first storm is forecast, instead of fighting caked product when you can least afford the delay."
+        },
+        {
+          "tag": "div",
+          "text": "Related products"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Calcium Chloride"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Rock Salt (Road Salt)"
+        },
+        {
+          "tag": "div",
+          "text": "Related guides"
+        },
+        {
+          "tag": "a",
+          "text": "Calcium vs Magnesium Chloride"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "Ice Melt Coverage Rates"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "Liquid vs Flake De-Icer"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "How to Apply Dust Control"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Need a quote on bulk or bagged chloride?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the product, volume and delivery point. Most quotes go out the same business day."
+        },
+        {
+          "tag": "a",
+          "text": "Request a Quote"
+        },
+        {
+          "tag": "a",
+          "text": "Call 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/guides/storage-handling.webp",
+      "attributes": {
+        "alt": "Bulk chloride stored at a covered salt depot, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/guides/entreposage-manutention"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/guides/entreposage-manutention"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides & Resources",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Rock Salt (Road Salt)",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Calcium vs Magnesium Chloride →",
+      "attributes": {
+        "href": "/guides/cacl2-vs-mgcl2"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Ice Melt Coverage Rates →",
+      "attributes": {
+        "href": "/guides/ice-melt-coverage"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Liquid vs Flake De-Icer →",
+      "attributes": {
+        "href": "/guides/liquid-vs-flake"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "How to Apply Dust Control →",
+      "attributes": {
+        "href": "/guides/dust-control-howto"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Call 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content"
+  ],
+  "highlights": []
+}

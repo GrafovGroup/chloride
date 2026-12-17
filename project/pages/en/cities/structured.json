@@ -1,0 +1,346 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Delivery by City",
+        "item": "https://chloride.ca/cities"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Chloride Delivery by City",
+    "numberOfItems": 48,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Toronto",
+        "url": "https://chloride.ca/cities/toronto"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Ottawa",
+        "url": "https://chloride.ca/cities/ottawa"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mississauga",
+        "url": "https://chloride.ca/cities/mississauga"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Brampton",
+        "url": "https://chloride.ca/cities/brampton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Hamilton",
+        "url": "https://chloride.ca/cities/hamilton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "London",
+        "url": "https://chloride.ca/cities/london"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Markham",
+        "url": "https://chloride.ca/cities/markham"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Vaughan",
+        "url": "https://chloride.ca/cities/vaughan"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Kitchener",
+        "url": "https://chloride.ca/cities/kitchener"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Windsor",
+        "url": "https://chloride.ca/cities/windsor"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Oshawa",
+        "url": "https://chloride.ca/cities/oshawa"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Barrie",
+        "url": "https://chloride.ca/cities/barrie"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Kingston",
+        "url": "https://chloride.ca/cities/kingston"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "Guelph",
+        "url": "https://chloride.ca/cities/guelph"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "Sudbury",
+        "url": "https://chloride.ca/cities/sudbury"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "Thunder Bay",
+        "url": "https://chloride.ca/cities/thunder-bay"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "name": "Montreal",
+        "url": "https://chloride.ca/cities/montreal"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "name": "Quebec City",
+        "url": "https://chloride.ca/cities/quebec-city"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "name": "Laval",
+        "url": "https://chloride.ca/cities/laval"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "name": "Gatineau",
+        "url": "https://chloride.ca/cities/gatineau"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "name": "Longueuil",
+        "url": "https://chloride.ca/cities/longueuil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "name": "Sherbrooke",
+        "url": "https://chloride.ca/cities/sherbrooke"
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "name": "Saguenay",
+        "url": "https://chloride.ca/cities/saguenay"
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "name": "Trois-Rivières",
+        "url": "https://chloride.ca/cities/trois-rivieres"
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "name": "Lévis",
+        "url": "https://chloride.ca/cities/levis"
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "name": "Vancouver",
+        "url": "https://chloride.ca/cities/vancouver"
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "name": "Surrey",
+        "url": "https://chloride.ca/cities/surrey"
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "name": "Burnaby",
+        "url": "https://chloride.ca/cities/burnaby"
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "name": "Victoria",
+        "url": "https://chloride.ca/cities/victoria"
+      },
+      {
+        "@type": "ListItem",
+        "position": 30,
+        "name": "Richmond",
+        "url": "https://chloride.ca/cities/richmond"
+      },
+      {
+        "@type": "ListItem",
+        "position": 31,
+        "name": "Kelowna",
+        "url": "https://chloride.ca/cities/kelowna"
+      },
+      {
+        "@type": "ListItem",
+        "position": 32,
+        "name": "Abbotsford",
+        "url": "https://chloride.ca/cities/abbotsford"
+      },
+      {
+        "@type": "ListItem",
+        "position": 33,
+        "name": "Nanaimo",
+        "url": "https://chloride.ca/cities/nanaimo"
+      },
+      {
+        "@type": "ListItem",
+        "position": 34,
+        "name": "Coquitlam",
+        "url": "https://chloride.ca/cities/coquitlam"
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "name": "Calgary",
+        "url": "https://chloride.ca/cities/calgary"
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "name": "Edmonton",
+        "url": "https://chloride.ca/cities/edmonton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 37,
+        "name": "Red Deer",
+        "url": "https://chloride.ca/cities/red-deer"
+      },
+      {
+        "@type": "ListItem",
+        "position": 38,
+        "name": "Lethbridge",
+        "url": "https://chloride.ca/cities/lethbridge"
+      },
+      {
+        "@type": "ListItem",
+        "position": 39,
+        "name": "Winnipeg",
+        "url": "https://chloride.ca/cities/winnipeg"
+      },
+      {
+        "@type": "ListItem",
+        "position": 40,
+        "name": "Whitehorse",
+        "url": "https://chloride.ca/cities/whitehorse"
+      },
+      {
+        "@type": "ListItem",
+        "position": 41,
+        "name": "Saskatoon",
+        "url": "https://chloride.ca/cities/saskatoon"
+      },
+      {
+        "@type": "ListItem",
+        "position": 42,
+        "name": "Regina",
+        "url": "https://chloride.ca/cities/regina"
+      },
+      {
+        "@type": "ListItem",
+        "position": 43,
+        "name": "Halifax",
+        "url": "https://chloride.ca/cities/halifax"
+      },
+      {
+        "@type": "ListItem",
+        "position": 44,
+        "name": "Moncton",
+        "url": "https://chloride.ca/cities/moncton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 45,
+        "name": "Fredericton",
+        "url": "https://chloride.ca/cities/fredericton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 46,
+        "name": "Saint John",
+        "url": "https://chloride.ca/cities/saint-john"
+      },
+      {
+        "@type": "ListItem",
+        "position": 47,
+        "name": "St. John's",
+        "url": "https://chloride.ca/cities/st-johns"
+      },
+      {
+        "@type": "ListItem",
+        "position": 48,
+        "name": "Charlottetown",
+        "url": "https://chloride.ca/cities/charlottetown"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to my city?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We deliver to major cities in every province and to the territories. Bulk, liquid and bagged chloride is shipped on contract or on demand — select your city to see the products and applications we supply locally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast can you deliver?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quote turnaround is same-day, and delivery is scheduled to your site or depot based on product, volume and location. Seasonal contracts lock in supply ahead of the winter de-icing season."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is pricing the same in every city?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pricing is by quote and reflects product, format, volume and delivery distance, so it varies by location. Submit your requirements for an accurate city-specific quote."
+        }
+      }
+    ]
+  }
+]

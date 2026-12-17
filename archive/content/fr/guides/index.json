@@ -1,0 +1,1324 @@
+{
+  "url": "https://chloride.ca/fr/guides",
+  "path": "/fr/guides",
+  "language": "fr-CA",
+  "kind": "Directory",
+  "source": "site/fr/guides/index.html",
+  "sha256": "c00595bcecf2fcf6e53c868cc3b5157df2289d483fed5af44440bb482f492cf3",
+  "title": "Guides et ressources sur le chlorure | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Guides pratiques pour choisir, appliquer et entreposer le chlorure pour le déglaçage, l'abat-poussière et le traitement des eaux."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Guides et ressources sur le chlorure"
+    },
+    {
+      "property": "og:description",
+      "content": "Guides pratiques pour choisir, appliquer et entreposer le chlorure pour le déglaçage, l'abat-poussière et le traitement des eaux."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/guides"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Guides et ressources sur le chlorure"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Guides pratiques pour choisir, appliquer et entreposer le chlorure pour le déglaçage, l'abat-poussière et le traitement des eaux."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/guides"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/guides"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/guides"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/guides"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides et ressources",
+          "item": "https://chloride.ca/fr/guides"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Guides et ressources",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Chlorure de calcium ou de magnésium",
+          "url": "https://chloride.ca/fr/guides/cacl2-vs-mgcl2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Taux de couverture des fondants",
+          "url": "https://chloride.ca/fr/guides/couverture-deglacant"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Déglaçant liquide ou en flocons",
+          "url": "https://chloride.ca/fr/guides/liquide-vs-flocons"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Comment appliquer l'abat-poussière",
+          "url": "https://chloride.ca/fr/guides/guide-abat-poussiere"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Guide du sel adoucisseur",
+          "url": "https://chloride.ca/fr/guides/guide-sel-adoucisseur"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Sel de voirie ou chlorure de calcium",
+          "url": "https://chloride.ca/fr/guides/sel-voirie-vs-calcium"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Entreposage et manutention du chlorure",
+          "url": "https://chloride.ca/fr/guides/entreposage-manutention"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Taux d'application des déglaçants",
+          "url": "https://chloride.ca/fr/guides/taux-application"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment ces guides m’aident-ils à choisir un produit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque guide compare les grades, les taux de couverture et les usages — calcium contre magnésium, liquide contre flocons, sel de voirie contre calcium, taux d’application et entreposage — pour adapter le bon chlorure à votre température, surface et budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les taux d’application sont-ils propres au Canada ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les conseils de couverture et de taux d’application reflètent les conditions et surfaces hivernales canadiennes. Pour une recommandation propre à votre site, envoyez vos besoins et nous vous conseillons sur le grade et le taux."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que faire après avoir lu un guide ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque guide renvoie aux pages produits correspondantes et à une demande de soumission. Une fois le grade et le format connus, demandez une soumission pour un prix le jour même et une livraison partout au Canada."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Guides et ressources"
+    },
+    {
+      "tag": "h2",
+      "text": "Chlorure de calcium ou de magnésium"
+    },
+    {
+      "tag": "h2",
+      "text": "Taux de couverture des fondants"
+    },
+    {
+      "tag": "h2",
+      "text": "Déglaçant liquide ou en flocons"
+    },
+    {
+      "tag": "h2",
+      "text": "Comment appliquer l'abat-poussière"
+    },
+    {
+      "tag": "h2",
+      "text": "Guide du sel adoucisseur"
+    },
+    {
+      "tag": "h2",
+      "text": "Sel de voirie ou chlorure de calcium"
+    },
+    {
+      "tag": "h2",
+      "text": "Entreposage et manutention du chlorure"
+    },
+    {
+      "tag": "h2",
+      "text": "Taux d'application des déglaçants"
+    },
+    {
+      "tag": "h2",
+      "text": "Guides pratiques sur le chlorure"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Guides et ressources"
+        },
+        {
+          "tag": "h1",
+          "text": "Guides et ressources"
+        },
+        {
+          "tag": "p",
+          "text": "Des conseils pratiques pour choisir, appliquer et entreposer les produits de chlorure — écrits pour ceux qui les commandent et les épandent."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Chlorure de calcium ou de magnésium"
+        },
+        {
+          "tag": "p",
+          "text": "Quel déglaçant l'emporte sur la vitesse, la température et la corrosion."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Taux de couverture des fondants"
+        },
+        {
+          "tag": "p",
+          "text": "Combien de produit par mètre carré — et pourquoi le surdosage gaspille."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Déglaçant liquide ou en flocons"
+        },
+        {
+          "tag": "p",
+          "text": "Quand prémouiller à la saumure et quand épandre du solide."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Comment appliquer l'abat-poussière"
+        },
+        {
+          "tag": "p",
+          "text": "Taux, moment et méthode pour le traitement des routes de gravier."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Guide du sel adoucisseur"
+        },
+        {
+          "tag": "p",
+          "text": "Solaire, évaporé, granules et potassium — quoi acheter."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Sel de voirie ou chlorure de calcium"
+        },
+        {
+          "tag": "p",
+          "text": "L'économie et la performance des deux déglaçants les plus courants."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Entreposage et manutention du chlorure"
+        },
+        {
+          "tag": "p",
+          "text": "Garder le produit sec, fluide et sûr toute la saison."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        },
+        {
+          "tag": "div",
+          "text": "Guides"
+        },
+        {
+          "tag": "h2",
+          "text": "Taux d'application des déglaçants"
+        },
+        {
+          "tag": "p",
+          "text": "Un tableau de référence pour routes, stationnements et trottoirs selon la température."
+        },
+        {
+          "tag": "div",
+          "text": "Lire le guide"
+        },
+        {
+          "tag": "div",
+          "text": "→"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Guides pratiques sur le chlorure"
+        },
+        {
+          "tag": "p",
+          "text": "Ces guides répondent aux questions que les acheteurs posent vraiment avant de commander — quel déglaçant agit par grand froid, combien de produit une surface exige réellement, quand utiliser le liquide plutôt que les flocons, comment appliquer l’abat-poussière, quel sel adoucisseur acheter, et comment entreposer le chlorure pour qu’il reste fluide. Chacun compare grades, taux de couverture et usages en termes clairs, ancrés dans les conditions hivernales canadiennes plutôt que dans des conseils génériques."
+        },
+        {
+          "tag": "p",
+          "text": "Lus ensemble, les guides bâtissent une connaissance pratique de la famille du chlorure : comment le calcium, le magnésium, le sodium et le potassium diffèrent sur la température, la vitesse, la corrosion et le coût, et comment les combiner en un programme économique. Chaque guide renvoie aux pages produits correspondantes et à une demande de soumission, de sorte qu’une fois le grade et le format connus, l’approvisionnement n’est qu’à une étape — soumission le jour même, livraison partout au Canada, documentation à chaque chargement."
+        },
+        {
+          "tag": "p",
+          "text": "Les conseils ici sont délibérément pratiques plutôt que promotionnels. Taux de couverture, méthodes d’application et entreposage décident réellement si un programme tourne proprement et dans le budget, et bien les maîtriser épargne plus qu’il n’en coûte. Notre équipe conseille sur grade, taux et format pour vos surfaces, climat et équipement."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Comment ces guides m’aident-ils à choisir un produit ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Chaque guide compare les grades, les taux de couverture et les usages — calcium contre magnésium, liquide contre flocons, sel de voirie contre calcium, taux d’application et entreposage — pour adapter le bon chlorure à votre température, surface et budget."
+        },
+        {
+          "tag": "button",
+          "text": "Les taux d’application sont-ils propres au Canada ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Oui. Les conseils de couverture et de taux d’application reflètent les conditions et surfaces hivernales canadiennes. Pour une recommandation propre à votre site, envoyez vos besoins et nous vous conseillons sur le grade et le taux."
+        },
+        {
+          "tag": "button",
+          "text": "Que faire après avoir lu un guide ? +"
+        },
+        {
+          "tag": "p",
+          "text": "Chaque guide renvoie aux pages produits correspondantes et à une demande de soumission. Une fois le grade et le format connus, demandez une soumission pour un prix le jour même et une livraison partout au Canada."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Comment ces guides m’aident-ils à choisir un produit ?",
+      "answer": "Chaque guide compare les grades, les taux de couverture et les usages — calcium contre magnésium, liquide contre flocons, sel de voirie contre calcium, taux d’application et entreposage — pour adapter le bon chlorure à votre température, surface et budget.",
+      "expanded": true
+    },
+    {
+      "question": "Les taux d’application sont-ils propres au Canada ?",
+      "answer": "Oui. Les conseils de couverture et de taux d’application reflètent les conditions et surfaces hivernales canadiennes. Pour une recommandation propre à votre site, envoyez vos besoins et nous vous conseillons sur le grade et le taux.",
+      "expanded": false
+    },
+    {
+      "question": "Que faire après avoir lu un guide ?",
+      "answer": "Chaque guide renvoie aux pages produits correspondantes et à une demande de soumission. Une fois le grade et le format connus, demandez une soumission pour un prix le jour même et une livraison partout au Canada.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_1anpfeivb_-panel-0",
+        "id": "_R_1anpfeivb_-btn-0"
+      },
+      "label": "Comment ces guides m’aident-ils à choisir un produit ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_1anpfeivb_-panel-1",
+        "id": "_R_1anpfeivb_-btn-1"
+      },
+      "label": "Les taux d’application sont-ils propres au Canada ? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_1anpfeivb_-panel-2",
+        "id": "_R_1anpfeivb_-btn-2"
+      },
+      "label": "Que faire après avoir lu un guide ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/guides/cacl2-vs-mgcl2.webp",
+      "attributes": {
+        "alt": "Comparaison des déglaçants chlorure de calcium et de magnésium, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fcacl2-vs-mgcl2.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/ice-melt-coverage.webp",
+      "attributes": {
+        "alt": "Fondant épandu sur une surface hivernale, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/liquid-vs-flake.webp",
+      "attributes": {
+        "alt": "Saumure de chlorure liquide ou déglaçant solide en flocons, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fliquid-vs-flake.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/dust-control-howto.webp",
+      "attributes": {
+        "alt": "Application de chlorure de magnésium pour l’abat-poussière, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fdust-control-howto.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/water-softener-salt-guide.webp",
+      "attributes": {
+        "alt": "Grades de sel adoucisseur au chlorure de sodium, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fwater-softener-salt-guide.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/road-salt-vs-calcium.webp",
+      "attributes": {
+        "alt": "Sel de voirie en vrac ou chlorure de calcium, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Froad-salt-vs-calcium.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/storage-handling.webp",
+      "attributes": {
+        "alt": "Chlorure en vrac entreposé dans un dépôt de sel couvert, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fstorage-handling.webp&w=3840&q=75"
+      }
+    },
+    {
+      "original": "/images/guides/application-rates.webp",
+      "attributes": {
+        "alt": "Application de déglaçant sur routes et trottoirs, Canada",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:768px) 100vw, 560px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fapplication-rates.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Chlorure de calcium ou de magnésium Quel déglaçant l'emporte sur la vitesse, la température et la corrosion. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/cacl2-vs-mgcl2"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Taux de couverture des fondants Combien de produit par mètre carré — et pourquoi le surdosage gaspille. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/couverture-deglacant"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Déglaçant liquide ou en flocons Quand prémouiller à la saumure et quand épandre du solide. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/liquide-vs-flocons"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Comment appliquer l'abat-poussière Taux, moment et méthode pour le traitement des routes de gravier. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/guide-abat-poussiere"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Guide du sel adoucisseur Solaire, évaporé, granules et potassium — quoi acheter. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/guide-sel-adoucisseur"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Sel de voirie ou chlorure de calcium L'économie et la performance des deux déglaçants les plus courants. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/sel-voirie-vs-calcium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Entreposage et manutention du chlorure Garder le produit sec, fluide et sûr toute la saison. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/entreposage-manutention"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides Taux d'application des déglaçants Un tableau de référence pour routes, stationnements et trottoirs selon la température. Lire le guide →",
+      "attributes": {
+        "href": "/fr/guides/taux-application"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_1anpfeivb_-btn-0",
+    "_R_1anpfeivb_-panel-0",
+    "_R_1anpfeivb_-btn-1",
+    "_R_1anpfeivb_-panel-1",
+    "_R_1anpfeivb_-btn-2",
+    "_R_1anpfeivb_-panel-2"
+  ],
+  "highlights": []
+}

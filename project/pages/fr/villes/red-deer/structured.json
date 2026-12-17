@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Red Deer",
+        "item": "https://chloride.ca/fr/villes/red-deer"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Red Deer",
+    "description": "L'approvisionnement hivernal de Red Deer tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Alberta. Localement, à mi-chemin sur la QEII entre Calgary et Edmonton, Red Deer connaît un hiver froid et une saison d'abat-poussière.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Red Deer, Alberta"
+    },
+    "url": "https://chloride.ca/fr/villes/red-deer"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Red Deer",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Red Deer",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Red Deer ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Red Deer et partout au Alberta, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Red Deer ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Red Deer, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -18 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

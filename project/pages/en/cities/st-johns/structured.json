@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "St. John's",
+        "item": "https://chloride.ca/cities/st-johns"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in St. John's",
+    "description": "Chloride.ca keeps St. John's, Newfoundland and Labrador stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, St. John's North Atlantic storms and famous freeze-thaw make responsive bulk delivery the priority.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "St. John's, Newfoundland and Labrador"
+    },
+    "url": "https://chloride.ca/cities/st-johns"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "St. John's",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "St. John's",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to St. John's?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. St. John's and the rest of Newfoundland and Labrador are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for St. John's's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In St. John's, rock salt and NaCl usually fit best given the -9 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kelowna",
+        "item": "https://chloride.ca/cities/kelowna"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Kelowna",
+    "description": "For Kelowna, British Columbia, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Okanagan cold snaps to −5 °C give Kelowna a real winter while dry summers add interior dust-control demand.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Kelowna, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/kelowna"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Kelowna",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kelowna",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Kelowna?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Kelowna and throughout British Columbia, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Kelowna's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Kelowna, we typically recommend rock salt and NaCl — matched to your spreader, storage and the -5 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

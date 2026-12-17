@@ -1,0 +1,1008 @@
+{
+  "url": "https://chloride.ca/guides/ice-melt-coverage",
+  "path": "/guides/ice-melt-coverage",
+  "language": "en-CA",
+  "kind": "Guide",
+  "source": "site/guides/ice-melt-coverage/index.html",
+  "sha256": "2f2f1ee77353f685f161e9e5abb0bbf9333bcdbaa7c84f4060737c80e05b9aba",
+  "title": "Ice Melt Coverage Rates | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "How much product per square metre — and why over-applying wastes money. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Ice Melt Coverage Rates"
+    },
+    {
+      "property": "og:description",
+      "content": "How much product per square metre — and why over-applying wastes money. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/guides/ice-melt-coverage"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Ice Melt Coverage Rates"
+    },
+    {
+      "name": "twitter:description",
+      "content": "How much product per square metre — and why over-applying wastes money. A practical chloride guide from Chloride.ca — bulk and bagged supply across Canada."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/guides/ice-melt-coverage"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/guides/ice-melt-coverage"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/guides/couverture-deglacant"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/guides/ice-melt-coverage"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides & Resources",
+          "item": "https://chloride.ca/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ice Melt Coverage Rates",
+          "item": "https://chloride.ca/guides/ice-melt-coverage"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Ice Melt Coverage Rates",
+      "description": "Coverage rate is where most ice-melt budgets quietly leak: operators reach for a heavy hand, and the extra product does not melt faster — it over-dilutes, refreezes and scatters off the surface. How far a bag or tonne actually goes depends on the product, the temperature and the condition of the ice you are treating, and getting the rate right cuts both cost and surface damage. The figures below are starting points for CaCl₂, rock salt and blended ice melt; the right number for your site depends on how cold it gets, how much traffic packs the ice, and whether you are maintaining a clear surface or recovering a frozen one.",
+      "inLanguage": "en-CA",
+      "author": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Chloride.ca",
+        "url": "https://chloride.ca"
+      },
+      "mainEntityOfPage": "https://chloride.ca/guides/ice-melt-coverage"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Ice Melt Coverage Rates"
+    },
+    {
+      "tag": "h2",
+      "text": "Typical spread rates"
+    },
+    {
+      "tag": "h2",
+      "text": "Why less is often more"
+    },
+    {
+      "tag": "h2",
+      "text": "Temperature changes the math"
+    },
+    {
+      "tag": "h2",
+      "text": "Plan the season, not the storm"
+    },
+    {
+      "tag": "h2",
+      "text": "Matching product to your spreader"
+    },
+    {
+      "tag": "h2",
+      "text": "Need a quote on bulk or bagged chloride?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Guides & Resources"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Ice Melt Coverage Rates"
+        },
+        {
+          "tag": "h1",
+          "text": "Ice Melt Coverage Rates"
+        },
+        {
+          "tag": "p",
+          "text": "Coverage rate is where most ice-melt budgets quietly leak: operators reach for a heavy hand, and the extra product does not melt faster — it over-dilutes, refreezes and scatters off the surface. How far a bag or tonne actually goes depends on the product, the temperature and the condition of the ice you are treating, and getting the rate right cuts both cost and surface damage. The figures below are starting points for CaCl₂, rock salt and blended ice melt; the right number for your site depends on how cold it gets, how much traffic packs the ice, and whether you are maintaining a clear surface or recovering a frozen one."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Typical spread rates"
+        },
+        {
+          "tag": "p",
+          "text": "As a starting reference, CaCl₂ ice melt covers roughly 20–35 g/m² for routine maintenance, rising for bonded or packed ice and for the coldest days. Rock salt needs noticeably more product per square metre to do the same job and works only in a narrower, warmer temperature band. Liquid and brine are measured in litres per square metre rather than grams, but the principle is the same — match the dose to the ice, not to the worst storm of the year."
+        },
+        {
+          "tag": "h2",
+          "text": "Why less is often more"
+        },
+        {
+          "tag": "p",
+          "text": "A thin, even spread melts faster than a heavy pile. Piled product over-dilutes the meltwater, which then refreezes once the concentration drops, and loose granules bounce and scatter off the pavement before they ever activate. Pre-wetting solids with brine keeps them on the surface and starts the melt sooner, so you use less material for the same result. Calibrating your spreader once at the start of the season pays for itself in product saved."
+        },
+        {
+          "tag": "h2",
+          "text": "Temperature changes the math"
+        },
+        {
+          "tag": "p",
+          "text": "The colder it gets, the more product any de-icer needs to keep working, and the faster a low-temperature grade earns its place. Above −7 °C a light rate of plain salt clears most events; as the mercury drops toward −15 °C and below, shifting to CaCl₂ at a measured rate melts more ice per kilogram than piling on salt that has already lost most of its punch."
+        },
+        {
+          "tag": "h2",
+          "text": "Plan the season, not the storm"
+        },
+        {
+          "tag": "p",
+          "text": "Estimating annual volume from realistic per-event rates — rather than from your heaviest day — keeps storage sized correctly and avoids both shortfalls and a yard full of caking product in spring. Chloride.ca supplies CaCl₂, blended ice melt and plain salt in bulk, tote and bagged formats on seasonal contract, so coverage planning and resupply stay on one account."
+        },
+        {
+          "tag": "h2",
+          "text": "Matching product to your spreader"
+        },
+        {
+          "tag": "p",
+          "text": "Coverage numbers only hold if your spreader actually delivers them, so calibrate it to the product you are using — CaCl₂ flake, blended ice melt and plain salt all flow differently, and a setting dialled in for salt will over-apply a denser calcium grade. Check the spread pattern for even left-to-right distribution rather than a heavy centre stripe, and re-check after any change in product or humidity. A few minutes of calibration at the start of the season turns a coverage-rate target on paper into real, repeatable application on the ground, and it is the single cheapest way to stop wasting de-icer."
+        },
+        {
+          "tag": "div",
+          "text": "Related products"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂ + NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Ice Melt Blend"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Calcium Chloride"
+        },
+        {
+          "tag": "div",
+          "text": "Related guides"
+        },
+        {
+          "tag": "a",
+          "text": "Calcium vs Magnesium Chloride"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "Liquid vs Flake De-Icer"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "How to Apply Dust Control"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        },
+        {
+          "tag": "a",
+          "text": "Water Softener Salt Guide"
+        },
+        {
+          "tag": "a",
+          "text": "→"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Need a quote on bulk or bagged chloride?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the product, volume and delivery point. Most quotes go out the same business day."
+        },
+        {
+          "tag": "a",
+          "text": "Request a Quote"
+        },
+        {
+          "tag": "a",
+          "text": "Call 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/guides/ice-melt-coverage.webp",
+      "attributes": {
+        "alt": "Ice melt spread on a winter surface, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fguides%2Fice-melt-coverage.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/guides/couverture-deglacant"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/guides/couverture-deglacant"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Guides & Resources",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ + NaCl Ice Melt Blend",
+      "attributes": {
+        "href": "/products/ice-melt-blend"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Calcium vs Magnesium Chloride →",
+      "attributes": {
+        "href": "/guides/cacl2-vs-mgcl2"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Liquid vs Flake De-Icer →",
+      "attributes": {
+        "href": "/guides/liquid-vs-flake"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "How to Apply Dust Control →",
+      "attributes": {
+        "href": "/guides/dust-control-howto"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Water Softener Salt Guide →",
+      "attributes": {
+        "href": "/guides/water-softener-salt-guide"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Call 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content"
+  ],
+  "highlights": [
+    "CaCl₂",
+    "20",
+    "35",
+    "−7 °C",
+    "−15 °C",
+    "CaCl₂",
+    "CaCl₂",
+    "CaCl₂"
+  ]
+}

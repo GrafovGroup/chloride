@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Halifax",
+        "item": "https://chloride.ca/cities/halifax"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Halifax",
+    "description": "For Halifax, Nova Scotia, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Halifax's coastal freeze-thaw and harbour infrastructure favour responsive delivery and corrosion-aware grades.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Halifax, Nova Scotia"
+    },
+    "url": "https://chloride.ca/cities/halifax"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Halifax",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Halifax",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Halifax?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Halifax and throughout Nova Scotia, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Halifax's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Halifax, we typically recommend rock salt and NaCl — matched to your spreader, storage and the -8 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

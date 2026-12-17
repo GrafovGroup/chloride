@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Calcium Chloride",
+        "item": "https://chloride.ca/products/calcium-chloride"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Calcium Chloride Supplier in Canada",
+    "description": "Calcium chloride (CaCl₂) is the highest-performing chloride de-icer we supply. Because it is hygroscopic and dissolves exothermically — releasing heat as it goes into solution — it begins melting ice on contact and keeps working in temperatures where rock salt has long since stopped. For Canadian winters that routinely drop below −20 °C, that margin is the difference between a clear surface and a dangerous refreeze.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/calcium-chloride",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is calcium chloride ice melt the right choice for my site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If your sites see −20 °C or colder, yes — calcium chloride ice melt keeps working long after plain salt has quit, and ice melt with calcium chloride clears bonded ice faster because the dissolve is exothermic. For milder climates a blended product often costs less per event; our team will match the grade to your coldest week, not your average one."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How low a temperature does calcium chloride work to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Calcium chloride stays effective down to about −32 °C (−25 °F) — lower than sodium chloride (−9 °C) or magnesium chloride (−15 °C) — which makes it the preferred choice for extreme cold and fast melting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between flake and pellet calcium chloride?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pellet is a higher concentration (90–94%) and rounder, so it bores through packed snow and ice faster; flake (77–80%) is more economical and spreads well over large surfaces. We help you match the grade to your application."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you deliver calcium chloride in bulk across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We ship bulk pneumatic loads, one-tonne totes and palletized bags to every province and territory, with contract volume pricing for municipalities and contractors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is calcium chloride safe for concrete and vegetation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At recommended rates it is widely used on roads and concrete. For sensitive vegetation or newer concrete, magnesium chloride is a lower-corrosion alternative — ask our team for guidance."
+        }
+      }
+    ]
+  }
+]

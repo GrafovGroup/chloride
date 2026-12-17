@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Regina",
+        "item": "https://chloride.ca/cities/regina"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Regina",
+    "description": "When Regina winters bite to -22 °C, ordinary road salt quits — so Chloride.ca keeps local crews supplied with a deep-cold calcium grade that actually melts, alongside bulk salt and bagged product, delivered across Saskatchewan. Locally, Regina's −22 °C cold and the Ring Road keep calcium chloride staged for a long, hard prairie season.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Regina, Saskatchewan"
+    },
+    "url": "https://chloride.ca/cities/regina"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Regina",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Regina",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Regina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Regina and throughout Saskatchewan, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Regina's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Regina, we typically recommend CaCl₂ and MgCl₂ — matched to your spreader, storage and the -22 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

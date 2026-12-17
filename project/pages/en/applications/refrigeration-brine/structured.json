@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Refrigeration & Brine",
+        "item": "https://chloride.ca/applications/refrigeration-brine"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Refrigeration & Brine",
+    "description": "CaCl₂ brine is the secondary coolant of choice for industrial refrigeration — ice rinks, cold storage, food and beverage plants and process cooling — because it stays liquid and carries heat well far below 0 °C. Chloride.ca supplies CaCl₂ for brine make-up and top-up in bulk and bagged formats across Canada. In a refrigeration loop the brine is not a consumable to be bought on price — its concentration and purity set the freeze point and protect the equipment — so the priority is consistent, documented product delivered the same way every time, which is exactly how we supply brine-grade CaCl₂.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/refrigeration-brine"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What concentration of CaCl₂ brine do I need?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your target temperature — a CaCl₂ brine can stay liquid to about −40 °C near 29% concentration. We help set and maintain the right specific gravity for your system."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply CaCl₂ for ice rinks and cold storage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — bulk and bagged CaCl₂ for brine make-up and top-up ships across Canada, with documentation and concentration guidance."
+        }
+      }
+    ]
+  }
+]

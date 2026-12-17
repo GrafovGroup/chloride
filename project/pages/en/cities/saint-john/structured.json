@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Saint John",
+        "item": "https://chloride.ca/cities/saint-john"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Saint John",
+    "description": "Winter supply for Saint John is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout New Brunswick. Locally, Saint John's Bay of Fundy fog and steep harbour streets pair coastal humidity with real ice grades.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Saint John, New Brunswick"
+    },
+    "url": "https://chloride.ca/cities/saint-john"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Saint John",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saint John",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Saint John?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Saint John and throughout New Brunswick, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Saint John's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Saint John, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -13 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

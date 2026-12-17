@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de potassium",
+        "item": "https://chloride.ca/fr/produits/chlorure-de-potassium"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de chlorure de potassium au Canada",
+    "description": "Le chlorure de potassium (KCl) est le spécialiste de la famille du chlorure, choisi là où le sodium doit être écarté. Comme sel adoucisseur, il remplace directement le chlorure de sodium mais n'ajoute aucun sodium à l'eau adoucie — la raison pour laquelle on le spécifie pour les ménages à régime hyposodé, les jardins arrosés à l'eau adoucie et les sites limités en sodium dans leurs eaux usées. Le KCl n'apporte aucun sodium au rejet et s'expédie en granules, en sacs et en vrac, avec un grade alimentaire à 99 % de pureté. Sa masse molaire est de 74,55 g/mol, apportant du potassium avec l'ion chlorure.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/chlorure-de-potassium",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pourquoi utiliser le chlorure de potassium plutôt que le sodium dans un adoucisseur ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le chlorure de potassium n'ajoute aucun sodium à l'eau adoucie; on le choisit donc pour l'usage hyposodé, l'arrosage de plantes sensibles et là où les règles limitent le sodium dans les eaux usées. Il coûte plus cher mais écarte le sodium."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Votre chlorure de potassium est-il de qualité alimentaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nous fournissons un chlorure de potassium de qualité alimentaire conforme aux normes de pureté reconnues, distinct du grade technique, avec certificat d'analyse pour les transformateurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le chlorure de potassium peut-il servir en agriculture ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — comme apport de potasse, il fournit du potassium, un nutriment essentiel. Nous l'offrons en grade agricole, en quantités ensachées et en vrac."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le chlorure de potassium partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — granules pour adoucisseurs et produit ensaché ou en vrac pour le traitement, l'alimentaire et la ferme, expédié partout au pays avec documentation."
+        }
+      }
+    ]
+  }
+]

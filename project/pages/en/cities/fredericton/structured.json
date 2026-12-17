@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Fredericton",
+        "item": "https://chloride.ca/cities/fredericton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Fredericton",
+    "description": "For Fredericton and New Brunswick, Chloride.ca pairs bulk road salt with fast calcium chloride for the -15 °C stretches — every format, on contract or on demand. Locally, Fredericton's river-valley cold and provincial-capital campuses run tidy, documented winter accounts.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Fredericton, New Brunswick"
+    },
+    "url": "https://chloride.ca/cities/fredericton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Fredericton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fredericton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Fredericton?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Fredericton and the rest of New Brunswick are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Fredericton's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Fredericton, CaCl₂ and rock salt usually fit best given the -15 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

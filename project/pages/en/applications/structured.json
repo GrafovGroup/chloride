@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Chloride Applications",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "De-Icing & Ice Melt",
+        "url": "https://chloride.ca/applications/de-icing"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Dust Control",
+        "url": "https://chloride.ca/applications/dust-control"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Water Treatment",
+        "url": "https://chloride.ca/applications/water-treatment"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Industrial Processing",
+        "url": "https://chloride.ca/applications/industrial"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Food-Grade Chloride",
+        "url": "https://chloride.ca/applications/food-grade"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Concrete & Construction",
+        "url": "https://chloride.ca/applications/concrete"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Refrigeration & Brine",
+        "url": "https://chloride.ca/applications/refrigeration-brine"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Desiccant & Drying",
+        "url": "https://chloride.ca/applications/desiccant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are the main uses for chloride products?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The four largest are winter de-icing, dust control on unpaved surfaces, water treatment and brine, and industrial processes such as concrete acceleration, refrigeration brine and desiccant drying. Each uses a different grade and format."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for dust control?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Calcium chloride and magnesium chloride are the standard dust suppressants. They draw moisture from the air to keep gravel roads and lots bound, reducing dust and washboarding through the dry season."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the same product be used for more than one application?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often, yes — calcium chloride, for example, is used for de-icing, dust control and concrete. We match grade, purity and format to each application so you get the right specification for the job."
+        }
+      }
+    ]
+  }
+]

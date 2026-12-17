@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Fredericton",
+        "item": "https://chloride.ca/fr/villes/fredericton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Fredericton",
+    "description": "Pour Fredericton et le Nouveau-Brunswick, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -15 °C — tous les formats, sur contrat ou à la demande. Localement, le froid de la vallée fluviale de Fredericton et ses campus de capitale mènent des comptes hivernaux soignés.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Fredericton, New Brunswick"
+    },
+    "url": "https://chloride.ca/fr/villes/fredericton"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Fredericton",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fredericton",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Fredericton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Fredericton et tout le Nouveau-Brunswick sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Fredericton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Fredericton, CaCl₂ et rock salt conviennent habituellement vu les creux de -15 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

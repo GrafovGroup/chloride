@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Saint-Jean",
+        "item": "https://chloride.ca/fr/villes/saint-john"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Saint-Jean",
+    "description": "L'approvisionnement hivernal de Saint-Jean tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Nouveau-Brunswick. Localement, le brouillard de la baie de Fundy de Saint-Jean et ses rues portuaires escarpées mêlent humidité et vraies pentes glacées.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Saint-Jean, New Brunswick"
+    },
+    "url": "https://chloride.ca/fr/villes/saint-john"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Saint-Jean",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saint-Jean",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Saint-Jean ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Saint-Jean et partout au Nouveau-Brunswick, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Saint-Jean ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Saint-Jean, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -13 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

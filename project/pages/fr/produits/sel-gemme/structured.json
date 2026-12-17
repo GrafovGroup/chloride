@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sel gemme (sel de voirie)",
+        "item": "https://chloride.ca/fr/produits/sel-gemme"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de sel gemme (sel de voirie) au Canada",
+    "description": "Le sel gemme est du chlorure de sodium (NaCl) extrait — le déglaçant qui dégage la majorité des routes, stationnements et trottoirs du Canada chaque hiver. Son attrait tient à une économie simple : c'est le déglaçant le moins cher à la tonne et il fond la glace jusqu'à environ −9 °C, ce qui couvre la plupart des épisodes dans une grande partie du pays. La plage de travail atteint environ −9 °C, avec livraison en vrac à la tonne et sacs de 20 kg sur palettes.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/sel-gemme",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Jusqu'à quelle température agit le sel gemme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le sel gemme fond la glace jusqu'à environ −9 °C. En dessous il ralentit; les équipes des régions froides réservent le chlorure de calcium au grand froid pendant que le sel gemme assure le gros de la saison."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le sel gemme est-il le déglaçant le moins cher ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — à la tonne, le sel gemme est le déglaçant le plus économique, d'où son rôle par défaut pour le travail routier à grand volume au-dessus d'environ −9 °C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Devrais-je prémouiller le sel gemme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le prémouillage à la saumure aide le sel à coller à la route au lieu de rebondir, donc il s'active plus tôt et on en utilise moins. Nous fournissons le sel et la saumure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le sel gemme en vrac et ensaché partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — en vrac pour les cours municipales et d'entrepreneurs et en sacs palettisés pour les propriétés, expédié partout au pays à prix contractuel."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "London",
+        "item": "https://chloride.ca/cities/london"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in London",
+    "description": "In London, Ontario, the everyday mix is salt with a deep-cold reserve on standby — Chloride.ca supplies both, plus dust-control and water-treatment chloride in all formats. Locally, London's snowbelt position off Lake Huron brings lake-effect events that reward keeping calcium chloride on hand.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "London, Ontario"
+    },
+    "url": "https://chloride.ca/cities/london"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "London",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "London",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to London?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to London and across Ontario in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for London's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "London's -11 °C winters generally point to rock salt and NaCl — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

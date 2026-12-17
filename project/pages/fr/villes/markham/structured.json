@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Markham",
+        "item": "https://chloride.ca/fr/villes/markham"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Markham",
+    "description": "L'achat à Markham relève de la proportion, pas de la panique : surtout du déglaçant économique, un peu de grade rapide — Chloride.ca fournit tout l'éventail au Ontario, gammes d'hiver comme d'été. Localement, les campus technologiques de Markham et le réseau artériel maintiennent un déglaçage commercial constant.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Markham, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/markham"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Markham",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Markham",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Markham ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Markham et partout au Ontario, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Markham ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Markham, nous recommandons généralement rock salt et NaCl — selon votre épandeur, votre entreposage et le froid local de -11 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "De-Icing & Ice Melt",
+        "item": "https://chloride.ca/applications/de-icing"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for De-Icing & Ice Melt",
+    "description": "De-icing is the largest single use of chloride in Canada, and the right product keeps roads, parking lots and walkways safe through the worst of winter. Chloride.ca supplies the full de-icing range: salt covers the economical volume work, CaCl₂ cuts the deep cold fast, a magnesium grade keeps corrosion down, and blended ice melter splits the difference — all in bulk, liquid brine and bagged formats, delivered to municipalities, contractors and facilities in every province and territory. Whether you run a municipal road network, a snow-and-ice contract, a commercial property or a single parking lot, the goal is the same — the right de-icer, in the right format, on site before the storm — and the choice between rock salt, CaCl₂ and a blended ice melter comes down to how cold your sites get and what you are clearing.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/de-icing"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best salt for ice melt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For most sites the best ice melt salt is plain rock salt down to about −9 °C — it is the cheapest melt ice melter per tonne. Below that, an ice melter salt blended with CaCl₂ keeps working. Liquid brine applied as a de-icing spray before a storm prevents bonding, and a calibrated de-icing sprayer uses less product than dry spreading."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best ice melt for very cold weather?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CaCl₂ is the strongest cold-weather de-icer — it keeps melting to about −32 °C and releases heat as it dissolves, where salt has stopped working near −7 °C. Many programs run a salt base and reserve CaCl₂ for deep cold and priority surfaces."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply de-icing salt and ice melt across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — salt, CaCl₂, magnesium chloride and blended ice melter ship in bulk, liquid and bagged formats to every province and territory, on seasonal contract for municipalities and contractors or on demand."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What de-icing brine do you supply for roads?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We supply liquid chloride brine for anti-icing and de-icing roads, parking lots and walkways. You get it in bulk or in totes, delivered to municipalities, snow-and-ice contractors and facilities in every province and territory. Spray brine before a storm so ice does not bond to the pavement. Choose the grade by temperature and corrosion: calcium chloride cuts the deep cold fast, and a magnesium grade keeps corrosion down. Request a quote with your volume, location and storage, and we match the grade and format to your routes."
+        }
+      }
+    ]
+  }
+]

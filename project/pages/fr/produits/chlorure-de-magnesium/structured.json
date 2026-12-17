@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de magnésium",
+        "item": "https://chloride.ca/fr/produits/chlorure-de-magnesium"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de chlorure de magnésium au Canada",
+    "description": "Le chlorure de magnésium (MgCl₂) est le membre peu corrosif de la famille du chlorure, prisé là où il faut protéger infrastructures, végétation et béton. Il fait fondre la glace jusqu'à environ −15 °C — plus froid que le sel de voirie, moins que le chlorure de calcium — et plus doucement, ce qui en fait le choix pour les stationnements étagés, le béton neuf, les plantations bordières et les sites sensibles à la corrosion. Efficace jusqu'à environ −15 °C, il est offert en flocons, en liquide à 30 % et en sacs de 20 kg.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/chlorure-de-magnesium",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Le chlorure de magnésium est-il moins corrosif que le calcium ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — il est généralement moins corrosif et plus doux pour le béton, le métal et la végétation, d'où sa préférence pour les stationnements étagés, le béton neuf et les sites avec plantations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pourquoi le chlorure de magnésium sert-il à l'abat-poussière ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il est fortement hygroscopique : il capte l'humidité de l'air et la retient dans une surface de gravier, liant les fines des semaines durant. Une application contrôle la poussière bien plus longtemps que l'arrosage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Jusqu'à quelle température agit-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il fond la glace jusqu'à environ −15 °C — plus froid que le sel de voirie (−9 °C) mais moins que le calcium (−32 °C). Pour le grand froid, on le jumelle souvent au chlorure de calcium."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous le chlorure de magnésium en liquide et en flocons ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — saumure liquide pour pulvérisation et prémouillage et flocons secs pour épandeurs, en vrac, en bac et ensaché partout au Canada à prix contractuel."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Winnipeg",
+        "item": "https://chloride.ca/cities/winnipeg"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Winnipeg",
+    "description": "Deep cold defines winter here, so Chloride.ca builds Winnipeg's supply around the fast-acting CaCl₂ grades for the -23 °C days, backed by economical salt and bagged formats across Manitoba. Locally, Winnipeg's −23 °C deep cold and the Perimeter Highway make calcium chloride non-negotiable for any reliable melt.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Winnipeg, Manitoba"
+    },
+    "url": "https://chloride.ca/cities/winnipeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Winnipeg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Winnipeg",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Winnipeg?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Winnipeg and across Manitoba in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Winnipeg's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Winnipeg's -23 °C winters generally point to CaCl₂ and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

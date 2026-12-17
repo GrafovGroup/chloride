@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de calcium",
+        "item": "https://chloride.ca/fr/produits/chlorure-de-calcium"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de chlorure de calcium au Canada",
+    "description": "Le chlorure de calcium (CaCl₂) est le déglaçant au chlorure le plus performant que nous offrons. Hygroscopique et exothermique — il libère de la chaleur en se dissolvant — il commence à faire fondre la glace au contact et continue de travailler à des températures où le sel gemme a cessé d'agir depuis longtemps. Pour les hivers canadiens qui descendent régulièrement sous −20 °C, cette marge fait la différence entre une surface dégagée et un regel dangereux.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/chlorure-de-calcium",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Jusqu'à quelle température le chlorure de calcium agit-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le chlorure de calcium reste efficace jusqu'à environ −32 °C (−25 °F) — plus bas que le chlorure de sodium (−9 °C) ou de magnésium (−15 °C) — ce qui en fait le choix de prédilection pour le grand froid et la fonte rapide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre flocons et granules ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les granules sont plus concentrés (90–94 %) et arrondis : ils pénètrent plus vite la neige et la glace compactées; les flocons (77–80 %) sont plus économiques et s'épandent bien sur de grandes surfaces. Nous vous aidons à choisir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Livrez-vous le chlorure de calcium en vrac partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous expédions en vrac pneumatique, en bacs d'une tonne et en sacs palettisés dans chaque province et territoire, avec prix par volume pour municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le chlorure de calcium est-il sûr pour le béton et la végétation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aux taux recommandés, il est largement utilisé sur les routes et le béton. Pour la végétation sensible ou le béton récent, le chlorure de magnésium est une option moins corrosive — demandez conseil à notre équipe."
+        }
+      }
+    ]
+  }
+]

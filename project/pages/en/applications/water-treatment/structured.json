@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Water Treatment",
+        "item": "https://chloride.ca/applications/water-treatment"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Water Treatment",
+    "description": "From municipal water plants to commercial softeners, chloride salts keep treated water clean, soft and within spec. Chloride.ca supplies high-purity sodium chloride and potassium chloride for water softening, brine regeneration and process water — in bulk, tote and bagged formats, with certificates of analysis for facilities that have to document what goes into the water. Hardness, flow and discharge rules differ from one site to the next, so the salt you choose — a high-purity sodium chloride for most softeners, or potassium chloride where sodium has to be kept out of the water or the wastewater — should follow the system and the regulations, not just the lowest price per bag.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/water-treatment"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What salt is used in water softeners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most softeners use high-purity NaCl — solar, evaporated or pellet grade. KCl is the low-sodium alternative where sodium intake or discharge matters. We supply both in bagged and bulk quantities with a certificate of analysis where purity is documented."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you supply water-treatment grade chloride with documentation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — NaCl and KCl for water treatment ship nationwide with current Safety Data Sheets and certificates of analysis, suited to municipal plants and commercial facilities."
+        }
+      }
+    ]
+  }
+]

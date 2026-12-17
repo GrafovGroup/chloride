@@ -1,0 +1,480 @@
+[
+  {
+    "path": "/contact",
+    "language": "en-CA",
+    "fields": [
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "tabindex": "-1",
+          "autocomplete": "off",
+          "aria-hidden": "true",
+          "aria-label": "Leave this field blank",
+          "name": "website"
+        },
+        "label": "",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-name",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "name"
+        },
+        "label": "Full name",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-company",
+          "name": "company"
+        },
+        "label": "Company / organization",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-email",
+          "type": "email",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "email"
+        },
+        "label": "Email",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "aria-invalid": "false",
+          "name": "phone"
+        },
+        "label": "Phone",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "contact-message",
+          "name": "message",
+          "rows": "5",
+          "required": "",
+          "minlength": "10",
+          "aria-invalid": "false"
+        },
+        "label": "Details (volume, timing, application)",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit"
+        },
+        "label": "",
+        "text": "Send request",
+        "options": []
+      }
+    ],
+    "attributes": {
+      "novalidate": ""
+    }
+  },
+  {
+    "path": "/fr/contact",
+    "language": "fr-CA",
+    "fields": [
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "tabindex": "-1",
+          "autocomplete": "off",
+          "aria-hidden": "true",
+          "aria-label": "Leave this field blank",
+          "name": "website"
+        },
+        "label": "",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-name",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "name"
+        },
+        "label": "Nom complet",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-company",
+          "name": "company"
+        },
+        "label": "Entreprise / organisation",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-email",
+          "type": "email",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "email"
+        },
+        "label": "Courriel",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "contact-phone",
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "aria-invalid": "false",
+          "name": "phone"
+        },
+        "label": "Téléphone",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "contact-message",
+          "name": "message",
+          "rows": "5",
+          "required": "",
+          "minlength": "10",
+          "aria-invalid": "false"
+        },
+        "label": "Détails (volume, échéancier, application)",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit"
+        },
+        "label": "",
+        "text": "Envoyer la demande",
+        "options": []
+      }
+    ],
+    "attributes": {
+      "novalidate": ""
+    }
+  },
+  {
+    "path": "/fr/demander-une-soumission",
+    "language": "fr-CA",
+    "fields": [
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "tabindex": "-1",
+          "autocomplete": "off",
+          "aria-hidden": "true",
+          "name": "website"
+        },
+        "label": "",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "name": "product",
+          "required": "",
+          "aria-invalid": "false"
+        },
+        "label": "Produit recherché",
+        "text": "",
+        "options": [
+          {
+            "label": "Choisir un produit",
+            "attributes": {
+              "value": "",
+              "disabled": "",
+              "selected": ""
+            }
+          },
+          {
+            "label": "Chlorure de calcium",
+            "attributes": {}
+          },
+          {
+            "label": "Chlorure de magnésium",
+            "attributes": {}
+          },
+          {
+            "label": "Chlorure de sodium",
+            "attributes": {}
+          },
+          {
+            "label": "Chlorure de potassium",
+            "attributes": {}
+          },
+          {
+            "label": "Sel gemme (sel de voirie)",
+            "attributes": {}
+          },
+          {
+            "label": "Fondant mélangé",
+            "attributes": {}
+          }
+        ]
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "name": "volume"
+        },
+        "label": "Volume estimé",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "required": "",
+          "aria-invalid": "false",
+          "name": "deliveryPoint"
+        },
+        "label": "Ville / code postal de livraison",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "required": "",
+          "aria-invalid": "false",
+          "name": "name"
+        },
+        "label": "Nom complet",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "email",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "email"
+        },
+        "label": "Courriel",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "aria-invalid": "false",
+          "name": "phone"
+        },
+        "label": "Téléphone",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "name": "message",
+          "rows": "4",
+          "required": "",
+          "minlength": "10",
+          "aria-invalid": "false"
+        },
+        "label": "Détails (volume, échéancier, application)",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit"
+        },
+        "label": "",
+        "text": "Envoyer la demande",
+        "options": []
+      }
+    ],
+    "attributes": {
+      "novalidate": ""
+    }
+  },
+  {
+    "path": "/request-a-quote",
+    "language": "en-CA",
+    "fields": [
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "tabindex": "-1",
+          "autocomplete": "off",
+          "aria-hidden": "true",
+          "name": "website"
+        },
+        "label": "",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "name": "product",
+          "required": "",
+          "aria-invalid": "false"
+        },
+        "label": "Product of interest",
+        "text": "",
+        "options": [
+          {
+            "label": "Select a product",
+            "attributes": {
+              "value": "",
+              "disabled": "",
+              "selected": ""
+            }
+          },
+          {
+            "label": "Calcium Chloride",
+            "attributes": {}
+          },
+          {
+            "label": "Magnesium Chloride",
+            "attributes": {}
+          },
+          {
+            "label": "Sodium Chloride",
+            "attributes": {}
+          },
+          {
+            "label": "Potassium Chloride",
+            "attributes": {}
+          },
+          {
+            "label": "Rock Salt (Road Salt)",
+            "attributes": {}
+          },
+          {
+            "label": "Ice Melt Blend",
+            "attributes": {}
+          }
+        ]
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "name": "volume"
+        },
+        "label": "Estimated volume",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "required": "",
+          "aria-invalid": "false",
+          "name": "deliveryPoint"
+        },
+        "label": "Delivery city / postal code",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "required": "",
+          "aria-invalid": "false",
+          "name": "name"
+        },
+        "label": "Full name",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "email",
+          "required": "",
+          "aria-invalid": "false",
+          "name": "email"
+        },
+        "label": "Email",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "aria-invalid": "false",
+          "name": "phone"
+        },
+        "label": "Phone",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "name": "message",
+          "rows": "4",
+          "required": "",
+          "minlength": "10",
+          "aria-invalid": "false"
+        },
+        "label": "Details (volume, timing, application)",
+        "text": "",
+        "options": []
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit"
+        },
+        "label": "",
+        "text": "Send request",
+        "options": []
+      }
+    ],
+    "attributes": {
+      "novalidate": ""
+    }
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guelph",
+        "item": "https://chloride.ca/cities/guelph"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Guelph",
+    "description": "For Guelph and Ontario, Chloride.ca pairs bulk road salt with fast calcium chloride for the -12 °C stretches — every format, on contract or on demand. Locally, Guelph's university and food-processing sites run tidy, documentation-first winter programs.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Guelph, Ontario"
+    },
+    "url": "https://chloride.ca/cities/guelph"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Guelph",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guelph",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Guelph?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Guelph and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Guelph's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Guelph, CaCl₂ and rock salt usually fit best given the -12 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

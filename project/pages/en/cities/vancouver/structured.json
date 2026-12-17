@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Vancouver",
+        "item": "https://chloride.ca/cities/vancouver"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Vancouver",
+    "description": "Even with a mild Vancouver winter, the icy mornings come — Chloride.ca supplies event-scale ice melt and low-corrosion grades, plus water-treatment and industrial chloride year-round across British Columbia. Locally, Vancouver's mild, wet winters mean de-icing is occasional and event-driven, with low-corrosion grades favoured near the harbour.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Vancouver, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/vancouver"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Vancouver",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vancouver",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Vancouver?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Vancouver and the rest of British Columbia are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Vancouver's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Vancouver, rock salt and MgCl₂ usually fit best given the 1 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

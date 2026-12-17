@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Rock Salt (Road Salt)",
+        "item": "https://chloride.ca/products/rock-salt"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Rock Salt (Road Salt) Supplier in Canada",
+    "description": "Rock salt is mined sodium chloride (NaCl) — the de-icer that clears the majority of Canada's roads, parking lots and sidewalks every winter. Its appeal is simple economics: it is the lowest-cost de-icer per tonne and melts ice effectively down to about −9 °C, which covers most events through much of the country. Working range runs to about −9 °C, with bulk delivery by the tonne and 20 kg bags on pallets.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/rock-salt",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How cold does salt work to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "salt melts ice effectively to about −9 °C. Below that it slows down, so crews in cold regions reserve calcium chloride for deep cold while salt handles the bulk of the season."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is salt the cheapest de-icer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — per tonne, salt is the most economical de-icer, which is why it is the default for high-volume road and lot work above about −9 °C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I pre-wet salt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pre-wetting with brine helps salt stick to the road instead of bouncing and scattering, so it activates sooner and you use less. We supply both the salt and liquid brine."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you deliver bulk and bagged salt across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — bulk for municipal and contractor yards and palletized bags for properties, shipped to every province and territory on contract pricing."
+        }
+      }
+    ]
+  }
+]

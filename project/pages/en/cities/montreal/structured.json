@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Montreal",
+        "item": "https://chloride.ca/cities/montreal"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Montreal",
+    "description": "For Montreal and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -14 °C stretches — every format, on contract or on demand. Locally, Montréal's bridges, the Métropolitaine and dense street grid drive one of Canada's heaviest municipal de-icing programs.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Montreal, Quebec"
+    },
+    "url": "https://chloride.ca/cities/montreal"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Montreal",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montreal",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Montreal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Montreal and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Montreal's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Montreal, CaCl₂ and rock salt usually fit best given the -14 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

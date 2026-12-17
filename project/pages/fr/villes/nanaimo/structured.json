@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Nanaimo",
+        "item": "https://chloride.ca/fr/villes/nanaimo"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Nanaimo",
+    "description": "Pour Nanaimo, le chlorure d'hiver est un à-côté et le chlorure de procédé est l'affaire à l'année — Chloride.ca fournit les deux au Colombie-Britannique. Localement, les hivers insulaires doux de Nanaimo gardent le déglaçage léger, l'humidité marine influençant l'entreposage.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Nanaimo, British Columbia"
+    },
+    "url": "https://chloride.ca/fr/villes/nanaimo"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Nanaimo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nanaimo",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Nanaimo ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Nanaimo et partout au Colombie-Britannique, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Nanaimo ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Nanaimo, nous recommandons généralement rock salt et MgCl₂ — selon votre épandeur, votre entreposage et le froid local de 1 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

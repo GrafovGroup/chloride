@@ -1,0 +1,82 @@
+# Chloride Supplier in Ottawa, ON | Chloride.ca
+
+en-CA · `https://chloride.ca/cities/ottawa`
+
+Home / Cities / Ottawa
+
+## Chloride Supplier in Ottawa, Ontario
+
+Ottawa operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Ontario. Locally, the capital's long freeze and the Queensway corridor mean steady winter volume and a real role for liquid pre-wetting.
+
+Get a quote
+
+---
+
+### De-icing through a Ottawa winter
+
+Down to -15 °C, crews here stretch the economical grades across most events and bring out the fast ice melt only for the coldest stretches and stubborn pack.
+
+### The Ottawa order book
+
+As a major centre of roughly 1.0 million people, ottawa's busy road and lot network drives a complete winter program — volume salt, brine and priority-surface chloride — that we contract through the season. Every load ships with a current SDS and certificate of analysis, with delivery to Ottawa and the surrounding region.
+
+### Recommended products
+
+CaCl₂<br>
+Calcium Chloride<br>
+NaCl<br>
+Rock Salt (Road Salt)<br>
+NaCl<br>
+Sodium Chloride<br>
+De-Icing & Ice Melt<br>
+Water Treatment
+
+### Frequently asked questions
+
+**Do you deliver chloride to Ottawa? –**
+
+Yes. Chloride ships to Ottawa and across Ontario in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs.
+
+**Which chloride is best for Ottawa's winters? +**
+
+Ottawa's -15 °C winters generally point to CaCl₂ and rock salt — and we'll match grade, format and delivery to how you spread and store it.
+
+Ontario<br>
+Toronto<br>
+Mississauga<br>
+Brampton<br>
+Hamilton<br>
+London<br>
+Markham
+
+---
+
+### Need a quote on bulk or bagged chloride?
+
+Tell us the product, volume and delivery point. Most quotes go out the same business day.
+
+Request a Quote<br>
+Call 1-833-40-CHLOR
+
+## Images
+
+- Chloride supply and winter de-icing in Ottawa, Ontario, Canada `/images/cities/ottawa.webp`
+
+## Links
+
+- Home `/`
+- Cities `/cities`
+- Get a quote `/request-a-quote`
+- CaCl₂ Calcium Chloride `/products/calcium-chloride`
+- NaCl Rock Salt (Road Salt) `/products/rock-salt`
+- NaCl Sodium Chloride `/products/sodium-chloride`
+- De-Icing & Ice Melt `/applications/de-icing`
+- Water Treatment `/applications/water-treatment`
+- Toronto `/cities/toronto`
+- Mississauga `/cities/mississauga`
+- Brampton `/cities/brampton`
+- Hamilton `/cities/hamilton`
+- London `/cities/london`
+- Markham `/cities/markham`
+- Request a Quote `/request-a-quote`
+- Call 1-833-40-CHLOR `tel:18334024567`

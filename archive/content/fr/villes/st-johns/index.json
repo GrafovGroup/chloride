@@ -1,0 +1,1040 @@
+{
+  "url": "https://chloride.ca/fr/villes/st-johns",
+  "path": "/fr/villes/st-johns",
+  "language": "fr-CA",
+  "kind": "City",
+  "source": "site/fr/villes/st-johns/index.html",
+  "sha256": "cfa890871ac34227e15d09c83ff683b7e0dac175934146be079a427a456d9870",
+  "title": "Fournisseur de chlorure à Saint-Jean (T.-N.) (NL) | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Livraison de chlorure en vrac, liquide et ensaché à Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) — sel de déglaçage, chlorure de calcium et de magnésium."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Fournisseur de chlorure à Saint-Jean (T.-N.) (NL)"
+    },
+    {
+      "property": "og:description",
+      "content": "Livraison de chlorure en vrac, liquide et ensaché à Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) — sel de déglaçage, chlorure de calcium et de magnésium."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/fr/villes/st-johns"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Fournisseur de chlorure à Saint-Jean (T.-N.) (NL)"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Livraison de chlorure en vrac, liquide et ensaché à Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) — sel de déglaçage, chlorure de calcium et de magnésium."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/fr/villes/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/cities/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/villes/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/cities/st-johns"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://chloride.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://chloride.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Saint-Jean (T.-N.)",
+          "item": "https://chloride.ca/fr/villes/st-johns"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Approvisionnement en chlorure à Saint-Jean (T.-N.)",
+      "description": "Chloride.ca garde Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les tempêtes de l'Atlantique Nord de Saint-Jean et son gel-dégel célèbre font de la livraison réactive la priorité.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Saint-Jean (T.-N.), Newfoundland and Labrador"
+      },
+      "url": "https://chloride.ca/fr/villes/st-johns"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Place",
+      "name": "Saint-Jean (T.-N.)",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Saint-Jean (T.-N.)",
+        "addressCountry": "CA"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Livrez-vous du chlorure à Saint-Jean (T.-N.) ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Saint-Jean (T.-N.) et tout le Terre-Neuve-et-Labrador sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel chlorure convient aux hivers de Saint-Jean (T.-N.) ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À Saint-Jean (T.-N.), rock salt et NaCl conviennent habituellement vu les creux de -9 °C; nous confirmons le grade et le format exacts pour votre équipement."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Fournisseur de chlorure à Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador)"
+    },
+    {
+      "tag": "h2",
+      "text": "Comment Saint-Jean (T.-N.) gère la glace"
+    },
+    {
+      "tag": "h2",
+      "text": "Les habitudes d'achat à Saint-Jean (T.-N.)"
+    },
+    {
+      "tag": "h2",
+      "text": "Produits recommandés"
+    },
+    {
+      "tag": "h2",
+      "text": "Questions fréquentes"
+    },
+    {
+      "tag": "h2",
+      "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Accueil"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Villes"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Saint-Jean (T.-N.)"
+        },
+        {
+          "tag": "h1",
+          "text": "Fournisseur de chlorure à Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador)"
+        },
+        {
+          "tag": "p",
+          "text": "Chloride.ca garde Saint-Jean (T.-N.) (Terre-Neuve-et-Labrador) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les tempêtes de l'Atlantique Nord de Saint-Jean et son gel-dégel célèbre font de la livraison réactive la priorité."
+        },
+        {
+          "tag": "a",
+          "text": "Obtenir une soumission"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Comment Saint-Jean (T.-N.) gère la glace"
+        },
+        {
+          "tag": "p",
+          "text": "La plupart des épisodes de glace se situent au-dessus de -9 °C, dans la plage du sel courant; le grade rapide est l'ajout ciblé pour les rares gels intenses."
+        },
+        {
+          "tag": "h2",
+          "text": "Les habitudes d'achat à Saint-Jean (T.-N.)"
+        },
+        {
+          "tag": "p",
+          "text": "Pour une communauté d'environ 110 000 habitants, le gel-dégel et l'air salin définissent la saison atlantique, alors les comptes de Saint-Jean (T.-N.) priorisent la livraison rapide et les grades peu corrosifs. Chaque chargement part avec une FDS à jour et un certificat d'analyse, livré à Saint-Jean (T.-N.) et dans la région."
+        },
+        {
+          "tag": "h2",
+          "text": "Produits recommandés"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Sel gemme (sel de voirie)"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de sodium"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Chlorure de calcium"
+        },
+        {
+          "tag": "a",
+          "text": "Sel de déglaçage et déglaçants"
+        },
+        {
+          "tag": "a",
+          "text": "Traitement des eaux et sel adoucisseur"
+        },
+        {
+          "tag": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "tag": "button",
+          "text": "Livrez-vous du chlorure à Saint-Jean (T.-N.) ? –"
+        },
+        {
+          "tag": "p",
+          "text": "Oui. Saint-Jean (T.-N.) et tout le Terre-Neuve-et-Labrador sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        },
+        {
+          "tag": "button",
+          "text": "Quel chlorure convient aux hivers de Saint-Jean (T.-N.) ? +"
+        },
+        {
+          "tag": "p",
+          "text": "À Saint-Jean (T.-N.), rock salt et NaCl conviennent habituellement vu les creux de -9 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Besoin d'une soumission de chlorure en vrac ou ensaché ?"
+        },
+        {
+          "tag": "p",
+          "text": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même."
+        },
+        {
+          "tag": "a",
+          "text": "Demander une soumission"
+        },
+        {
+          "tag": "a",
+          "text": "Appeler le 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Produits"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "a",
+        "text": "Villes"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Produits"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Zones desservies"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Villes"
+      },
+      {
+        "tag": "div",
+        "text": "Entreprise"
+      },
+      {
+        "tag": "li",
+        "text": "À propos"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés."
+      },
+      {
+        "tag": "a",
+        "text": "English"
+      },
+      {
+        "tag": "a",
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "a",
+        "text": "Conditions"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Aller au contenu"
+      },
+      {
+        "tag": "a",
+        "text": "Appeler"
+      },
+      {
+        "tag": "a",
+        "text": "Demander une soumission"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Livrez-vous du chlorure à Saint-Jean (T.-N.) ?",
+      "answer": "Oui. Saint-Jean (T.-N.) et tout le Terre-Neuve-et-Labrador sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement.",
+      "expanded": true
+    },
+    {
+      "question": "Quel chlorure convient aux hivers de Saint-Jean (T.-N.) ?",
+      "answer": "À Saint-Jean (T.-N.), rock salt et NaCl conviennent habituellement vu les creux de -9 °C; nous confirmons le grade et le format exacts pour votre équipement.",
+      "expanded": false
+    }
+  ],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Menu Produits"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Menu Applications"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Menu Industries"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Menu Guides"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-0",
+        "id": "_R_5dbsnpfeivb_-btn-0"
+      },
+      "label": "Livrez-vous du chlorure à Saint-Jean (T.-N.) ? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_5dbsnpfeivb_-panel-1",
+        "id": "_R_5dbsnpfeivb_-btn-1"
+      },
+      "label": "Quel chlorure convient aux hivers de Saint-Jean (T.-N.) ? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/cities/st-johns.webp",
+      "attributes": {
+        "alt": "Approvisionnement en chlorure et déglaçage hivernal à Saint-Jean (T.-N.), Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fst-johns.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Aller au contenu",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/fr/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/cities/st-johns"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Passer à l’anglais",
+        "href": "/cities/st-johns"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Accueil",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Obtenir une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Sel gemme (sel de voirie)",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Chlorure de sodium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Chlorure de calcium",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Sel de déglaçage et déglaçants",
+      "attributes": {
+        "href": "/fr/applications/deglacage"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Traitement des eaux et sel adoucisseur",
+      "attributes": {
+        "href": "/fr/applications/traitement-des-eaux"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Appeler le 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-calcium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-magnesium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-sodium"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/fr/produits/sel-gemme"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Produits",
+      "attributes": {
+        "href": "/fr/produits"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/fr/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Zones desservies",
+      "attributes": {
+        "href": "/fr/zones-desservies"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/fr/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Villes",
+      "attributes": {
+        "href": "/fr/villes"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "À propos",
+      "attributes": {
+        "href": "/fr/a-propos"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/fr/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Demander une soumission",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/fr/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "English",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Confidentialité",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Conditions",
+      "attributes": {
+        "href": "/fr/conditions"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Appeler",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Appeler 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Demander une soumission →",
+      "attributes": {
+        "href": "/fr/demander-une-soumission"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_5dbsnpfeivb_-btn-0",
+    "_R_5dbsnpfeivb_-panel-0",
+    "_R_5dbsnpfeivb_-btn-1",
+    "_R_5dbsnpfeivb_-panel-1"
+  ],
+  "highlights": [
+    "-9 °C",
+    "110",
+    "000"
+  ]
+}

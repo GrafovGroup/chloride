@@ -1,0 +1,88 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Fondant mélangé",
+        "item": "https://chloride.ca/fr/produits/melange-deglacant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Fournisseur de fondant mélangé au Canada",
+    "description": "Le fondant mélangé jumelle le chlorure de sodium au chlorure de calcium pour se situer entre les deux sur le prix et la performance. Le sel garde le coût bas; le chlorure de calcium étend la plage d'efficacité et accélère la fonte, si bien qu'un seul produit ensaché couvre une plage de conditions plus large que le sel gemme seul — efficace jusqu'à environ −25 °C. Le mélange est formulé pour agir jusqu'à environ −25 °C — entre le sel (−9 °C) et le CaCl₂ pur (−32 °C) — en sacs de 20 kg.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/fr/produits/melange-deglacant",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "De quoi est fait le fondant mélangé ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "C'est un mélange de chlorure de sodium et de chlorure de calcium — le sel garde le coût bas pendant que le chlorure de calcium étend la plage de température et accélère la fonte, efficace jusqu'à environ −25 °C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quand utiliser un mélange plutôt que le sel gemme ou le calcium ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un mélange convient aux sites commerciaux qui veulent un seul produit ensaché tout usage : plus froid et plus rapide que le sel gemme, plus économique et plus facile à manipuler que le calcium pur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le fondant mélangé convient-il aux trottoirs et entrées ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — il s'épand proprement à la main ou à l'épandeur et gère stationnements, escaliers, entrées et trottoirs à partir d'une palette, d'où sa faveur auprès des entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous le fondant mélangé ensaché et en vrac ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — sacs palettisés pour équipes et routes et vrac pour les comptes à plus fort volume, livré partout au pays avec prix contractuel et réapprovisionnement prioritaire."
+        }
+      }
+    ]
+  }
+]

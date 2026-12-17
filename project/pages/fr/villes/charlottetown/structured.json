@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Charlottetown",
+        "item": "https://chloride.ca/fr/villes/charlottetown"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Charlottetown",
+    "description": "Chloride.ca approvisionne Charlottetown et la région du Île-du-Prince-Édouard avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les hivers insulaires de Charlottetown et ses terres rouges mêlent déglaçage municipal et approvisionnement agricole.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Charlottetown, Prince Edward Island"
+    },
+    "url": "https://chloride.ca/fr/villes/charlottetown"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Charlottetown",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Charlottetown",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Charlottetown ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Charlottetown et partout au Île-du-Prince-Édouard, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Charlottetown ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Charlottetown, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -13 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

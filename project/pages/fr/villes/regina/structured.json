@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Regina",
+        "item": "https://chloride.ca/fr/villes/regina"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Regina",
+    "description": "Quand l'hiver de Regina mord jusqu'à -22 °C, le sel ordinaire abandonne — Chloride.ca garde les équipes locales approvisionnées en grade calcium grand-froid qui fond vraiment, avec sel en vrac et produit ensaché, livrés partout au Saskatchewan. Localement, le froid de −22 °C de Regina et son Ring Road gardent le chlorure de calcium prêt pour une longue saison.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Regina, Saskatchewan"
+    },
+    "url": "https://chloride.ca/fr/villes/regina"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Regina",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Regina",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Regina ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Regina et partout au Saskatchewan, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Regina ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Regina, nous recommandons généralement CaCl₂ et MgCl₂ — selon votre épandeur, votre entreposage et le froid local de -22 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

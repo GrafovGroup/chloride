@@ -1,0 +1,10 @@
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+private/
+*.zip
+restores/
+
+recovery-checks/
+*.sha256.local

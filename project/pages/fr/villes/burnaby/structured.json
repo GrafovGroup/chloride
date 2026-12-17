@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Burnaby",
+        "item": "https://chloride.ca/fr/villes/burnaby"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Burnaby",
+    "description": "Même avec un hiver doux à Burnaby, les matins glacés viennent — Chloride.ca fournit le déglaçant à l'échelle de l'événement et les grades peu corrosifs, plus le chlorure industriel à l'année au Colombie-Britannique. Localement, les campus vallonnés de Burnaby et les corridors du SkyTrain exigent un déglaçage réactif les rares matins glacés.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Burnaby, British Columbia"
+    },
+    "url": "https://chloride.ca/fr/villes/burnaby"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Burnaby",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Burnaby",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Burnaby ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Burnaby et tout le Colombie-Britannique sont desservis en vrac, liquide, en bac et ensaché — contrats saisonniers pour municipalités et entrepreneurs, commandes à la demande autrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Burnaby ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À Burnaby, rock salt et MgCl₂ conviennent habituellement vu les creux de 1 °C; nous confirmons le grade et le format exacts pour votre équipement."
+        }
+      }
+    ]
+  }
+]

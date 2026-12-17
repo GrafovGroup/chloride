@@ -1,0 +1,114 @@
+{
+  "paths": 178,
+  "languages": {
+    "en-CA": 89,
+    "fr-CA": 89
+  },
+  "families": {
+    "Home": 2,
+    "About": 2,
+    "Directory": 10,
+    "Application": 16,
+    "City": 96,
+    "Contact": 2,
+    "FAQ": 2,
+    "Legal": 4,
+    "Quote": 2,
+    "Guide": 16,
+    "Industry": 12,
+    "Product": 12,
+    "Delivery": 2
+  },
+  "sitemap": 178,
+  "pairs": 89,
+  "click_depth": {
+    "0": 2,
+    "1": 52,
+    "2": 124
+  },
+  "title_count": 178,
+  "description_count": 178,
+  "h1_count": 178,
+  "headings": 1241,
+  "anchors": 7933,
+  "internal": 7227,
+  "internal_urls": 180,
+  "fragment_links": 180,
+  "link_statuses": {
+    "200": 7227
+  },
+  "fragment_statuses": {
+    "ok": 180
+  },
+  "tel": 706,
+  "images": 222,
+  "original_image_paths": 77,
+  "scripts": 595,
+  "types": {
+    "Organization": 2,
+    "WebSite": 1,
+    "Service": 126,
+    "FAQPage": 150,
+    "BreadcrumbList": 182,
+    "ItemList": 10,
+    "Place": 96,
+    "Article": 16,
+    "Product": 12
+  },
+  "structured_questions": 399,
+  "displayed_questions": 399,
+  "matched_questions": 399,
+  "unique_faq_pairs": 399,
+  "forms": 4,
+  "form_fields": 32,
+  "cities": 96,
+  "emails": {
+    "sales@chloride.ca": 5,
+    "ventes@chloride.ca": 1
+  },
+  "tables": 20,
+  "table_rows": 82,
+  "pricing_mentions": 242,
+  "issues": {
+    "footer-language": 176,
+    "multiple-breadcrumbs": 6,
+    "english-footer-labels": 89,
+    "repeated-title-brand": 4,
+    "article-without-date": 16,
+    "faq-label-to-contact": 12,
+    "offer-without-price": 12,
+    "english-city-product-terms": 42,
+    "different-faq-count": 8
+  },
+  "responses": 2711,
+  "response_statuses": {
+    "301": 10,
+    "200": 2410,
+    "404": 114,
+    "308": 177
+  },
+  "search_entries": 6975,
+  "response_groups": {
+    "Browser code": 28,
+    "Integration": 3,
+    "Missing": 114,
+    "Negotiated WebP": 1155,
+    "Optimizer": 1771,
+    "Page": 178,
+    "Prefetch segment": 108,
+    "Prefetch verified tree": 2621,
+    "Quote choice": 12,
+    "React route": 190,
+    "React tree": 190,
+    "Redirect": 187,
+    "Resource": 228,
+    "WWW alias": 178,
+    "WWW quote choice": 12
+  },
+  "review_candidates": 66,
+  "aliases_with_matching_body": 202,
+  "exports": {
+    "json": 188,
+    "md": 178
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "quote": "/request-a-quote",
+  "quoteLabel": "Request a Quote",
+  "widths": [
+    32,
+    48,
+    64,
+    96,
+    128,
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920,
+    2048,
+    3840
+  ],
+  "viewAll": "View all",
+  "groups": [
+    {
+      "key": "products",
+      "hub": "/products",
+      "label": "Products",
+      "columns": 3,
+      "items": [
+        {
+          "href": "/products/calcium-chloride",
+          "name": "Calcium Chloride",
+          "image": "/images/products/calcium-chloride.webp",
+          "alt": "Calcium chloride flake held in cupped hands above a supply bag, Canada",
+          "slug": "calcium-chloride",
+          "sub": "CaCl₂",
+          "spec": "Melts to −32 °C · Flake · Pellet · Liquid"
+        },
+        {
+          "href": "/products/magnesium-chloride",
+          "name": "Magnesium Chloride",
+          "image": "/images/products/magnesium-chloride.webp",
+          "alt": "Magnesium chloride flake de-icer close-up, Canada",
+          "slug": "magnesium-chloride",
+          "sub": "MgCl₂",
+          "spec": "Melts to −15 °C · Flake · Liquid"
+        },
+        {
+          "href": "/products/sodium-chloride",
+          "name": "Sodium Chloride",
+          "image": "/images/products/sodium-chloride.webp",
+          "alt": "Sodium chloride bulk de-icing salt, Canada",
+          "slug": "sodium-chloride",
+          "sub": "NaCl",
+          "spec": "Melts to −9 °C · Bulk · Bagged"
+        },
+        {
+          "href": "/products/potassium-chloride",
+          "name": "Potassium Chloride",
+          "image": "/images/products/potassium-chloride.webp",
+          "alt": "Bagged chloride product at a supply depot, Canada",
+          "slug": "potassium-chloride",
+          "sub": "KCl",
+          "spec": "Melts to −7 °C · Pellet · Bagged"
+        },
+        {
+          "href": "/products/rock-salt",
+          "name": "Rock Salt (Road Salt)",
+          "image": "/images/products/rock-salt.webp",
+          "alt": "Bulk rock salt (road salt) pile, Canada",
+          "slug": "rock-salt",
+          "sub": "NaCl",
+          "spec": "Melts to −9 °C · Bulk · Bagged"
+        },
+        {
+          "href": "/products/ice-melt-blend",
+          "name": "Ice Melt Blend",
+          "image": "/images/products/ice-melt-blend.webp",
+          "alt": "Commercial ice melt blend granules, Canada",
+          "slug": "ice-melt-blend",
+          "sub": "CaCl₂ + NaCl",
+          "spec": "Melts to −25 °C · Bagged · Bulk"
+        }
+      ]
+    },
+    {
+      "key": "applications",
+      "hub": "/applications",
+      "label": "Applications",
+      "columns": 2,
+      "items": [
+        {
+          "href": "/applications/de-icing",
+          "name": "De-Icing & Ice Melt",
+          "image": "/images/applications/de-icing.webp",
+          "alt": "Winter road ice control with chloride de-icer, Canada",
+          "sub": "Keep roads, lots and walkways clear all winter."
+        },
+        {
+          "href": "/applications/dust-control",
+          "name": "Dust Control",
+          "image": "/images/applications/dust-control.webp",
+          "alt": "Magnesium chloride for gravel-road dust control, Canada",
+          "sub": "Bind gravel-road fines for weeks at a time."
+        },
+        {
+          "href": "/applications/water-treatment",
+          "name": "Water Treatment",
+          "image": "/images/applications/water-treatment.webp",
+          "alt": "Sodium chloride for water treatment and softening, Canada",
+          "sub": "Softening, regeneration and process water."
+        },
+        {
+          "href": "/applications/industrial",
+          "name": "Industrial Processing",
+          "image": "/images/applications/industrial.webp",
+          "alt": "Salt spreader equipment loading chloride, Canada",
+          "sub": "Drying, brine and process chemistry."
+        },
+        {
+          "href": "/applications/food-grade",
+          "name": "Food-Grade Chloride",
+          "image": "/images/applications/food-grade.webp",
+          "alt": "Food-grade calcium chloride in commercial food production, Canada",
+          "sub": "Firming, brining and cheese-making calcium chloride."
+        },
+        {
+          "href": "/applications/concrete",
+          "name": "Concrete & Construction",
+          "image": "/images/applications/concrete.webp",
+          "alt": "Calcium chloride accelerator added to fresh concrete, Canada",
+          "sub": "Set acceleration and cold-weather concreting."
+        },
+        {
+          "href": "/applications/refrigeration-brine",
+          "name": "Refrigeration & Brine",
+          "image": "/images/applications/refrigeration-brine.webp",
+          "alt": "Calcium chloride brine tanks in an industrial refrigeration plant, Canada",
+          "sub": "Secondary-coolant brine for process cooling."
+        },
+        {
+          "href": "/applications/desiccant",
+          "name": "Desiccant & Drying",
+          "image": "/images/applications/desiccant.webp",
+          "alt": "Industrial calcium chloride desiccant moisture-absorber granules, Canada",
+          "sub": "Moisture absorption and industrial drying."
+        }
+      ]
+    },
+    {
+      "key": "industries",
+      "hub": "/industries",
+      "label": "Industries",
+      "columns": 3,
+      "items": [
+        {
+          "href": "/industries/municipalities",
+          "name": "Municipalities",
+          "image": "/images/industries/municipalities.webp",
+          "alt": "Municipal road salting with bulk chloride, Canada"
+        },
+        {
+          "href": "/industries/snow-ice-contractors",
+          "name": "Snow & Ice Contractors",
+          "image": "/images/industries/snow-ice-contractors.webp",
+          "alt": "Snow and ice contractor de-icing a commercial lot, Canada"
+        },
+        {
+          "href": "/industries/road-construction",
+          "name": "Road Construction",
+          "image": "/images/industries/road-construction.webp",
+          "alt": "Road maintenance crew applying chloride de-icer, Canada"
+        },
+        {
+          "href": "/industries/water-treatment-facilities",
+          "name": "Water Treatment Facilities",
+          "image": "/images/industries/water-treatment-facilities.webp",
+          "alt": "Liquid chloride brine for water-treatment facilities, Canada"
+        },
+        {
+          "href": "/industries/oil-gas",
+          "name": "Oil & Gas",
+          "image": "/images/industries/oil-gas.webp",
+          "alt": "Bulk chloride supply depot for oil and gas operations, Canada"
+        },
+        {
+          "href": "/industries/agriculture-food",
+          "name": "Agriculture & Food",
+          "image": "/images/industries/agriculture-food.webp",
+          "alt": "Bagged chloride and traction products for agriculture, Canada"
+        }
+      ]
+    },
+    {
+      "key": "guides",
+      "hub": "/guides",
+      "label": "Guides",
+      "columns": 2,
+      "items": [
+        {
+          "href": "/guides/cacl2-vs-mgcl2",
+          "name": "Calcium vs Magnesium Chloride",
+          "image": "/images/guides/cacl2-vs-mgcl2.webp",
+          "alt": "Calcium and magnesium chloride de-icer comparison, Canada",
+          "sub": "Which de-icer wins on speed, temperature and corrosion."
+        },
+        {
+          "href": "/guides/ice-melt-coverage",
+          "name": "Ice Melt Coverage Rates",
+          "image": "/images/guides/ice-melt-coverage.webp",
+          "alt": "Ice melt spread on a winter surface, Canada",
+          "sub": "How much product per square metre — and why over-applying wastes money."
+        },
+        {
+          "href": "/guides/liquid-vs-flake",
+          "name": "Liquid vs Flake De-Icer",
+          "image": "/images/guides/liquid-vs-flake.webp",
+          "alt": "Liquid chloride brine versus solid flake de-icer, Canada",
+          "sub": "When to pre-wet with brine and when to spread solids."
+        },
+        {
+          "href": "/guides/dust-control-howto",
+          "name": "How to Apply Dust Control",
+          "image": "/images/guides/dust-control-howto.webp",
+          "alt": "Applying magnesium chloride for dust control, Canada",
+          "sub": "Rates, timing and method for gravel-road chloride treatment."
+        },
+        {
+          "href": "/guides/water-softener-salt-guide",
+          "name": "Water Softener Salt Guide",
+          "image": "/images/guides/water-softener-salt-guide.webp",
+          "alt": "Sodium chloride softener salt grades, Canada",
+          "sub": "Solar, evaporated, pellet and potassium — what to buy."
+        },
+        {
+          "href": "/guides/road-salt-vs-calcium",
+          "name": "Road Salt vs Calcium Chloride",
+          "image": "/images/guides/road-salt-vs-calcium.webp",
+          "alt": "Bulk rock salt versus calcium chloride de-icer, Canada",
+          "sub": "The economics and performance of the two most common de-icers."
+        },
+        {
+          "href": "/guides/storage-handling",
+          "name": "Storing & Handling Chloride",
+          "image": "/images/guides/storage-handling.webp",
+          "alt": "Bulk chloride stored at a covered salt depot, Canada",
+          "sub": "Keep product dry, free-flowing and safe through the season."
+        },
+        {
+          "href": "/guides/application-rates",
+          "name": "De-Icer Application Rates",
+          "image": "/images/guides/application-rates.webp",
+          "alt": "De-icer application on roads versus walkways, Canada",
+          "sub": "A reference table for roads, lots and sidewalks by temperature."
+        }
+      ]
+    }
+  ]
+}

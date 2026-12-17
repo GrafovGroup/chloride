@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Burnaby",
+        "item": "https://chloride.ca/cities/burnaby"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Burnaby",
+    "description": "Even with a mild Burnaby winter, the icy mornings come — Chloride.ca supplies event-scale ice melt and low-corrosion grades, plus water-treatment and industrial chloride year-round across British Columbia. Locally, Burnaby's hilly campuses and SkyTrain corridors need responsive de-icing on the few icy mornings each year.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Burnaby, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/burnaby"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Burnaby",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Burnaby",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Burnaby?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Burnaby and the rest of British Columbia are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Burnaby's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Burnaby, rock salt and MgCl₂ usually fit best given the 1 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

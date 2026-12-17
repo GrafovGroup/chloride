@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Longueuil",
+        "item": "https://chloride.ca/fr/villes/longueuil"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Longueuil",
+    "description": "Chloride.ca approvisionne Longueuil et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les artères de la Rive-Sud de Longueuil et ses pôles de transport mènent un programme hivernal régulier.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Longueuil, Quebec"
+    },
+    "url": "https://chloride.ca/fr/villes/longueuil"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Longueuil",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Longueuil",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Longueuil ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Longueuil et partout au Québec, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Longueuil ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Longueuil, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -14 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

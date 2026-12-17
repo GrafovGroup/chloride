@@ -1,0 +1,71 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Food-Grade Chloride",
+        "item": "https://chloride.ca/applications/food-grade"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Food-Grade Chloride",
+    "description": "Food-grade calcium chloride is a workhorse of commercial food production — a firming agent for canned vegetables and pickles, a brining and cheese-making salt, and an electrolyte in sports and bottled water. Chloride.ca supplies food-grade calcium chloride that meets the relevant food-chemical-codex purity standards, in bulk and bagged formats for processors across Canada. Because this product ends up in food and beverage, the purity standard is higher and the documentation matters more than with any technical grade — so every food-grade order is built around verified purity and a certificate of analysis your own food-safety program can rely on.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/food-grade"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why is calcium chloride in food, and is it safe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Calcium chloride in food is common and safe at food-grade purity: it keeps canned vegetables firm, sets cheese curd, balances brewing water and works as an electrolyte in sports drinks. The food grade we supply meets recognized purity standards and ships with a certificate of analysis — never substitute a technical de-icing grade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is your CaCl₂ food grade?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we supply a verified food-grade CaCl₂ that meets recognized food-chemical purity standards, distinct from the technical de-icing grade, with a certificate of analysis on every shipment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you supply food-grade chloride for cheese-making and pickling across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — bulk and bagged food-grade CaCl₂ ships nationwide, with quantities and documentation suited to commercial food processors."
+        }
+      }
+    ]
+  }
+]

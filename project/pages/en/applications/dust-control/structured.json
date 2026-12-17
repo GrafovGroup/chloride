@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chloride Applications",
+        "item": "https://chloride.ca/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Dust Control",
+        "item": "https://chloride.ca/applications/dust-control"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride for Dust Control",
+    "description": "Calcium and magnesium chloride are the proven, long-lasting answer to dust on gravel roads, parking lots, mine sites and construction haul routes. Both salts are hygroscopic — they pull moisture from the air and hold it in the road surface — so a single application keeps fines bound for weeks instead of the hours a water truck buys you.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/applications/dust-control"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long does a chloride dust-control application last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A correctly applied calcium or magnesium chloride treatment typically controls dust for a full season, versus hours for water. Heavy traffic or rain may call for a mid-season touch-up."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is dust-control chloride harmful to roadside vegetation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At recommended application rates impact is minimal. Where vegetation is sensitive, the lower-corrosion MgCl₂ grade is the gentler option — our team will advise on rates."
+        }
+      }
+    ]
+  }
+]

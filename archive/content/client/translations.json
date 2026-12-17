@@ -1,0 +1,352 @@
+{
+  "en": {
+    "nav": {
+      "products": "Products",
+      "industries": "Industries",
+      "serviceAreas": "Service Areas",
+      "guides": "Guides",
+      "faq": "FAQ"
+    },
+    "quote": "Request a Quote",
+    "browse": "Browse Products",
+    "phone": "1-833-40-CHLOR",
+    "tagline": "Bulk & bagged chloride supplier — coast to coast",
+    "heroEyebrow": "Canada-wide chloride supply",
+    "heroTitle1": "The chloride",
+    "heroTitle2": "supply",
+    "heroTitle3": "backbone.",
+    "heroBody": "De-icing, dust control and water-treatment chloride — bulk, liquid, tote and bagged. One supplier, every province, every grade.",
+    "specTitle": "// Supply spec",
+    "spec": [
+      [
+        "Coverage",
+        "13 P/T"
+      ],
+      [
+        "Products",
+        "6 grades"
+      ],
+      [
+        "Forms",
+        "Bulk · Liquid · Bag"
+      ],
+      [
+        "Quote turnaround",
+        "Same-day"
+      ],
+      [
+        "Documentation",
+        "SDS + Spec"
+      ]
+    ],
+    "stats": [
+      [
+        "13",
+        "Provinces & territories"
+      ],
+      [
+        "6",
+        "Chloride products"
+      ],
+      [
+        "6",
+        "Industries served"
+      ],
+      [
+        "4",
+        "Delivery formats"
+      ]
+    ],
+    "productsHeading": "Chloride products",
+    "productsSub": "Every common chloride, in the grade and format your operation runs.",
+    "appsHeading": "Applications",
+    "appsSub": "From winter roads to summer dust to process water — we supply the chemistry.",
+    "industriesHeading": "Industries we supply",
+    "industriesSub": "Buyers across the country trust Chloride.ca for dependable volume.",
+    "whyHeading": "Why operations choose Chloride.ca",
+    "why": [
+      [
+        "National logistics",
+        "Scheduled delivery to every province and territory — bulk pneumatic, tote and palletized."
+      ],
+      [
+        "Every form & grade",
+        "Flake, pellet, liquid brine and bagged. We match the product to your spreader and storage."
+      ],
+      [
+        "Volume & contract pricing",
+        "Locked seasonal rates for municipalities, contractors and industrial buyers."
+      ],
+      [
+        "Full documentation",
+        "Current SDS and certificate of analysis with every shipment — no chasing paperwork."
+      ]
+    ],
+    "ctaTitle": "Need a quote on bulk or bagged chloride?",
+    "ctaBody": "Tell us the product, volume and delivery point. Most quotes go out the same business day.",
+    "ctaBtn": "Request a Quote",
+    "ctaBtn2": "Call 1-833-40-CHLOR",
+    "coverageHeading": "One supplier. Every postal code.",
+    "coverageBody": "A national supply network keeps chloride moving — bulk, liquid or bagged, wherever the work is.",
+    "breadcrumbHome": "Home",
+    "bestFor": "Best for",
+    "lowestTemp": "Melts to",
+    "forms": "Forms",
+    "from": "Volume pricing",
+    "viewProduct": "View product",
+    "getQuote": "Get a quote",
+    "takeaways": "Key takeaways",
+    "featuresHeading": "Key features",
+    "specsHeading": "Specifications",
+    "availabilityHeading": "Available across Canada",
+    "faqHeading": "Frequently asked questions",
+    "relatedHeading": "Related products",
+    "descHeading": "Overview",
+    "recommendedHeading": "Recommended products",
+    "ratesHeading": "Application guidance",
+    "footerBlurb": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast.",
+    "footerProducts": "Products",
+    "footerCompany": "Company",
+    "footerApps": "Applications",
+    "footerAbout": "About",
+    "footerContact": "Contact",
+    "footerServiceAreas": "Service Areas",
+    "footerGuides": "Guides",
+    "copyright": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "langName": "Français",
+    "industriesHubH1": "Industries We Supply",
+    "industriesHubIntro": "Buyers across the country rely on Chloride.ca for dependable volume, the right grade, and delivery to every province and territory.",
+    "applicationsHubH1": "Chloride Applications",
+    "applicationsHubIntro": "From winter roads to summer dust to process water — find the chloride chemistry built for the job.",
+    "guidesHubH1": "Guides & Resources",
+    "guidesHubIntro": "Practical guidance on choosing, applying and storing chloride products — written for the people who actually order and spread them.",
+    "serviceAreasHubH1": "Chloride Delivery Across Canada",
+    "viewIndustry": "View industry",
+    "readGuide": "Read guide",
+    "relatedAppsHeading": "Related applications",
+    "relatedGuidesHeading": "Related guides",
+    "industriesLabel": "Industries",
+    "guidesLabel": "Guides",
+    "serviceAreasLabel": "Service Areas",
+    "aboutLabel": "About",
+    "contactLabel": "Contact",
+    "quoteLabel": "Request a Quote",
+    "faqLabel": "FAQ",
+    "form": {
+      "product": "Product of interest",
+      "volume": "Estimated volume",
+      "format": "Preferred format",
+      "deliveryPoint": "Delivery city / postal code",
+      "name": "Full name",
+      "company": "Company / organization",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Details (volume, timing, application)",
+      "submit": "Send request",
+      "selectPlaceholder": "Select a product",
+      "formatBulk": "Bulk",
+      "formatTote": "Tote",
+      "formatBagged": "Bagged",
+      "formatLiquid": "Liquid"
+    },
+    "formSuccess": "Thanks — your request has been sent. We'll be in touch shortly.",
+    "heroQuote": {
+      "step": "// Step 1 of 2",
+      "title": "Which chloride do you need?",
+      "optsLabel": "Chloride product",
+      "cont": "Continue",
+      "fine": "Most quotes go out the same business day — a delivered price with current SDS and spec sheet.",
+      "short": {
+        "calcium-chloride": "Calcium",
+        "magnesium-chloride": "Magnesium",
+        "sodium-chloride": "Sodium",
+        "potassium-chloride": "Potassium",
+        "rock-salt": "Rock salt",
+        "ice-melt-blend": "Ice melt"
+      }
+    },
+    "formErrors": {
+      "submission": "Something went wrong. Please try again or call us.",
+      "phone": "Please enter a valid phone number.",
+      "required": "Please fill in the required fields correctly."
+    },
+    "viewAll": "View all"
+  },
+  "fr": {
+    "nav": {
+      "products": "Produits",
+      "industries": "Industries",
+      "serviceAreas": "Zones desservies",
+      "guides": "Guides",
+      "faq": "FAQ"
+    },
+    "quote": "Demander une soumission",
+    "browse": "Voir les produits",
+    "phone": "1-833-40-CHLOR",
+    "tagline": "Fournisseur de chlorure en vrac et ensaché — d'un océan à l'autre",
+    "heroEyebrow": "Approvisionnement en chlorure pancanadien",
+    "heroTitle1": "L'épine dorsale",
+    "heroTitle2": "de l'approvisionnement",
+    "heroTitle3": "en chlorure.",
+    "heroBody": "Chlorure pour déglaçage, abat-poussière et traitement des eaux — en vrac, liquide, en bac ou ensaché. Un seul fournisseur, toutes les provinces, tous les grades.",
+    "specTitle": "// Fiche d'appro.",
+    "spec": [
+      [
+        "Couverture",
+        "13 P/T"
+      ],
+      [
+        "Produits",
+        "6 grades"
+      ],
+      [
+        "Formats",
+        "Vrac · Liquide · Sac"
+      ],
+      [
+        "Délai de soumission",
+        "Le jour même"
+      ],
+      [
+        "Documentation",
+        "FDS + Fiche"
+      ]
+    ],
+    "stats": [
+      [
+        "13",
+        "Provinces et territoires"
+      ],
+      [
+        "6",
+        "Produits de chlorure"
+      ],
+      [
+        "6",
+        "Industries desservies"
+      ],
+      [
+        "4",
+        "Formats de livraison"
+      ]
+    ],
+    "productsHeading": "Produits de chlorure",
+    "productsSub": "Tous les chlorures courants, dans le grade et le format adaptés à vos opérations.",
+    "appsHeading": "Applications",
+    "appsSub": "Des routes hivernales à la poussière estivale jusqu'aux eaux de procédé — nous fournissons la chimie.",
+    "industriesHeading": "Industries desservies",
+    "industriesSub": "Partout au pays, les acheteurs font confiance à Chloride.ca pour des volumes fiables.",
+    "whyHeading": "Pourquoi choisir Chloride.ca",
+    "why": [
+      [
+        "Logistique nationale",
+        "Livraison planifiée dans chaque province et territoire — vrac pneumatique, bac et palettisé."
+      ],
+      [
+        "Tous les formats et grades",
+        "Flocons, granules, saumure liquide et ensaché. Nous adaptons le produit à votre épandeur et entreposage."
+      ],
+      [
+        "Prix par volume et contrat",
+        "Tarifs saisonniers garantis pour municipalités, entrepreneurs et acheteurs industriels."
+      ],
+      [
+        "Documentation complète",
+        "FDS à jour et certificat d'analyse à chaque livraison — sans courir après la paperasse."
+      ]
+    ],
+    "ctaTitle": "Besoin d'une soumission de chlorure en vrac ou ensaché ?",
+    "ctaBody": "Indiquez-nous le produit, le volume et le point de livraison. La plupart des soumissions partent le jour même.",
+    "ctaBtn": "Demander une soumission",
+    "ctaBtn2": "Appeler le 1-833-40-CHLOR",
+    "coverageHeading": "Un fournisseur. Chaque code postal.",
+    "coverageBody": "Un réseau d'approvisionnement national garde le chlorure en mouvement — vrac, liquide ou ensaché, là où le travail se trouve.",
+    "breadcrumbHome": "Accueil",
+    "bestFor": "Idéal pour",
+    "lowestTemp": "Fond jusqu'à",
+    "forms": "Formats",
+    "from": "Prix par volume",
+    "viewProduct": "Voir le produit",
+    "getQuote": "Obtenir une soumission",
+    "takeaways": "Points clés",
+    "featuresHeading": "Caractéristiques",
+    "specsHeading": "Spécifications",
+    "availabilityHeading": "Disponible partout au Canada",
+    "faqHeading": "Questions fréquentes",
+    "relatedHeading": "Produits connexes",
+    "descHeading": "Aperçu",
+    "recommendedHeading": "Produits recommandés",
+    "ratesHeading": "Conseils d'application",
+    "footerBlurb": "Approvisionnement en chlorure en vrac et ensaché pour municipalités, entrepreneurs et industrie — d'un océan à l'autre.",
+    "footerProducts": "Produits",
+    "footerCompany": "Entreprise",
+    "footerApps": "Applications",
+    "footerAbout": "À propos",
+    "footerContact": "Contact",
+    "footerServiceAreas": "Zones desservies",
+    "footerGuides": "Guides",
+    "copyright": "© 2026 Chloride.ca — Fournisseur canadien de chlorure. Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "langName": "English",
+    "industriesHubH1": "Industries desservies",
+    "industriesHubIntro": "Partout au pays, les acheteurs comptent sur Chloride.ca pour des volumes fiables, le bon grade et la livraison dans chaque province et territoire.",
+    "applicationsHubH1": "Applications du chlorure",
+    "applicationsHubIntro": "Des routes hivernales à la poussière estivale jusqu'aux eaux de procédé — trouvez la chimie du chlorure conçue pour la tâche.",
+    "guidesHubH1": "Guides et ressources",
+    "guidesHubIntro": "Des conseils pratiques pour choisir, appliquer et entreposer les produits de chlorure — écrits pour ceux qui les commandent et les épandent.",
+    "serviceAreasHubH1": "Livraison de chlorure partout au Canada",
+    "viewIndustry": "Voir l'industrie",
+    "readGuide": "Lire le guide",
+    "relatedAppsHeading": "Applications connexes",
+    "relatedGuidesHeading": "Guides connexes",
+    "industriesLabel": "Industries",
+    "guidesLabel": "Guides",
+    "serviceAreasLabel": "Zones desservies",
+    "aboutLabel": "À propos",
+    "contactLabel": "Contact",
+    "quoteLabel": "Demander une soumission",
+    "faqLabel": "FAQ",
+    "form": {
+      "product": "Produit recherché",
+      "volume": "Volume estimé",
+      "format": "Format préféré",
+      "deliveryPoint": "Ville / code postal de livraison",
+      "name": "Nom complet",
+      "company": "Entreprise / organisation",
+      "email": "Courriel",
+      "phone": "Téléphone",
+      "message": "Détails (volume, échéancier, application)",
+      "submit": "Envoyer la demande",
+      "selectPlaceholder": "Choisir un produit",
+      "formatBulk": "Vrac",
+      "formatTote": "Bac",
+      "formatBagged": "Ensaché",
+      "formatLiquid": "Liquide"
+    },
+    "formSuccess": "Merci — votre demande a été envoyée. Nous vous contacterons sous peu.",
+    "heroQuote": {
+      "step": "// Étape 1 sur 2",
+      "title": "Quel chlorure vous faut-il ?",
+      "optsLabel": "Produit de chlorure",
+      "cont": "Continuer",
+      "fine": "La plupart des soumissions partent le jour même — un prix livré avec FDS et fiche technique à jour.",
+      "short": {
+        "calcium-chloride": "Calcium",
+        "magnesium-chloride": "Magnésium",
+        "sodium-chloride": "Sodium",
+        "potassium-chloride": "Potassium",
+        "rock-salt": "Sel gemme",
+        "ice-melt-blend": "Fondant"
+      }
+    },
+    "formErrors": {
+      "submission": "Une erreur est survenue. Réessayez ou appelez-nous.",
+      "phone": "Veuillez entrer un numéro de téléphone valide.",
+      "required": "Veuillez remplir correctement les champs obligatoires."
+    },
+    "viewAll": "Tout voir"
+  }
+}

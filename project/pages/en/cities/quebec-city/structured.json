@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Quebec City",
+        "item": "https://chloride.ca/cities/quebec-city"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Quebec City",
+    "description": "For Quebec City and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -17 °C stretches — every format, on contract or on demand. Locally, Québec City's −17 °C lows and historic hill streets demand fast-acting calcium chloride for safe grades.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Quebec City, Quebec"
+    },
+    "url": "https://chloride.ca/cities/quebec-city"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Quebec City",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Quebec City",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Quebec City?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Quebec City and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Quebec City's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Quebec City, CaCl₂ and rock salt usually fit best given the -17 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

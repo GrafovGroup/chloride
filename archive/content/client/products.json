@@ -1,0 +1,930 @@
+[
+  {
+    "slug": "calcium-chloride",
+    "vol": 9900,
+    "melt": "−32 °C",
+    "formsEn": "Flake · Pellet · Liquid",
+    "formsFr": "Flocons · Granules · Liquide",
+    "nameEn": "Calcium Chloride",
+    "nameFr": "Chlorure de calcium",
+    "formula": "CaCl₂",
+    "tagEn": "Fastest melt, lowest working temperature.",
+    "tagFr": "Fonte la plus rapide, température la plus basse.",
+    "bestEn": "Extreme cold & fast de-icing",
+    "bestFr": "Grand froid et déglaçage rapide",
+    "paths": {
+      "en": "/products/calcium-chloride",
+      "fr": "/fr/produits/chlorure-de-calcium"
+    },
+    "image": {
+      "src": "/images/products/calcium-chloride.webp",
+      "altEn": "Calcium chloride flake held in cupped hands above a supply bag, Canada",
+      "altFr": "Flocons de chlorure de calcium tenus dans les mains au-dessus d'un sac, Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Calcium Chloride Supplier in Canada",
+        "best": "Extreme cold & the fastest melt of any common chloride",
+        "takeaways": [
+          "Melts ice down to −32 °C — the lowest working temperature of any common de-icer.",
+          "Exothermic: it releases heat as it dissolves, so it keeps melting in deep cold.",
+          "Supplied as flake, pellet and 32–35% liquid brine in bulk, tote and bagged formats."
+        ],
+        "desc": [
+          "Calcium chloride (CaCl₂) is the highest-performing chloride de-icer we supply. Because it is hygroscopic and dissolves exothermically — releasing heat as it goes into solution — it begins melting ice on contact and keeps working in temperatures where rock salt has long since stopped. For Canadian winters that routinely drop below −20 °C, that margin is the difference between a clear surface and a dangerous refreeze.",
+          "Chloride.ca supplies calcium chloride in every commercial format: 77–80% flake, 90–94% pellet, and 32–35% liquid brine for pre-wetting and anti-icing programs. Bulk pneumatic, one-tonne totes, and palletized 20 kg bags ship across all ten provinces and three territories, with contract pricing for municipalities and snow-and-ice fleets.",
+          "Beyond winter maintenance, calcium chloride is the workhorse of summer dust control on gravel roads, where its moisture-holding ability binds fines for weeks at a time. It also serves concrete acceleration, oil-and-gas, and industrial drying applications year-round.",
+          "Every shipment ships with a current Safety Data Sheet and certificate of analysis. Our team will help you match grade, concentration and packaging to your spreader, storage and application method — call for a same-day quote."
+        ],
+        "features": [
+          "Melts to −32 °C — lowest working temp of any common chloride",
+          "Exothermic action generates its own heat for a fast melt",
+          "Flake (77–80%), pellet (90–94%) and liquid (32–35%) grades",
+          "Bulk pneumatic, 1-tonne tote and 20 kg bag formats",
+          "SDS and certificate of analysis with every load"
+        ],
+        "specs": [
+          [
+            "Chemical formula",
+            "CaCl₂"
+          ],
+          [
+            "Concentration",
+            "77–94% solid · 32–35% liquid"
+          ],
+          [
+            "Lowest melt temp",
+            "−32 °C / −25 °F"
+          ],
+          [
+            "Appearance",
+            "White flake / pellet / clear brine"
+          ],
+          [
+            "Packaging",
+            "Bulk · 1 t tote · 20 kg bag"
+          ],
+          [
+            "Primary uses",
+            "De-icing · dust control · concrete · industrial"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Is calcium chloride ice melt the right choice for my site?",
+            "a": "If your sites see −20 °C or colder, yes — calcium chloride ice melt keeps working long after plain salt has quit, and ice melt with calcium chloride clears bonded ice faster because the dissolve is exothermic. For milder climates a blended product often costs less per event; our team will match the grade to your coldest week, not your average one."
+          },
+          {
+            "q": "How low a temperature does calcium chloride work to?",
+            "a": "Calcium chloride stays effective down to about −32 °C (−25 °F) — lower than sodium chloride (−9 °C) or magnesium chloride (−15 °C) — which makes it the preferred choice for extreme cold and fast melting."
+          },
+          {
+            "q": "What is the difference between flake and pellet calcium chloride?",
+            "a": "Pellet is a higher concentration (90–94%) and rounder, so it bores through packed snow and ice faster; flake (77–80%) is more economical and spreads well over large surfaces. We help you match the grade to your application."
+          },
+          {
+            "q": "Do you deliver calcium chloride in bulk across Canada?",
+            "a": "Yes. We ship bulk pneumatic loads, one-tonne totes and palletized bags to every province and territory, with contract volume pricing for municipalities and contractors."
+          },
+          {
+            "q": "Is calcium chloride safe for concrete and vegetation?",
+            "a": "At recommended rates it is widely used on roads and concrete. For sensitive vegetation or newer concrete, magnesium chloride is a lower-corrosion alternative — ask our team for guidance."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de chlorure de calcium au Canada",
+        "best": "Grand froid et la fonte la plus rapide de tous les chlorures courants",
+        "takeaways": [
+          "Fait fondre la glace jusqu'à −32 °C — la température la plus basse de tous les déglaçants courants.",
+          "Exothermique : il libère de la chaleur en se dissolvant et continue de fondre par grand froid.",
+          "Offert en flocons, granules et saumure liquide 32–35 % en vrac, en bac et ensaché."
+        ],
+        "desc": [
+          "Le chlorure de calcium (CaCl₂) est le déglaçant au chlorure le plus performant que nous offrons. Hygroscopique et exothermique — il libère de la chaleur en se dissolvant — il commence à faire fondre la glace au contact et continue de travailler à des températures où le sel gemme a cessé d'agir depuis longtemps. Pour les hivers canadiens qui descendent régulièrement sous −20 °C, cette marge fait la différence entre une surface dégagée et un regel dangereux.",
+          "Chloride.ca fournit le chlorure de calcium dans tous les formats commerciaux : flocons 77–80 %, granules 90–94 % et saumure liquide 32–35 % pour le prémouillage et l'antigivrage. Vrac pneumatique, bacs d'une tonne et sacs palettisés de 20 kg sont livrés dans les dix provinces et trois territoires, avec prix contractuels pour municipalités et flottes de déneigement.",
+          "Au-delà de l'entretien hivernal, le chlorure de calcium est la référence pour l'abat-poussière estival sur les routes de gravier, où sa capacité à retenir l'humidité fixe les fines pendant des semaines. Il sert aussi à l'accélération du béton et aux procédés pétroliers, gaziers et industriels toute l'année.",
+          "Chaque livraison est accompagnée d'une fiche de données de sécurité à jour et d'un certificat d'analyse. Notre équipe vous aide à choisir grade, concentration et emballage selon votre épandeur, votre entreposage et votre méthode d'application — appelez pour une soumission le jour même."
+        ],
+        "features": [
+          "Fond jusqu'à −32 °C — la température la plus basse des chlorures courants",
+          "Action exothermique : génère sa propre chaleur pour une fonte rapide",
+          "Grades flocons (77–80 %), granules (90–94 %) et liquide (32–35 %)",
+          "Formats vrac pneumatique, bac d'une tonne et sac de 20 kg",
+          "FDS et certificat d'analyse à chaque chargement"
+        ],
+        "specs": [
+          [
+            "Formule chimique",
+            "CaCl₂"
+          ],
+          [
+            "Concentration",
+            "77–94 % solide · 32–35 % liquide"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−32 °C / −25 °F"
+          ],
+          [
+            "Apparence",
+            "Flocons / granules blancs / saumure claire"
+          ],
+          [
+            "Emballage",
+            "Vrac · bac 1 t · sac 20 kg"
+          ],
+          [
+            "Usages principaux",
+            "Déglaçage · abat-poussière · béton · industriel"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Jusqu'à quelle température le chlorure de calcium agit-il ?",
+            "a": "Le chlorure de calcium reste efficace jusqu'à environ −32 °C (−25 °F) — plus bas que le chlorure de sodium (−9 °C) ou de magnésium (−15 °C) — ce qui en fait le choix de prédilection pour le grand froid et la fonte rapide."
+          },
+          {
+            "q": "Quelle est la différence entre flocons et granules ?",
+            "a": "Les granules sont plus concentrés (90–94 %) et arrondis : ils pénètrent plus vite la neige et la glace compactées; les flocons (77–80 %) sont plus économiques et s'épandent bien sur de grandes surfaces. Nous vous aidons à choisir."
+          },
+          {
+            "q": "Livrez-vous le chlorure de calcium en vrac partout au Canada ?",
+            "a": "Oui. Nous expédions en vrac pneumatique, en bacs d'une tonne et en sacs palettisés dans chaque province et territoire, avec prix par volume pour municipalités et entrepreneurs."
+          },
+          {
+            "q": "Le chlorure de calcium est-il sûr pour le béton et la végétation ?",
+            "a": "Aux taux recommandés, il est largement utilisé sur les routes et le béton. Pour la végétation sensible ou le béton récent, le chlorure de magnésium est une option moins corrosive — demandez conseil à notre équipe."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "magnesium-chloride",
+    "vol": 3600,
+    "melt": "−15 °C",
+    "formsEn": "Flake · Liquid",
+    "formsFr": "Flocons · Liquide",
+    "nameEn": "Magnesium Chloride",
+    "nameFr": "Chlorure de magnésium",
+    "formula": "MgCl₂",
+    "tagEn": "Lower corrosion, gentler on surroundings.",
+    "tagFr": "Moins corrosif, plus doux pour l'environnement.",
+    "bestEn": "Dust control & low-corrosion de-icing",
+    "bestFr": "Abat-poussière et déglaçage peu corrosif",
+    "paths": {
+      "en": "/products/magnesium-chloride",
+      "fr": "/fr/produits/chlorure-de-magnesium"
+    },
+    "image": {
+      "src": "/images/products/magnesium-chloride.webp",
+      "altEn": "Magnesium chloride flake de-icer close-up, Canada",
+      "altFr": "Gros plan de flocons de chlorure de magnésium, Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Magnesium Chloride Supplier in Canada",
+        "best": "Dust control & lower-corrosion de-icing",
+        "takeaways": [
+          "Melts ice to about −15 °C with a gentler, lower-corrosion profile than calcium chloride.",
+          "The leading choice for gravel-road dust control — it holds moisture in the surface for weeks.",
+          "Supplied as flake and liquid brine in bulk, tote and bagged formats nationwide."
+        ],
+        "desc": [
+          "Magnesium chloride (MgCl₂) is the lower-corrosion member of the chloride family, prized where infrastructure, vegetation and concrete need protecting. It melts ice to roughly −15 °C — colder than rock salt, warmer than calcium chloride — and does so more gently, which is exactly why crews choose it for parking structures, newer concrete, roadside planting and other corrosion-sensitive sites. Effective to about −15 °C, it is supplied as flakes, 30 % liquid and in 20 kg bags.",
+          "Its second major role is summer: magnesium chloride is one of the two standard gravel-road dust suppressants. Because it is hygroscopic, a single liquid or flake application pulls moisture from the air and binds the road's fine particles for weeks, cutting dust, washboarding and aggregate loss far longer than a water truck ever could.",
+          "Chloride.ca supplies magnesium chloride as dry flake for spreader application and as liquid brine for spraying and pre-wetting, in bulk pneumatic loads, one-tonne totes and palletized bags. We ship to all ten provinces and three territories on contract volume pricing for municipalities, contractors and rural road authorities.",
+          "Every load arrives with a current Safety Data Sheet and a certificate of analysis on request. Our team helps you decide between the magnesium and calcium grades based on your temperatures, your surfaces and your corrosion concerns — call for a same-day quote on flake or liquid."
+        ],
+        "features": [
+          "Melts to about −15 °C with lower corrosion than calcium chloride",
+          "Leading gravel-road dust-control product (liquid or flake)",
+          "Gentler on concrete, vegetation and infrastructure",
+          "Bulk pneumatic, 1-tonne tote and bagged formats",
+          "SDS and certificate of analysis available with every load"
+        ],
+        "specs": [
+          [
+            "Chemical formula",
+            "MgCl₂"
+          ],
+          [
+            "Lowest melt temp",
+            "−15 °C"
+          ],
+          [
+            "Forms",
+            "Flake · Liquid"
+          ],
+          [
+            "Packaging",
+            "Bulk · 1 t tote · bag"
+          ],
+          [
+            "Primary uses",
+            "Dust control · low-corrosion de-icing"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "What are the benefits of magnesium chloride — and is mag chloride good as ice melt?",
+            "a": "Buyers choose magnesium chloride ice melt — often just called mag chloride — for two benefits: it works to about −15 °C, and it is gentler on concrete, rebar and vegetation than the calcium grade. Mag chloride flakes dissolve quickly and are the common pick for property managers using magnesium chloride for ice melting around entrances, pet areas and landscaped edges."
+          },
+          {
+            "q": "Is magnesium chloride less corrosive than calcium chloride?",
+            "a": "Yes — magnesium chloride is generally lower-corrosion and gentler on concrete, metal and vegetation, which makes it the preferred de-icer for parking structures, newer concrete and sites with roadside planting."
+          },
+          {
+            "q": "Why is magnesium chloride used for dust control?",
+            "a": "It is strongly hygroscopic, so it draws moisture from the air and holds it in a gravel surface, binding the fines for weeks. One liquid or flake application controls dust far longer than watering."
+          },
+          {
+            "q": "How cold does magnesium chloride work to?",
+            "a": "It melts ice to roughly −15 °C — colder than rock salt's −9 °C but warmer than calcium chloride's −32 °C. For deep cold, many programs pair it with calcium chloride."
+          },
+          {
+            "q": "Do you supply magnesium chloride in liquid and flake?",
+            "a": "Yes — liquid brine for spraying and pre-wetting and dry flake for spreaders, in bulk, tote and bagged formats delivered across Canada on contract pricing."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de chlorure de magnésium au Canada",
+        "best": "Abat-poussière et déglaçage peu corrosif",
+        "takeaways": [
+          "Fait fondre la glace jusqu'à environ −15 °C avec un profil plus doux et moins corrosif que le calcium.",
+          "Le choix de prédilection pour l'abat-poussière des routes de gravier — il retient l'humidité des semaines durant.",
+          "Offert en flocons et saumure liquide en vrac, en bac et ensaché partout au pays."
+        ],
+        "desc": [
+          "Le chlorure de magnésium (MgCl₂) est le membre peu corrosif de la famille du chlorure, prisé là où il faut protéger infrastructures, végétation et béton. Il fait fondre la glace jusqu'à environ −15 °C — plus froid que le sel de voirie, moins que le chlorure de calcium — et plus doucement, ce qui en fait le choix pour les stationnements étagés, le béton neuf, les plantations bordières et les sites sensibles à la corrosion. Efficace jusqu'à environ −15 °C, il est offert en flocons, en liquide à 30 % et en sacs de 20 kg.",
+          "Son second grand rôle, c'est l'été : le chlorure de magnésium est l'un des deux suppresseurs de poussière standards pour routes de gravier. Étant hygroscopique, une seule application liquide ou en flocons capte l'humidité de l'air et lie les fines de la route des semaines durant, réduisant poussière, tôle ondulée et perte d'agrégat bien plus longtemps qu'un camion-citerne.",
+          "Chloride.ca fournit le chlorure de magnésium en flocons secs pour épandage et en saumure liquide pour pulvérisation et prémouillage, en vrac pneumatique, en bacs d'une tonne et en sacs palettisés. Nous livrons dans les dix provinces et trois territoires à prix contractuel pour municipalités, entrepreneurs et autorités routières rurales.",
+          "Chaque chargement arrive avec une FDS à jour et un certificat d'analyse sur demande. Notre équipe vous aide à choisir entre les grades de magnésium et de calcium selon vos températures, vos surfaces et vos enjeux de corrosion — appelez pour une soumission le jour même."
+        ],
+        "features": [
+          "Fond jusqu'à environ −15 °C, moins corrosif que le calcium",
+          "Produit de prédilection pour l'abat-poussière (liquide ou flocons)",
+          "Plus doux pour le béton, la végétation et les infrastructures",
+          "Formats vrac pneumatique, bac d'une tonne et ensaché",
+          "FDS et certificat d'analyse offerts à chaque chargement"
+        ],
+        "specs": [
+          [
+            "Formule chimique",
+            "MgCl₂"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−15 °C"
+          ],
+          [
+            "Formes",
+            "Flocons · Liquide"
+          ],
+          [
+            "Emballage",
+            "Vrac · bac 1 t · ensaché"
+          ],
+          [
+            "Idéal pour",
+            "Abat-poussière · déglaçage peu corrosif"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Le chlorure de magnésium est-il moins corrosif que le calcium ?",
+            "a": "Oui — il est généralement moins corrosif et plus doux pour le béton, le métal et la végétation, d'où sa préférence pour les stationnements étagés, le béton neuf et les sites avec plantations."
+          },
+          {
+            "q": "Pourquoi le chlorure de magnésium sert-il à l'abat-poussière ?",
+            "a": "Il est fortement hygroscopique : il capte l'humidité de l'air et la retient dans une surface de gravier, liant les fines des semaines durant. Une application contrôle la poussière bien plus longtemps que l'arrosage."
+          },
+          {
+            "q": "Jusqu'à quelle température agit-il ?",
+            "a": "Il fond la glace jusqu'à environ −15 °C — plus froid que le sel de voirie (−9 °C) mais moins que le calcium (−32 °C). Pour le grand froid, on le jumelle souvent au chlorure de calcium."
+          },
+          {
+            "q": "Fournissez-vous le chlorure de magnésium en liquide et en flocons ?",
+            "a": "Oui — saumure liquide pour pulvérisation et prémouillage et flocons secs pour épandeurs, en vrac, en bac et ensaché partout au Canada à prix contractuel."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "sodium-chloride",
+    "vol": 9900,
+    "melt": "−9 °C",
+    "formsEn": "Bulk · Bagged",
+    "formsFr": "Vrac · Ensaché",
+    "nameEn": "Sodium Chloride",
+    "nameFr": "Chlorure de sodium",
+    "formula": "NaCl",
+    "tagEn": "The economical high-volume de-icer.",
+    "tagFr": "Le déglaçant économique à grand volume.",
+    "bestEn": "High-volume road de-icing",
+    "bestFr": "Déglaçage routier à grand volume",
+    "paths": {
+      "en": "/products/sodium-chloride",
+      "fr": "/fr/produits/chlorure-de-sodium"
+    },
+    "image": {
+      "src": "/images/products/sodium-chloride.webp",
+      "altEn": "Sodium chloride bulk de-icing salt, Canada",
+      "altFr": "Sel de déglaçage en vrac (chlorure de sodium), Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Sodium Chloride Supplier in Canada",
+        "best": "High-volume road de-icing & water treatment",
+        "takeaways": [
+          "The most economical de-icer per tonne, effective to about −9 °C.",
+          "Also the standard salt for water softening and brine regeneration.",
+          "Supplied in bulk and bagged formats for roads, lots and treatment plants nationwide."
+        ],
+        "desc": [
+          "Sodium chloride (NaCl) is the workhorse of the chloride family — the same salt used for high-volume road de-icing and for water softening, depending on grade. As a de-icer it is the most economical option per tonne and clears the majority of winter events down to about −9 °C, which is why it is the default for municipal road networks and large commercial lots. Softener and treatment grades run to 99 % purity, alongside the standard de-icing grade effective to −9 °C.",
+          "Above that temperature there is rarely a reason to pay for anything stronger; below it, sodium chloride slows down and crews shift to calcium chloride. Many programs pre-wet sodium chloride with brine to make it stick to the road and start melting sooner, stretching each tonne further.",
+          "In water treatment, high-purity sodium chloride recharges the resin in water softeners and feeds brine systems. The cleaner evaporated and pellet grades dissolve with little residue, which is why commercial and municipal softeners favour them over coarse salt. We supply both the technical de-icing grade and high-purity treatment grades.",
+          "Chloride.ca ships NaCl in bulk for road and plant use and in palletized bags for sites without bulk handling, to every province and territory, with a certificate of analysis where purity has to be documented. Call for contract volume pricing on road salt or treatment-grade NaCl.",
+          "Because the same compound serves two very different markets, getting the grade right matters: a coarse de-icing salt is wrong for a softener, and a high-purity treatment grade is an expensive way to clear a road. We carry both and match the grade, purity and format to whether you are de-icing pavement or regenerating resin."
+        ],
+        "features": [
+          "Most economical de-icer per tonne, effective to about −9 °C",
+          "High-purity grades for water softening and brine",
+          "Pre-wets well with brine to cut bounce and scatter",
+          "Bulk and palletized bagged formats nationwide",
+          "Certificate of analysis on treatment-grade product"
+        ],
+        "specs": [
+          [
+            "Chemical formula",
+            "NaCl"
+          ],
+          [
+            "Lowest melt temp",
+            "−9 °C"
+          ],
+          [
+            "Forms",
+            "Bulk · Bagged"
+          ],
+          [
+            "Grades",
+            "De-icing · high-purity treatment"
+          ],
+          [
+            "Primary uses",
+            "Road de-icing · water softening"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "What is the molar mass of sodium chloride?",
+            "a": "The sodium chloride molar mass (formula mass) is 58.44 g/mol — 22.99 for sodium plus 35.45 for chlorine. That low formula mass is why salt delivers so many melting ions per kilogram, and why it stays the most economical de-icer per tonne in every market we serve."
+          },
+          {
+            "q": "How cold is NaCl effective for de-icing?",
+            "a": "NaCl works to about −9 °C. Above that it is the most economical choice; in colder conditions crews switch to calcium chloride, often pre-wetting the salt with brine to extend its range."
+          },
+          {
+            "q": "Is NaCl the same as rock salt?",
+            "a": "Rock salt is mined NaCl used for de-icing. The same compound, refined to higher purity, is used as water-softener and treatment salt — we supply both grades."
+          },
+          {
+            "q": "Can you supply high-purity NaCl for water treatment?",
+            "a": "Yes — evaporated and pellet grades for softeners and brine systems, with a certificate of analysis, in bagged and bulk quantities across Canada."
+          },
+          {
+            "q": "Do you deliver bulk NaCl for road de-icing?",
+            "a": "Yes — bulk road salt for municipalities and contractors plus bagged product for smaller sites, on contract volume pricing nationwide."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de chlorure de sodium au Canada",
+        "best": "Déglaçage routier à grand volume et traitement des eaux",
+        "takeaways": [
+          "Le déglaçant le plus économique à la tonne, efficace jusqu'à environ −9 °C.",
+          "Aussi le sel standard pour l'adoucissement de l'eau et la régénération de saumure.",
+          "Offert en vrac et ensaché pour routes, stationnements et usines de traitement partout au pays."
+        ],
+        "desc": [
+          "Le chlorure de sodium (NaCl) est la bête de somme de la famille du chlorure — le même sel sert au déglaçage routier à grand volume et à l'adoucissement de l'eau, selon le grade. Comme déglaçant, c'est l'option la plus économique à la tonne et il dégage la majorité des épisodes hivernaux jusqu'à environ −9 °C, d'où son rôle par défaut pour les réseaux routiers municipaux et les grands stationnements. Les grades adoucisseur et traitement atteignent 99 % de pureté, aux côtés du grade de déglaçage efficace jusqu'à −9 °C.",
+          "Au-dessus de cette température, rien de plus fort ne se justifie souvent; en dessous, le chlorure de sodium ralentit et les équipes passent au chlorure de calcium. Beaucoup de programmes prémouillent le sel à la saumure pour qu'il colle à la route et fonde plus tôt, étirant chaque tonne.",
+          "En traitement des eaux, le chlorure de sodium de haute pureté régénère la résine des adoucisseurs et alimente les systèmes de saumure. Les grades évaporés et en granules plus propres se dissolvent avec peu de résidu, d'où leur préférence pour les adoucisseurs commerciaux et municipaux. Nous fournissons le grade technique de déglaçage et les grades de traitement de haute pureté.",
+          "Chloride.ca expédie le chlorure de sodium en vrac pour la route et les usines et en sacs palettisés pour les sites sans manutention en vrac, dans chaque province et territoire, avec certificat d'analyse là où la pureté doit être documentée. Appelez pour un prix contractuel sur le sel de voirie ou le chlorure de sodium de traitement."
+        ],
+        "features": [
+          "Déglaçant le plus économique à la tonne, efficace jusqu'à environ −9 °C",
+          "Grades de haute pureté pour adoucissement et saumure",
+          "Se prémouille bien à la saumure pour réduire les pertes",
+          "Formats vrac et ensaché palettisé partout au pays",
+          "Certificat d'analyse sur le produit de grade traitement"
+        ],
+        "specs": [
+          [
+            "Formule chimique",
+            "NaCl"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−9 °C"
+          ],
+          [
+            "Formes",
+            "Vrac · Ensaché"
+          ],
+          [
+            "Grades",
+            "Déglaçage · traitement haute pureté"
+          ],
+          [
+            "Idéal pour",
+            "Déglaçage routier · adoucissement"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Jusqu'à quelle température le chlorure de sodium déglace-t-il ?",
+            "a": "Il agit jusqu'à environ −9 °C. Au-dessus, c'est le choix le plus économique; par grand froid, on passe au chlorure de calcium, souvent en prémouillant le sel à la saumure."
+          },
+          {
+            "q": "Le chlorure de sodium est-il la même chose que le sel gemme ?",
+            "a": "Le sel gemme est du chlorure de sodium extrait, utilisé pour le déglaçage. Le même composé, raffiné à plus haute pureté, sert de sel adoucisseur et de traitement — nous offrons les deux grades."
+          },
+          {
+            "q": "Fournissez-vous du chlorure de sodium de haute pureté pour le traitement ?",
+            "a": "Oui — grades évaporé et en granules pour adoucisseurs et systèmes de saumure, avec certificat d'analyse, en formats ensaché et vrac partout au Canada."
+          },
+          {
+            "q": "Livrez-vous le sel de voirie en vrac pour le déglaçage ?",
+            "a": "Oui — sel de voirie en vrac pour municipalités et entrepreneurs et produit ensaché pour les plus petits sites, à prix contractuel partout au pays."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "potassium-chloride",
+    "vol": 8100,
+    "melt": "−7 °C",
+    "formsEn": "Pellet · Bagged",
+    "formsFr": "Granules · Ensaché",
+    "nameEn": "Potassium Chloride",
+    "nameFr": "Chlorure de potassium",
+    "formula": "KCl",
+    "tagEn": "For water softening & sensitive sites.",
+    "tagFr": "Pour l'adoucissement de l'eau et les sites sensibles.",
+    "bestEn": "Water softening & food-grade uses",
+    "bestFr": "Adoucissement de l'eau et usages alimentaires",
+    "paths": {
+      "en": "/products/potassium-chloride",
+      "fr": "/fr/produits/chlorure-de-potassium"
+    },
+    "image": {
+      "src": "/images/products/potassium-chloride.webp",
+      "altEn": "Bagged chloride product at a supply depot, Canada",
+      "altFr": "Produit de chlorure ensaché dans un dépôt, Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Potassium Chloride Supplier in Canada",
+        "best": "Water softening & food-grade uses",
+        "takeaways": [
+          "The low-sodium alternative for water softening — adds no sodium to treated water.",
+          "Available in food-grade purity for food and beverage processing.",
+          "Supplied as pellet and bagged product nationwide, with documentation."
+        ],
+        "desc": [
+          "Potassium chloride (KCl) is the specialist of the chloride family, chosen where sodium has to be kept out. As a water-softener salt it substitutes directly for sodium chloride but adds no sodium to the softened water — the reason it is specified for sodium-restricted households, gardens watered with softened water, and sites with limits on sodium in their wastewater discharge. KCl carries zero sodium into the discharge stream and ships as pellet, bagged and bulk, with food grade at 99 % purity. Its formula weight is 74.55 g/mol, delivering potassium alongside the chloride ion.",
+          "It costs more per tonne than sodium chloride and a softener may be set to use slightly more of it, but for the right application that trade-off is worth it. The same low-sodium property makes potassium chloride useful as a fertilizer-grade potash input in agriculture, where potassium is a key nutrient.",
+          "In food and beverage processing, food-grade potassium chloride serves as a salt substitute and a source of potassium, meeting recognized food-chemical purity standards distinct from technical grades. Each food or treatment use needs verified purity, which we back with a certificate of analysis.",
+          "Chloride.ca supplies potassium chloride as pellet for softeners and in bagged and bulk quantities for treatment, food and agricultural use, delivered across Canada. Tell us the application and we will match the grade, purity and packaging — call for a same-day quote.",
+          "Because KCl is a premium grade, it is worth specifying only where its low-sodium or food-grade properties are actually needed — a softener on a sodium-restricted home, a food line, or a field that needs potash. For ordinary softening with no sodium concern, standard sodium chloride is the more economical choice, and our team will tell you honestly which fits."
+        ],
+        "features": [
+          "Low-sodium softener salt — no sodium added to treated water",
+          "Food-grade purity available for food and beverage use",
+          "Also used as a potassium nutrient input in agriculture",
+          "Pellet and bagged formats, bulk on request",
+          "Certificate of analysis on food and treatment grades"
+        ],
+        "specs": [
+          [
+            "Chemical formula",
+            "KCl"
+          ],
+          [
+            "Lowest melt temp",
+            "−7 °C"
+          ],
+          [
+            "Forms",
+            "Pellet · Bagged"
+          ],
+          [
+            "Grades",
+            "Softener · food-grade · agricultural"
+          ],
+          [
+            "Primary uses",
+            "Water softening · food · agriculture"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "What is potassium chloride used for?",
+            "a": "Potassium chloride (KCl) is a salt used three ways: regenerating water softeners where sodium must stay out of the discharge, as a food-grade ingredient and low-sodium salt substitute, and as a potash nutrient input in agriculture. We supply softener pellet, food and technical grades with a certificate of analysis."
+          },
+          {
+            "q": "Why use KCl instead of sodium chloride in a softener?",
+            "a": "KCl adds no sodium to the softened water, so it is chosen for sodium-restricted use, for watering sensitive plants, and where local rules limit sodium in wastewater. It costs more but keeps sodium out."
+          },
+          {
+            "q": "Is your KCl food grade?",
+            "a": "We supply food-grade KCl that meets recognized food-chemical purity standards, distinct from technical grade, with a certificate of analysis for food and beverage processors."
+          },
+          {
+            "q": "Can KCl be used in agriculture?",
+            "a": "Yes — as a potash input it supplies potassium, an essential crop nutrient. We supply agricultural-grade KCl in bagged and bulk quantities."
+          },
+          {
+            "q": "Do you deliver KCl across Canada?",
+            "a": "Yes — pellet for softeners and bagged or bulk product for treatment, food and farm use, shipped nationwide with documentation."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de chlorure de potassium au Canada",
+        "best": "Adoucissement de l'eau et usages alimentaires",
+        "takeaways": [
+          "L'alternative faible en sodium pour l'adoucissement — n'ajoute aucun sodium à l'eau traitée.",
+          "Offert en pureté alimentaire pour la transformation des aliments et boissons.",
+          "Fourni en granules et ensaché partout au pays, avec documentation."
+        ],
+        "desc": [
+          "Le chlorure de potassium (KCl) est le spécialiste de la famille du chlorure, choisi là où le sodium doit être écarté. Comme sel adoucisseur, il remplace directement le chlorure de sodium mais n'ajoute aucun sodium à l'eau adoucie — la raison pour laquelle on le spécifie pour les ménages à régime hyposodé, les jardins arrosés à l'eau adoucie et les sites limités en sodium dans leurs eaux usées. Le KCl n'apporte aucun sodium au rejet et s'expédie en granules, en sacs et en vrac, avec un grade alimentaire à 99 % de pureté. Sa masse molaire est de 74,55 g/mol, apportant du potassium avec l'ion chlorure.",
+          "Il coûte plus cher à la tonne que le chlorure de sodium et l'adoucisseur peut en utiliser un peu plus, mais pour la bonne application le compromis en vaut la peine. La même propriété faible en sodium rend le chlorure de potassium utile comme apport de potasse en agriculture, où le potassium est un nutriment clé.",
+          "En transformation des aliments et boissons, le chlorure de potassium de qualité alimentaire sert de substitut de sel et de source de potassium, respectant les normes de pureté alimentaire reconnues, distinctes des grades techniques. Chaque usage alimentaire ou de traitement exige une pureté vérifiée, que nous appuyons d'un certificat d'analyse.",
+          "Chloride.ca fournit le chlorure de potassium en granules pour adoucisseurs et en quantités ensachées et en vrac pour le traitement, l'alimentaire et l'agriculture, livré partout au Canada. Dites-nous l'application et nous adaptons grade, pureté et emballage — appelez pour une soumission le jour même."
+        ],
+        "features": [
+          "Sel adoucisseur faible en sodium — aucun sodium ajouté à l'eau",
+          "Pureté alimentaire offerte pour aliments et boissons",
+          "Aussi utilisé comme apport de potassium en agriculture",
+          "Formats granules et ensaché, vrac sur demande",
+          "Certificat d'analyse sur les grades alimentaire et traitement"
+        ],
+        "specs": [
+          [
+            "Formule chimique",
+            "KCl"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−7 °C"
+          ],
+          [
+            "Formes",
+            "Granules · Ensaché"
+          ],
+          [
+            "Grades",
+            "Adoucisseur · alimentaire · agricole"
+          ],
+          [
+            "Idéal pour",
+            "Adoucissement · alimentaire · agriculture"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Pourquoi utiliser le chlorure de potassium plutôt que le sodium dans un adoucisseur ?",
+            "a": "Le chlorure de potassium n'ajoute aucun sodium à l'eau adoucie; on le choisit donc pour l'usage hyposodé, l'arrosage de plantes sensibles et là où les règles limitent le sodium dans les eaux usées. Il coûte plus cher mais écarte le sodium."
+          },
+          {
+            "q": "Votre chlorure de potassium est-il de qualité alimentaire ?",
+            "a": "Nous fournissons un chlorure de potassium de qualité alimentaire conforme aux normes de pureté reconnues, distinct du grade technique, avec certificat d'analyse pour les transformateurs."
+          },
+          {
+            "q": "Le chlorure de potassium peut-il servir en agriculture ?",
+            "a": "Oui — comme apport de potasse, il fournit du potassium, un nutriment essentiel. Nous l'offrons en grade agricole, en quantités ensachées et en vrac."
+          },
+          {
+            "q": "Livrez-vous le chlorure de potassium partout au Canada ?",
+            "a": "Oui — granules pour adoucisseurs et produit ensaché ou en vrac pour le traitement, l'alimentaire et la ferme, expédié partout au pays avec documentation."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "rock-salt",
+    "vol": 4400,
+    "melt": "−9 °C",
+    "formsEn": "Bulk · Bagged",
+    "formsFr": "Vrac · Ensaché",
+    "nameEn": "Rock Salt (Road Salt)",
+    "nameFr": "Sel gemme (sel de voirie)",
+    "formula": "NaCl",
+    "tagEn": "Bulk highway & parking-lot melting.",
+    "tagFr": "Fonte en vrac, autoroutes et stationnements.",
+    "bestEn": "Highways, lots & sidewalks",
+    "bestFr": "Autoroutes, stationnements et trottoirs",
+    "paths": {
+      "en": "/products/rock-salt",
+      "fr": "/fr/produits/sel-gemme"
+    },
+    "image": {
+      "src": "/images/products/rock-salt.webp",
+      "altEn": "Bulk rock salt (road salt) pile, Canada",
+      "altFr": "Tas de sel gemme (sel de voirie) en vrac, Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Rock Salt (Road Salt) Supplier in Canada",
+        "best": "Highways, lots and sidewalks — high-volume winter de-icing",
+        "takeaways": [
+          "The economical, high-volume road de-icer, effective to about −9 °C.",
+          "Mined sodium chloride supplied as bulk and bagged product.",
+          "Pre-wets well with brine to cut bounce, scatter and waste."
+        ],
+        "desc": [
+          "Rock salt is mined sodium chloride (NaCl) — the de-icer that clears the majority of Canada's roads, parking lots and sidewalks every winter. Its appeal is simple economics: it is the lowest-cost de-icer per tonne and melts ice effectively down to about −9 °C, which covers most events through much of the country. Working range runs to about −9 °C, with bulk delivery by the tonne and 20 kg bags on pallets.",
+          "For high-volume road and lot work, nothing beats it on price. Crews spread it mechanically at maintenance rates, and pre-wetting it with liquid brine keeps the granules on the road instead of bouncing into the gutter, so each tonne goes further and the melt starts sooner.",
+          "Its limit is deep cold: below roughly −9 °C rock salt slows and then stops, so winter programs in cold regions keep calcium chloride on hand for the coldest nights, bridge decks and priority surfaces while rock salt carries the bulk of the season.",
+          "Chloride.ca supplies bulk road salt for municipalities and snow-and-ice contractors and palletized bagged rock salt for properties and walkways, delivered to every province and territory on contract volume pricing. Order bulk for the yard and bags for the truck on a single delivery — call for a same-day quote.",
+          "salt and refined sodium chloride are the same compound, but the mined de-icing grade is coarser and less pure than the treatment grade used in softeners — which is exactly what road work wants, since purity is irrelevant on pavement and the lower price is what matters at high volume. We supply the de-icing grade sized for spreaders and storage."
+        ],
+        "features": [
+          "Lowest-cost de-icer per tonne, effective to about −9 °C",
+          "Mined sodium chloride for roads, lots and sidewalks",
+          "Pre-wets with brine to cut bounce and scatter",
+          "Bulk for yards plus palletized bags for routes",
+          "Contract volume pricing and priority restock"
+        ],
+        "specs": [
+          [
+            "Chemical formula",
+            "NaCl"
+          ],
+          [
+            "Lowest melt temp",
+            "−9 °C"
+          ],
+          [
+            "Forms",
+            "Bulk · Bagged"
+          ],
+          [
+            "Best use",
+            "High-volume road and lot de-icing"
+          ],
+          [
+            "Packaging",
+            "Bulk · 20 kg bag · tote"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "How cold does salt work to?",
+            "a": "salt melts ice effectively to about −9 °C. Below that it slows down, so crews in cold regions reserve calcium chloride for deep cold while salt handles the bulk of the season."
+          },
+          {
+            "q": "Is salt the cheapest de-icer?",
+            "a": "Yes — per tonne, salt is the most economical de-icer, which is why it is the default for high-volume road and lot work above about −9 °C."
+          },
+          {
+            "q": "Should I pre-wet salt?",
+            "a": "Pre-wetting with brine helps salt stick to the road instead of bouncing and scattering, so it activates sooner and you use less. We supply both the salt and liquid brine."
+          },
+          {
+            "q": "Do you deliver bulk and bagged salt across Canada?",
+            "a": "Yes — bulk for municipal and contractor yards and palletized bags for properties, shipped to every province and territory on contract pricing."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de sel gemme (sel de voirie) au Canada",
+        "best": "Autoroutes, stationnements et trottoirs — déglaçage à grand volume",
+        "takeaways": [
+          "Le déglaçant routier économique à grand volume, efficace jusqu'à environ −9 °C.",
+          "Chlorure de sodium extrait, offert en vrac et ensaché.",
+          "Se prémouille bien à la saumure pour réduire pertes et gaspillage."
+        ],
+        "desc": [
+          "Le sel gemme est du chlorure de sodium (NaCl) extrait — le déglaçant qui dégage la majorité des routes, stationnements et trottoirs du Canada chaque hiver. Son attrait tient à une économie simple : c'est le déglaçant le moins cher à la tonne et il fond la glace jusqu'à environ −9 °C, ce qui couvre la plupart des épisodes dans une grande partie du pays. La plage de travail atteint environ −9 °C, avec livraison en vrac à la tonne et sacs de 20 kg sur palettes.",
+          "Pour le travail routier à grand volume, rien ne le bat sur le prix. Les équipes l'épandent mécaniquement aux taux d'entretien, et le prémouiller à la saumure liquide garde les granules sur la route au lieu de rebondir dans le caniveau, si bien que chaque tonne va plus loin et la fonte commence plus tôt.",
+          "Sa limite, c'est le grand froid : sous environ −9 °C, le sel gemme ralentit puis s'arrête; les programmes des régions froides gardent donc du chlorure de calcium pour les nuits les plus froides, les tabliers de pont et les surfaces prioritaires, le sel gemme assurant le gros de la saison.",
+          "Chloride.ca fournit le sel de voirie en vrac pour municipalités et entrepreneurs et le sel gemme ensaché palettisé pour propriétés et trottoirs, livré dans chaque province et territoire à prix contractuel. Commandez le vrac pour la cour et les sacs pour le camion en une livraison — appelez pour une soumission le jour même."
+        ],
+        "features": [
+          "Déglaçant le moins cher à la tonne, efficace jusqu'à environ −9 °C",
+          "Chlorure de sodium extrait pour routes, stationnements et trottoirs",
+          "Se prémouille à la saumure pour réduire les pertes",
+          "Vrac pour les cours et sacs palettisés pour les routes",
+          "Prix contractuel par volume et réapprovisionnement prioritaire"
+        ],
+        "specs": [
+          [
+            "Formule chimique",
+            "NaCl"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−9 °C"
+          ],
+          [
+            "Formes",
+            "Vrac · Ensaché"
+          ],
+          [
+            "Meilleur usage",
+            "Déglaçage routier à grand volume"
+          ],
+          [
+            "Emballage",
+            "Vrac · sac 20 kg · bac"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Jusqu'à quelle température agit le sel gemme ?",
+            "a": "Le sel gemme fond la glace jusqu'à environ −9 °C. En dessous il ralentit; les équipes des régions froides réservent le chlorure de calcium au grand froid pendant que le sel gemme assure le gros de la saison."
+          },
+          {
+            "q": "Le sel gemme est-il le déglaçant le moins cher ?",
+            "a": "Oui — à la tonne, le sel gemme est le déglaçant le plus économique, d'où son rôle par défaut pour le travail routier à grand volume au-dessus d'environ −9 °C."
+          },
+          {
+            "q": "Devrais-je prémouiller le sel gemme ?",
+            "a": "Le prémouillage à la saumure aide le sel à coller à la route au lieu de rebondir, donc il s'active plus tôt et on en utilise moins. Nous fournissons le sel et la saumure."
+          },
+          {
+            "q": "Livrez-vous le sel gemme en vrac et ensaché partout au Canada ?",
+            "a": "Oui — en vrac pour les cours municipales et d'entrepreneurs et en sacs palettisés pour les propriétés, expédié partout au pays à prix contractuel."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ice-melt-blend",
+    "clusterParent": "ice melt",
+    "primaryKeyword": "ice melt blend",
+    "vol": 1000.0,
+    "melt": "−25 °C",
+    "formsEn": "Bagged · Bulk",
+    "formsFr": "Ensaché · Vrac",
+    "nameEn": "Ice Melt Blend",
+    "nameFr": "Fondant mélangé",
+    "formula": "CaCl₂ + NaCl",
+    "tagEn": "Balanced speed, value and coverage.",
+    "tagFr": "Équilibre vitesse, valeur et couverture.",
+    "bestEn": "All-purpose commercial ice melt",
+    "bestFr": "Fondant commercial tout usage",
+    "paths": {
+      "en": "/products/ice-melt-blend",
+      "fr": "/fr/produits/melange-deglacant"
+    },
+    "image": {
+      "src": "/images/products/ice-melt-blend.webp",
+      "altEn": "Commercial ice melt blend granules, Canada",
+      "altFr": "Granules de fondant mélangé commercial, Canada"
+    },
+    "copy": {
+      "en": {
+        "h1": "Ice Melt Blend Supplier in Canada",
+        "best": "All-purpose commercial ice melt for lots and walkways",
+        "takeaways": [
+          "A calcium-chloride and sodium-chloride blend effective to about −25 °C.",
+          "Balances rock salt's economy with calcium chloride's cold-weather speed.",
+          "Supplied bagged and bulk for commercial properties and contractors."
+        ],
+        "desc": [
+          "Ice melt blend pairs sodium chloride with calcium chloride to land between the two on both price and performance. The salt keeps the cost down; the calcium chloride extends the working range and speeds the melt, so a single bagged product covers a wider band of conditions than rock salt alone — effective to about −25 °C. The blend is formulated to work to about −25 °C — between plain salt (−9 °C) and straight CaCl₂ (−32 °C) — in 20 kg bags.",
+          "That all-purpose character is why blended ice melt is the default bagged product for commercial properties, snow-and-ice contractors and facility crews. One pallet handles parking lots, entrances, stairs and walkways without having to stock several separate products, and it spreads cleanly by hand or with a walk-behind spreader.",
+          "Compared with straight calcium chloride, a blend costs less and is gentler to handle; compared with plain rock salt, it works in colder conditions and acts faster on bonded ice. For most commercial sites that mix of cost, range and convenience is the practical sweet spot.",
+          "Chloride.ca supplies ice melt blend in palletized bags for routes and crews and in bulk for higher-volume accounts, delivered to every province and territory with contract pricing and priority seasonal restock. Call for a same-day quote on bagged or bulk blend.",
+          "Blends are formulated to a ratio, not improvised, so the proportion of CaCl₂ to sodium chloride sets both the working temperature and the price. A higher calcium fraction buys colder performance and faster melt; a higher salt fraction keeps the cost down. Tell us the coldest conditions you need to cover and we will point you to the blend that matches without paying for range you will not use."
+        ],
+        "features": [
+          "CaCl₂ + NaCl blend effective to about −25 °C",
+          "All-purpose: lots, entrances, stairs and walkways",
+          "Cheaper than straight calcium, colder-rated than plain salt",
+          "Palletized bags for routes plus bulk for volume",
+          "Contract pricing and priority seasonal restock"
+        ],
+        "specs": [
+          [
+            "Composition",
+            "CaCl₂ + NaCl blend"
+          ],
+          [
+            "Lowest melt temp",
+            "−25 °C"
+          ],
+          [
+            "Forms",
+            "Bagged · Bulk"
+          ],
+          [
+            "Best use",
+            "All-purpose commercial ice melt"
+          ],
+          [
+            "Packaging",
+            "20 kg bag · tote · bulk"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "Do you have a pet friendly ice melt — and what about roofs?",
+            "a": "Yes — our pet-safe ice melt option is the magnesium-based blend, widely regarded as the pet friendly ice melt choice because it is less irritating to paws than straight rock salt. For roof ice melt (ice dams), use a calcium-based puck or bagged product in a breathable sock rather than spreading granules on shingles. Liquid ice melt (brine) is also available for pre-treating walkways before a storm."
+          },
+          {
+            "q": "What is ice melt blend made of?",
+            "a": "It is a blend of sodium chloride and CaCl₂ — the salt keeps the cost down while the CaCl₂ extends the working temperature and speeds the melt, effective to about −25 °C."
+          },
+          {
+            "q": "When should I use a blend instead of rock salt or CaCl₂?",
+            "a": "A blend suits commercial sites that want one all-purpose bagged product: colder-rated and faster than plain rock salt, more economical and easier to handle than straight CaCl₂."
+          },
+          {
+            "q": "Is ice melt blend good for walkways and entrances?",
+            "a": "Yes — it spreads cleanly by hand or walk-behind spreader and handles lots, stairs, entrances and walkways from one pallet, which is why contractors favour it."
+          },
+          {
+            "q": "Do you supply ice melt blend bagged and in bulk?",
+            "a": "Yes — palletized bags for crews and routes and bulk for higher-volume accounts, delivered nationwide with contract pricing and priority restock."
+          }
+        ]
+      },
+      "fr": {
+        "h1": "Fournisseur de fondant mélangé au Canada",
+        "best": "Fondant commercial tout usage pour stationnements et trottoirs",
+        "takeaways": [
+          "Un mélange de chlorure de calcium et de sodium efficace jusqu'à environ −25 °C.",
+          "Allie l'économie du sel gemme à la rapidité du chlorure de calcium par grand froid.",
+          "Offert ensaché et en vrac pour propriétés commerciales et entrepreneurs."
+        ],
+        "desc": [
+          "Le fondant mélangé jumelle le chlorure de sodium au chlorure de calcium pour se situer entre les deux sur le prix et la performance. Le sel garde le coût bas; le chlorure de calcium étend la plage d'efficacité et accélère la fonte, si bien qu'un seul produit ensaché couvre une plage de conditions plus large que le sel gemme seul — efficace jusqu'à environ −25 °C. Le mélange est formulé pour agir jusqu'à environ −25 °C — entre le sel (−9 °C) et le CaCl₂ pur (−32 °C) — en sacs de 20 kg.",
+          "Ce caractère tout usage explique pourquoi le fondant mélangé est le produit ensaché par défaut des propriétés commerciales, des entrepreneurs en déneigement et des équipes d'entretien. Une palette gère stationnements, entrées, escaliers et trottoirs sans avoir à stocker plusieurs produits, et il s'épand proprement à la main ou à l'épandeur.",
+          "Comparé au chlorure de calcium pur, un mélange coûte moins et se manipule plus doucement; comparé au sel gemme seul, il agit par temps plus froid et plus vite sur la glace adhérée. Pour la plupart des sites commerciaux, ce mélange de coût, de plage et de commodité est le compromis pratique.",
+          "Chloride.ca fournit le fondant mélangé en sacs palettisés pour les routes et équipes et en vrac pour les comptes à plus fort volume, livré dans chaque province et territoire avec prix contractuel et réapprovisionnement saisonnier prioritaire. Appelez pour une soumission le jour même."
+        ],
+        "features": [
+          "Mélange CaCl₂ + NaCl efficace jusqu'à environ −25 °C",
+          "Tout usage : stationnements, entrées, escaliers et trottoirs",
+          "Moins cher que le calcium pur, plus froid que le sel seul",
+          "Sacs palettisés pour les routes et vrac pour le volume",
+          "Prix contractuel et réapprovisionnement saisonnier prioritaire"
+        ],
+        "specs": [
+          [
+            "Composition",
+            "Mélange CaCl₂ + NaCl"
+          ],
+          [
+            "Temp. de fonte min.",
+            "−25 °C"
+          ],
+          [
+            "Formes",
+            "Ensaché · Vrac"
+          ],
+          [
+            "Meilleur usage",
+            "Fondant commercial tout usage"
+          ],
+          [
+            "Emballage",
+            "Sac 20 kg · bac · vrac"
+          ]
+        ],
+        "faqs": [
+          {
+            "q": "De quoi est fait le fondant mélangé ?",
+            "a": "C'est un mélange de chlorure de sodium et de chlorure de calcium — le sel garde le coût bas pendant que le chlorure de calcium étend la plage de température et accélère la fonte, efficace jusqu'à environ −25 °C."
+          },
+          {
+            "q": "Quand utiliser un mélange plutôt que le sel gemme ou le calcium ?",
+            "a": "Un mélange convient aux sites commerciaux qui veulent un seul produit ensaché tout usage : plus froid et plus rapide que le sel gemme, plus économique et plus facile à manipuler que le calcium pur."
+          },
+          {
+            "q": "Le fondant mélangé convient-il aux trottoirs et entrées ?",
+            "a": "Oui — il s'épand proprement à la main ou à l'épandeur et gère stationnements, escaliers, entrées et trottoirs à partir d'une palette, d'où sa faveur auprès des entrepreneurs."
+          },
+          {
+            "q": "Fournissez-vous le fondant mélangé ensaché et en vrac ?",
+            "a": "Oui — sacs palettisés pour équipes et routes et vrac pour les comptes à plus fort volume, livré partout au pays avec prix contractuel et réapprovisionnement prioritaire."
+          }
+        ]
+      }
+    }
+  }
+]

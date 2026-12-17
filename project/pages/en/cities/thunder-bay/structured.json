@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Thunder Bay",
+        "item": "https://chloride.ca/cities/thunder-bay"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Thunder Bay",
+    "description": "Thunder Bay cold reaches -20 °C, well past where plain salt works — Chloride.ca supplies the deep-cold and low-corrosion grades that keep its roads and lots clear throughout Ontario. Locally, Thunder Bay's port and −20 °C cold snaps make calcium chloride a winter staple, not a backup.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Thunder Bay, Ontario"
+    },
+    "url": "https://chloride.ca/cities/thunder-bay"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Thunder Bay",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Thunder Bay",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Thunder Bay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We do. Thunder Bay and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Thunder Bay's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Thunder Bay, CaCl₂ and MgCl₂ usually fit best given the -20 °C local lows; we confirm the exact grade and format for your equipment and site."
+        }
+      }
+    ]
+  }
+]

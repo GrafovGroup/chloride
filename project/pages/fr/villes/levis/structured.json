@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Lévis",
+        "item": "https://chloride.ca/fr/villes/levis"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Lévis",
+    "description": "Chloride.ca approvisionne Lévis et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Lévis sur la rive sud face à Québec partage le froid de −17 °C de la région.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Lévis, Quebec"
+    },
+    "url": "https://chloride.ca/fr/villes/levis"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Lévis",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lévis",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Lévis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Lévis et partout au Québec, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Lévis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Lévis, nous recommandons généralement CaCl₂ et rock salt — selon votre épandeur, votre entreposage et le froid local de -17 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Lethbridge",
+        "item": "https://chloride.ca/fr/villes/lethbridge"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Lethbridge",
+    "description": "Les opérations de Lethbridge obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Alberta. Localement, la position venteuse du sud de l'Alberta de Lethbridge mêle fontes par chinook et abat-poussière estival.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Lethbridge, Alberta"
+    },
+    "url": "https://chloride.ca/fr/villes/lethbridge"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Lethbridge",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lethbridge",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Lethbridge ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le chlorure est livré à Lethbridge et partout au Alberta en vrac, liquide, en bac et ensaché, sur contrat saisonnier pour les gros volumes ou à la demande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Lethbridge ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les hivers à -14 °C de Lethbridge orientent généralement vers CaCl₂ et rock salt — et nous adaptons grade, format et livraison à votre façon d'épandre et d'entreposer."
+        }
+      }
+    ]
+  }
+]

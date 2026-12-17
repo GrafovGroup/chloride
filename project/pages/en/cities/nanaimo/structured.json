@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Nanaimo",
+        "item": "https://chloride.ca/cities/nanaimo"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Nanaimo",
+    "description": "For Nanaimo, winter chloride is a sideline and process chloride is the year-round business — Chloride.ca supplies both ends across British Columbia. Locally, Nanaimo's island-mild winters keep de-icing light, with marine humidity shaping storage and handling.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Nanaimo, British Columbia"
+    },
+    "url": "https://chloride.ca/cities/nanaimo"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Nanaimo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nanaimo",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Nanaimo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Nanaimo and throughout British Columbia, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Nanaimo's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Nanaimo, we typically recommend rock salt and MgCl₂ — matched to your spreader, storage and the 1 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

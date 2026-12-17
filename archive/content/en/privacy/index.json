@@ -1,0 +1,818 @@
+{
+  "url": "https://chloride.ca/privacy",
+  "path": "/privacy",
+  "language": "en-CA",
+  "kind": "Legal",
+  "source": "site/privacy/index.html",
+  "sha256": "248ecc795c8933ce7ab32b621e53d92c65dfaa34986e9831b6b0816501060295",
+  "title": "Privacy Policy | Chloride.ca | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "How Chloride.ca collects, uses and protects the information you share when requesting quotes or contacting us. PIPEDA-compliant."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Privacy Policy | Chloride.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "How Chloride.ca collects, uses and protects the information you share when requesting quotes or contacting us. PIPEDA-compliant."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/privacy"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Privacy Policy | Chloride.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "How Chloride.ca collects, uses and protects the information you share when requesting quotes or contacting us. PIPEDA-compliant."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/privacy"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/privacy"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/confidentialite"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/privacy"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Privacy Policy",
+          "item": "https://chloride.ca/privacy"
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Privacy Policy"
+    },
+    {
+      "tag": "h2",
+      "text": "What we collect"
+    },
+    {
+      "tag": "h2",
+      "text": "How we use it"
+    },
+    {
+      "tag": "h2",
+      "text": "Consent and PIPEDA"
+    },
+    {
+      "tag": "h2",
+      "text": "Retention and security"
+    },
+    {
+      "tag": "h2",
+      "text": "Cookies"
+    },
+    {
+      "tag": "h2",
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "h1",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "p",
+          "text": "How Chloride.ca collects, uses and protects the information you share with us."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "What we collect"
+        },
+        {
+          "tag": "p",
+          "text": "When you request a quote or contact us, we collect the information you provide: your name, company, email address, phone number, delivery city and the details of your enquiry. Our website also records standard technical logs (IP address, pages visited) used only to operate and secure the site."
+        },
+        {
+          "tag": "h2",
+          "text": "How we use it"
+        },
+        {
+          "tag": "p",
+          "text": "We use your information to respond to your enquiry, prepare quotes, arrange delivery and maintain our business relationship. We do not sell, rent or trade your personal information to third parties. We share it only with service providers needed to fulfil your order (for example, carriers arranging delivery) and only to the extent required."
+        },
+        {
+          "tag": "h2",
+          "text": "Consent and PIPEDA"
+        },
+        {
+          "tag": "p",
+          "text": "We handle personal information in accordance with the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy legislation. By submitting a form you consent to the collection and use described here. You may withdraw consent, or request access to or correction of your information, at any time."
+        },
+        {
+          "tag": "h2",
+          "text": "Retention and security"
+        },
+        {
+          "tag": "p",
+          "text": "Quote and contact records are kept for as long as needed to serve your account and meet legal record-keeping obligations, then deleted. Access is limited to staff who need it, and data is stored with industry-standard safeguards."
+        },
+        {
+          "tag": "h2",
+          "text": "Cookies"
+        },
+        {
+          "tag": "p",
+          "text": "This site uses only the cookies necessary for it to function. We do not run third-party advertising trackers."
+        },
+        {
+          "tag": "h2",
+          "text": "Contact"
+        },
+        {
+          "tag": "p",
+          "text": "To ask a privacy question, request your data or file a concern, call 1-833-40-CHLOR or email sales@chloride.ca. You may also complain to the Office of the Privacy Commissioner of Canada."
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [],
+  "tables": [],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    }
+  ],
+  "media": [],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/confidentialite"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content"
+  ],
+  "highlights": []
+}

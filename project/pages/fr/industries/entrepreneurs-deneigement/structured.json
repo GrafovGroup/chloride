@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Entrepreneurs en déneigement",
+        "item": "https://chloride.ca/fr/industries/entrepreneurs-deneigement"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Entrepreneurs en déneigement",
+    "description": "Les entrepreneurs en gestion de la neige et de la glace choisissent Chloride.ca pour garder stationnements, trottoirs et entrées dégagés et sans risque de responsabilité. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/entrepreneurs-deneigement"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les entrepreneurs en déneigement ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les entrepreneurs en déneigement partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux entrepreneurs en déneigement ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Puis-je commander vrac et ensaché en une seule livraison ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — les entrepreneurs prennent couramment le sel gemme en vrac pour la cour et le fondant ensaché palettisé pour les camions en une livraison, pour approvisionner toute la route d'une commande."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Garantissez-vous le réapprovisionnement durant des tempêtes consécutives ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les comptes d'entrepreneurs sous contrat obtiennent réapprovisionnement prioritaire et prix saisonnier verrouillé, justement pour qu'un cycle de tempêtes consécutives ne laisse pas les équipes à court quand la responsabilité est la plus élevée."
+        }
+      }
+    ]
+  }
+]

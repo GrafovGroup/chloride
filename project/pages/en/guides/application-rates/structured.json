@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "De-Icer Application Rates",
+        "item": "https://chloride.ca/guides/application-rates"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "De-Icer Application Rates",
+    "description": "There is no single de-icer application rate — the right amount changes with temperature, the surface you are treating, and whether you are preventing ice from forming or melting ice already bonded. Too little and the surface stays dangerous; too much and you waste product, damage concrete and vegetation, and leave residue to sweep. Use the guidance below as a starting reference and adjust to the conditions in front of you. The same storm can need very different rates on a highway, a parking lot and a pedestrian walkway, and pre-treating before ice forms uses far less product than melting it after — so think in terms of temperature, surface and timing together rather than reaching for one fixed scoop every time.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/application-rates"
+  }
+]

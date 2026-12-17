@@ -1,0 +1,1248 @@
+{
+  "/": {
+    "json": "en/index.json",
+    "markdown": "en/index.md",
+    "title": "Bulk & Bagged Chloride Supplier in Canada",
+    "kind": "Home",
+    "language": "en-CA"
+  },
+  "/about": {
+    "json": "en/about/index.json",
+    "markdown": "en/about/index.md",
+    "title": "About Chloride.ca | Chloride.ca",
+    "kind": "About",
+    "language": "en-CA"
+  },
+  "/applications": {
+    "json": "en/applications/index.json",
+    "markdown": "en/applications/index.md",
+    "title": "Chloride Applications | Chloride.ca",
+    "kind": "Directory",
+    "language": "en-CA"
+  },
+  "/applications/concrete": {
+    "json": "en/applications/concrete/index.json",
+    "markdown": "en/applications/concrete/index.md",
+    "title": "Concrete & Construction Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/de-icing": {
+    "json": "en/applications/de-icing/index.json",
+    "markdown": "en/applications/de-icing/index.md",
+    "title": "De-Icing & Ice Melt Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/desiccant": {
+    "json": "en/applications/desiccant/index.json",
+    "markdown": "en/applications/desiccant/index.md",
+    "title": "Desiccant & Drying Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/dust-control": {
+    "json": "en/applications/dust-control/index.json",
+    "markdown": "en/applications/dust-control/index.md",
+    "title": "Dust Control Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/food-grade": {
+    "json": "en/applications/food-grade/index.json",
+    "markdown": "en/applications/food-grade/index.md",
+    "title": "Food-Grade Chloride Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/industrial": {
+    "json": "en/applications/industrial/index.json",
+    "markdown": "en/applications/industrial/index.md",
+    "title": "Industrial Processing Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/refrigeration-brine": {
+    "json": "en/applications/refrigeration-brine/index.json",
+    "markdown": "en/applications/refrigeration-brine/index.md",
+    "title": "Refrigeration & Brine Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/applications/water-treatment": {
+    "json": "en/applications/water-treatment/index.json",
+    "markdown": "en/applications/water-treatment/index.md",
+    "title": "Water Treatment Chloride Products | Chloride.ca",
+    "kind": "Application",
+    "language": "en-CA"
+  },
+  "/cities": {
+    "json": "en/cities/index.json",
+    "markdown": "en/cities/index.md",
+    "title": "Chloride Delivery by City | Chloride.ca",
+    "kind": "Directory",
+    "language": "en-CA"
+  },
+  "/cities/abbotsford": {
+    "json": "en/cities/abbotsford/index.json",
+    "markdown": "en/cities/abbotsford/index.md",
+    "title": "Chloride Supplier in Abbotsford, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/barrie": {
+    "json": "en/cities/barrie/index.json",
+    "markdown": "en/cities/barrie/index.md",
+    "title": "Chloride Supplier in Barrie, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/brampton": {
+    "json": "en/cities/brampton/index.json",
+    "markdown": "en/cities/brampton/index.md",
+    "title": "Chloride Supplier in Brampton, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/burnaby": {
+    "json": "en/cities/burnaby/index.json",
+    "markdown": "en/cities/burnaby/index.md",
+    "title": "Chloride Supplier in Burnaby, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/calgary": {
+    "json": "en/cities/calgary/index.json",
+    "markdown": "en/cities/calgary/index.md",
+    "title": "Chloride Supplier in Calgary, AB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/charlottetown": {
+    "json": "en/cities/charlottetown/index.json",
+    "markdown": "en/cities/charlottetown/index.md",
+    "title": "Chloride Supplier in Charlottetown, PE | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/coquitlam": {
+    "json": "en/cities/coquitlam/index.json",
+    "markdown": "en/cities/coquitlam/index.md",
+    "title": "Chloride Supplier in Coquitlam, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/edmonton": {
+    "json": "en/cities/edmonton/index.json",
+    "markdown": "en/cities/edmonton/index.md",
+    "title": "Chloride Supplier in Edmonton, AB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/fredericton": {
+    "json": "en/cities/fredericton/index.json",
+    "markdown": "en/cities/fredericton/index.md",
+    "title": "Chloride Supplier in Fredericton, NB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/gatineau": {
+    "json": "en/cities/gatineau/index.json",
+    "markdown": "en/cities/gatineau/index.md",
+    "title": "Chloride Supplier in Gatineau, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/guelph": {
+    "json": "en/cities/guelph/index.json",
+    "markdown": "en/cities/guelph/index.md",
+    "title": "Chloride Supplier in Guelph, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/halifax": {
+    "json": "en/cities/halifax/index.json",
+    "markdown": "en/cities/halifax/index.md",
+    "title": "Chloride Supplier in Halifax, NS | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/hamilton": {
+    "json": "en/cities/hamilton/index.json",
+    "markdown": "en/cities/hamilton/index.md",
+    "title": "Chloride Supplier in Hamilton, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/kelowna": {
+    "json": "en/cities/kelowna/index.json",
+    "markdown": "en/cities/kelowna/index.md",
+    "title": "Chloride Supplier in Kelowna, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/kingston": {
+    "json": "en/cities/kingston/index.json",
+    "markdown": "en/cities/kingston/index.md",
+    "title": "Chloride Supplier in Kingston, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/kitchener": {
+    "json": "en/cities/kitchener/index.json",
+    "markdown": "en/cities/kitchener/index.md",
+    "title": "Chloride Supplier in Kitchener, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/laval": {
+    "json": "en/cities/laval/index.json",
+    "markdown": "en/cities/laval/index.md",
+    "title": "Chloride Supplier in Laval, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/lethbridge": {
+    "json": "en/cities/lethbridge/index.json",
+    "markdown": "en/cities/lethbridge/index.md",
+    "title": "Chloride Supplier in Lethbridge, AB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/levis": {
+    "json": "en/cities/levis/index.json",
+    "markdown": "en/cities/levis/index.md",
+    "title": "Chloride Supplier in Lévis, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/london": {
+    "json": "en/cities/london/index.json",
+    "markdown": "en/cities/london/index.md",
+    "title": "Chloride Supplier in London, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/longueuil": {
+    "json": "en/cities/longueuil/index.json",
+    "markdown": "en/cities/longueuil/index.md",
+    "title": "Chloride Supplier in Longueuil, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/markham": {
+    "json": "en/cities/markham/index.json",
+    "markdown": "en/cities/markham/index.md",
+    "title": "Chloride Supplier in Markham, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/mississauga": {
+    "json": "en/cities/mississauga/index.json",
+    "markdown": "en/cities/mississauga/index.md",
+    "title": "Chloride Supplier in Mississauga, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/moncton": {
+    "json": "en/cities/moncton/index.json",
+    "markdown": "en/cities/moncton/index.md",
+    "title": "Chloride Supplier in Moncton, NB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/montreal": {
+    "json": "en/cities/montreal/index.json",
+    "markdown": "en/cities/montreal/index.md",
+    "title": "Chloride Supplier in Montreal, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/nanaimo": {
+    "json": "en/cities/nanaimo/index.json",
+    "markdown": "en/cities/nanaimo/index.md",
+    "title": "Chloride Supplier in Nanaimo, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/oshawa": {
+    "json": "en/cities/oshawa/index.json",
+    "markdown": "en/cities/oshawa/index.md",
+    "title": "Chloride Supplier in Oshawa, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/ottawa": {
+    "json": "en/cities/ottawa/index.json",
+    "markdown": "en/cities/ottawa/index.md",
+    "title": "Chloride Supplier in Ottawa, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/quebec-city": {
+    "json": "en/cities/quebec-city/index.json",
+    "markdown": "en/cities/quebec-city/index.md",
+    "title": "Chloride Supplier in Quebec City, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/red-deer": {
+    "json": "en/cities/red-deer/index.json",
+    "markdown": "en/cities/red-deer/index.md",
+    "title": "Chloride Supplier in Red Deer, AB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/regina": {
+    "json": "en/cities/regina/index.json",
+    "markdown": "en/cities/regina/index.md",
+    "title": "Chloride Supplier in Regina, SK | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/richmond": {
+    "json": "en/cities/richmond/index.json",
+    "markdown": "en/cities/richmond/index.md",
+    "title": "Chloride Supplier in Richmond, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/saguenay": {
+    "json": "en/cities/saguenay/index.json",
+    "markdown": "en/cities/saguenay/index.md",
+    "title": "Chloride Supplier in Saguenay, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/saint-john": {
+    "json": "en/cities/saint-john/index.json",
+    "markdown": "en/cities/saint-john/index.md",
+    "title": "Chloride Supplier in Saint John, NB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/saskatoon": {
+    "json": "en/cities/saskatoon/index.json",
+    "markdown": "en/cities/saskatoon/index.md",
+    "title": "Chloride Supplier in Saskatoon, SK | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/sherbrooke": {
+    "json": "en/cities/sherbrooke/index.json",
+    "markdown": "en/cities/sherbrooke/index.md",
+    "title": "Chloride Supplier in Sherbrooke, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/st-johns": {
+    "json": "en/cities/st-johns/index.json",
+    "markdown": "en/cities/st-johns/index.md",
+    "title": "Chloride Supplier in St. John's, NL | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/sudbury": {
+    "json": "en/cities/sudbury/index.json",
+    "markdown": "en/cities/sudbury/index.md",
+    "title": "Chloride Supplier in Sudbury, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/surrey": {
+    "json": "en/cities/surrey/index.json",
+    "markdown": "en/cities/surrey/index.md",
+    "title": "Chloride Supplier in Surrey, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/thunder-bay": {
+    "json": "en/cities/thunder-bay/index.json",
+    "markdown": "en/cities/thunder-bay/index.md",
+    "title": "Chloride Supplier in Thunder Bay, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/toronto": {
+    "json": "en/cities/toronto/index.json",
+    "markdown": "en/cities/toronto/index.md",
+    "title": "Chloride Supplier in Toronto, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/trois-rivieres": {
+    "json": "en/cities/trois-rivieres/index.json",
+    "markdown": "en/cities/trois-rivieres/index.md",
+    "title": "Chloride Supplier in Trois-Rivières, QC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/vancouver": {
+    "json": "en/cities/vancouver/index.json",
+    "markdown": "en/cities/vancouver/index.md",
+    "title": "Chloride Supplier in Vancouver, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/vaughan": {
+    "json": "en/cities/vaughan/index.json",
+    "markdown": "en/cities/vaughan/index.md",
+    "title": "Chloride Supplier in Vaughan, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/victoria": {
+    "json": "en/cities/victoria/index.json",
+    "markdown": "en/cities/victoria/index.md",
+    "title": "Chloride Supplier in Victoria, BC | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/whitehorse": {
+    "json": "en/cities/whitehorse/index.json",
+    "markdown": "en/cities/whitehorse/index.md",
+    "title": "Chloride Supplier in Whitehorse, YT | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/windsor": {
+    "json": "en/cities/windsor/index.json",
+    "markdown": "en/cities/windsor/index.md",
+    "title": "Chloride Supplier in Windsor, ON | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/cities/winnipeg": {
+    "json": "en/cities/winnipeg/index.json",
+    "markdown": "en/cities/winnipeg/index.md",
+    "title": "Chloride Supplier in Winnipeg, MB | Chloride.ca",
+    "kind": "City",
+    "language": "en-CA"
+  },
+  "/contact": {
+    "json": "en/contact/index.json",
+    "markdown": "en/contact/index.md",
+    "title": "Contact Chloride.ca | Chloride.ca",
+    "kind": "Contact",
+    "language": "en-CA"
+  },
+  "/faq": {
+    "json": "en/faq/index.json",
+    "markdown": "en/faq/index.md",
+    "title": "Chloride FAQ | Chloride.ca",
+    "kind": "FAQ",
+    "language": "en-CA"
+  },
+  "/fr": {
+    "json": "fr/index.json",
+    "markdown": "fr/index.md",
+    "title": "Fournisseur de chlorure en vrac et ensaché au Canada",
+    "kind": "Home",
+    "language": "fr-CA"
+  },
+  "/fr/a-propos": {
+    "json": "fr/a-propos/index.json",
+    "markdown": "fr/a-propos/index.md",
+    "title": "À propos de Chloride.ca | Chloride.ca",
+    "kind": "About",
+    "language": "fr-CA"
+  },
+  "/fr/applications": {
+    "json": "fr/applications/index.json",
+    "markdown": "fr/applications/index.md",
+    "title": "Applications du chlorure | Chloride.ca",
+    "kind": "Directory",
+    "language": "fr-CA"
+  },
+  "/fr/applications/abat-poussiere": {
+    "json": "fr/applications/abat-poussiere/index.json",
+    "markdown": "fr/applications/abat-poussiere/index.md",
+    "title": "Abat-poussière au chlorure | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/beton": {
+    "json": "fr/applications/beton/index.json",
+    "markdown": "fr/applications/beton/index.md",
+    "title": "Chlorure de calcium pour béton | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/deglacage": {
+    "json": "fr/applications/deglacage/index.json",
+    "markdown": "fr/applications/deglacage/index.md",
+    "title": "Sel de déglaçage et déglaçant | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/dessiccant": {
+    "json": "fr/applications/dessiccant/index.json",
+    "markdown": "fr/applications/dessiccant/index.md",
+    "title": "Chlorure de calcium dessiccant | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/industriel": {
+    "json": "fr/applications/industriel/index.json",
+    "markdown": "fr/applications/industriel/index.md",
+    "title": "Chlorure industriel | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/qualite-alimentaire": {
+    "json": "fr/applications/qualite-alimentaire/index.json",
+    "markdown": "fr/applications/qualite-alimentaire/index.md",
+    "title": "Chlorure de calcium alimentaire | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/saumure-refrigeration": {
+    "json": "fr/applications/saumure-refrigeration/index.json",
+    "markdown": "fr/applications/saumure-refrigeration/index.md",
+    "title": "Saumure de chlorure de calcium | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/applications/traitement-des-eaux": {
+    "json": "fr/applications/traitement-des-eaux/index.json",
+    "markdown": "fr/applications/traitement-des-eaux/index.md",
+    "title": "Chlorure pour traitement des eaux | Chloride.ca",
+    "kind": "Application",
+    "language": "fr-CA"
+  },
+  "/fr/conditions": {
+    "json": "fr/conditions/index.json",
+    "markdown": "fr/conditions/index.md",
+    "title": "Conditions d'utilisation | Chloride.ca | Chloride.ca",
+    "kind": "Legal",
+    "language": "fr-CA"
+  },
+  "/fr/confidentialite": {
+    "json": "fr/confidentialite/index.json",
+    "markdown": "fr/confidentialite/index.md",
+    "title": "Politique de confidentialité | Chloride.ca | Chloride.ca",
+    "kind": "Legal",
+    "language": "fr-CA"
+  },
+  "/fr/contact": {
+    "json": "fr/contact/index.json",
+    "markdown": "fr/contact/index.md",
+    "title": "Contacter Chloride.ca | Chloride.ca",
+    "kind": "Contact",
+    "language": "fr-CA"
+  },
+  "/fr/demander-une-soumission": {
+    "json": "fr/demander-une-soumission/index.json",
+    "markdown": "fr/demander-une-soumission/index.md",
+    "title": "Demander une soumission de chlorure | Chloride.ca",
+    "kind": "Quote",
+    "language": "fr-CA"
+  },
+  "/fr/faq": {
+    "json": "fr/faq/index.json",
+    "markdown": "fr/faq/index.md",
+    "title": "Questions fréquentes sur le chlorure | Chloride.ca",
+    "kind": "FAQ",
+    "language": "fr-CA"
+  },
+  "/fr/guides": {
+    "json": "fr/guides/index.json",
+    "markdown": "fr/guides/index.md",
+    "title": "Guides et ressources sur le chlorure | Chloride.ca",
+    "kind": "Directory",
+    "language": "fr-CA"
+  },
+  "/fr/guides/cacl2-vs-mgcl2": {
+    "json": "fr/guides/cacl2-vs-mgcl2/index.json",
+    "markdown": "fr/guides/cacl2-vs-mgcl2/index.md",
+    "title": "Chlorure de calcium ou de magnésium | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/couverture-deglacant": {
+    "json": "fr/guides/couverture-deglacant/index.json",
+    "markdown": "fr/guides/couverture-deglacant/index.md",
+    "title": "Taux de couverture des fondants | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/entreposage-manutention": {
+    "json": "fr/guides/entreposage-manutention/index.json",
+    "markdown": "fr/guides/entreposage-manutention/index.md",
+    "title": "Entreposage et manutention du chlorure | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/guide-abat-poussiere": {
+    "json": "fr/guides/guide-abat-poussiere/index.json",
+    "markdown": "fr/guides/guide-abat-poussiere/index.md",
+    "title": "Comment appliquer l'abat-poussière | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/guide-sel-adoucisseur": {
+    "json": "fr/guides/guide-sel-adoucisseur/index.json",
+    "markdown": "fr/guides/guide-sel-adoucisseur/index.md",
+    "title": "Guide du sel adoucisseur | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/liquide-vs-flocons": {
+    "json": "fr/guides/liquide-vs-flocons/index.json",
+    "markdown": "fr/guides/liquide-vs-flocons/index.md",
+    "title": "Déglaçant liquide ou en flocons | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/sel-voirie-vs-calcium": {
+    "json": "fr/guides/sel-voirie-vs-calcium/index.json",
+    "markdown": "fr/guides/sel-voirie-vs-calcium/index.md",
+    "title": "Sel de voirie ou chlorure de calcium | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/guides/taux-application": {
+    "json": "fr/guides/taux-application/index.json",
+    "markdown": "fr/guides/taux-application/index.md",
+    "title": "Taux d'application des déglaçants | Chloride.ca",
+    "kind": "Guide",
+    "language": "fr-CA"
+  },
+  "/fr/industries": {
+    "json": "fr/industries/index.json",
+    "markdown": "fr/industries/index.md",
+    "title": "Industries desservies | Chloride.ca",
+    "kind": "Directory",
+    "language": "fr-CA"
+  },
+  "/fr/industries/agriculture-alimentation": {
+    "json": "fr/industries/agriculture-alimentation/index.json",
+    "markdown": "fr/industries/agriculture-alimentation/index.md",
+    "title": "Chlorure pour Agriculture et alimentaire | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/industries/construction-routiere": {
+    "json": "fr/industries/construction-routiere/index.json",
+    "markdown": "fr/industries/construction-routiere/index.md",
+    "title": "Chlorure pour Construction routière | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/industries/entrepreneurs-deneigement": {
+    "json": "fr/industries/entrepreneurs-deneigement/index.json",
+    "markdown": "fr/industries/entrepreneurs-deneigement/index.md",
+    "title": "Chlorure pour Entrepreneurs en déneigement | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/industries/municipalites": {
+    "json": "fr/industries/municipalites/index.json",
+    "markdown": "fr/industries/municipalites/index.md",
+    "title": "Chlorure pour Municipalités | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/industries/petrole-gaz": {
+    "json": "fr/industries/petrole-gaz/index.json",
+    "markdown": "fr/industries/petrole-gaz/index.md",
+    "title": "Chlorure pour Pétrole et gaz | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/industries/usines-traitement-eaux": {
+    "json": "fr/industries/usines-traitement-eaux/index.json",
+    "markdown": "fr/industries/usines-traitement-eaux/index.md",
+    "title": "Chlorure pour Usines de traitement des eaux | Chloride.ca",
+    "kind": "Industry",
+    "language": "fr-CA"
+  },
+  "/fr/produits": {
+    "json": "fr/produits/index.json",
+    "markdown": "fr/produits/index.md",
+    "title": "Produits de chlorure | Chloride.ca",
+    "kind": "Directory",
+    "language": "fr-CA"
+  },
+  "/fr/produits/chlorure-de-calcium": {
+    "json": "fr/produits/chlorure-de-calcium/index.json",
+    "markdown": "fr/produits/chlorure-de-calcium/index.md",
+    "title": "Fournisseur de chlorure de calcium au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/produits/chlorure-de-magnesium": {
+    "json": "fr/produits/chlorure-de-magnesium/index.json",
+    "markdown": "fr/produits/chlorure-de-magnesium/index.md",
+    "title": "Fournisseur de chlorure de magnésium au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/produits/chlorure-de-potassium": {
+    "json": "fr/produits/chlorure-de-potassium/index.json",
+    "markdown": "fr/produits/chlorure-de-potassium/index.md",
+    "title": "Fournisseur de chlorure de potassium au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/produits/chlorure-de-sodium": {
+    "json": "fr/produits/chlorure-de-sodium/index.json",
+    "markdown": "fr/produits/chlorure-de-sodium/index.md",
+    "title": "Fournisseur de chlorure de sodium au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/produits/melange-deglacant": {
+    "json": "fr/produits/melange-deglacant/index.json",
+    "markdown": "fr/produits/melange-deglacant/index.md",
+    "title": "Fournisseur de fondant mélangé au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/produits/sel-gemme": {
+    "json": "fr/produits/sel-gemme/index.json",
+    "markdown": "fr/produits/sel-gemme/index.md",
+    "title": "Fournisseur de sel gemme (sel de voirie) au Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "fr-CA"
+  },
+  "/fr/villes": {
+    "json": "fr/villes/index.json",
+    "markdown": "fr/villes/index.md",
+    "title": "Livraison de chlorure par ville | Chloride.ca",
+    "kind": "Directory",
+    "language": "fr-CA"
+  },
+  "/fr/villes/abbotsford": {
+    "json": "fr/villes/abbotsford/index.json",
+    "markdown": "fr/villes/abbotsford/index.md",
+    "title": "Fournisseur de chlorure à Abbotsford (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/barrie": {
+    "json": "fr/villes/barrie/index.json",
+    "markdown": "fr/villes/barrie/index.md",
+    "title": "Fournisseur de chlorure à Barrie (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/brampton": {
+    "json": "fr/villes/brampton/index.json",
+    "markdown": "fr/villes/brampton/index.md",
+    "title": "Fournisseur de chlorure à Brampton (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/burnaby": {
+    "json": "fr/villes/burnaby/index.json",
+    "markdown": "fr/villes/burnaby/index.md",
+    "title": "Fournisseur de chlorure à Burnaby (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/calgary": {
+    "json": "fr/villes/calgary/index.json",
+    "markdown": "fr/villes/calgary/index.md",
+    "title": "Fournisseur de chlorure à Calgary (AB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/charlottetown": {
+    "json": "fr/villes/charlottetown/index.json",
+    "markdown": "fr/villes/charlottetown/index.md",
+    "title": "Fournisseur de chlorure à Charlottetown (PE) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/coquitlam": {
+    "json": "fr/villes/coquitlam/index.json",
+    "markdown": "fr/villes/coquitlam/index.md",
+    "title": "Fournisseur de chlorure à Coquitlam (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/edmonton": {
+    "json": "fr/villes/edmonton/index.json",
+    "markdown": "fr/villes/edmonton/index.md",
+    "title": "Fournisseur de chlorure à Edmonton (AB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/fredericton": {
+    "json": "fr/villes/fredericton/index.json",
+    "markdown": "fr/villes/fredericton/index.md",
+    "title": "Fournisseur de chlorure à Fredericton (NB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/gatineau": {
+    "json": "fr/villes/gatineau/index.json",
+    "markdown": "fr/villes/gatineau/index.md",
+    "title": "Fournisseur de chlorure à Gatineau (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/guelph": {
+    "json": "fr/villes/guelph/index.json",
+    "markdown": "fr/villes/guelph/index.md",
+    "title": "Fournisseur de chlorure à Guelph (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/halifax": {
+    "json": "fr/villes/halifax/index.json",
+    "markdown": "fr/villes/halifax/index.md",
+    "title": "Fournisseur de chlorure à Halifax (NS) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/hamilton": {
+    "json": "fr/villes/hamilton/index.json",
+    "markdown": "fr/villes/hamilton/index.md",
+    "title": "Fournisseur de chlorure à Hamilton (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/kelowna": {
+    "json": "fr/villes/kelowna/index.json",
+    "markdown": "fr/villes/kelowna/index.md",
+    "title": "Fournisseur de chlorure à Kelowna (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/kingston": {
+    "json": "fr/villes/kingston/index.json",
+    "markdown": "fr/villes/kingston/index.md",
+    "title": "Fournisseur de chlorure à Kingston (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/kitchener": {
+    "json": "fr/villes/kitchener/index.json",
+    "markdown": "fr/villes/kitchener/index.md",
+    "title": "Fournisseur de chlorure à Kitchener (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/laval": {
+    "json": "fr/villes/laval/index.json",
+    "markdown": "fr/villes/laval/index.md",
+    "title": "Fournisseur de chlorure à Laval (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/lethbridge": {
+    "json": "fr/villes/lethbridge/index.json",
+    "markdown": "fr/villes/lethbridge/index.md",
+    "title": "Fournisseur de chlorure à Lethbridge (AB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/levis": {
+    "json": "fr/villes/levis/index.json",
+    "markdown": "fr/villes/levis/index.md",
+    "title": "Fournisseur de chlorure à Lévis (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/london": {
+    "json": "fr/villes/london/index.json",
+    "markdown": "fr/villes/london/index.md",
+    "title": "Fournisseur de chlorure à London (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/longueuil": {
+    "json": "fr/villes/longueuil/index.json",
+    "markdown": "fr/villes/longueuil/index.md",
+    "title": "Fournisseur de chlorure à Longueuil (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/markham": {
+    "json": "fr/villes/markham/index.json",
+    "markdown": "fr/villes/markham/index.md",
+    "title": "Fournisseur de chlorure à Markham (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/mississauga": {
+    "json": "fr/villes/mississauga/index.json",
+    "markdown": "fr/villes/mississauga/index.md",
+    "title": "Fournisseur de chlorure à Mississauga (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/moncton": {
+    "json": "fr/villes/moncton/index.json",
+    "markdown": "fr/villes/moncton/index.md",
+    "title": "Fournisseur de chlorure à Moncton (NB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/montreal": {
+    "json": "fr/villes/montreal/index.json",
+    "markdown": "fr/villes/montreal/index.md",
+    "title": "Fournisseur de chlorure à Montréal (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/nanaimo": {
+    "json": "fr/villes/nanaimo/index.json",
+    "markdown": "fr/villes/nanaimo/index.md",
+    "title": "Fournisseur de chlorure à Nanaimo (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/oshawa": {
+    "json": "fr/villes/oshawa/index.json",
+    "markdown": "fr/villes/oshawa/index.md",
+    "title": "Fournisseur de chlorure à Oshawa (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/ottawa": {
+    "json": "fr/villes/ottawa/index.json",
+    "markdown": "fr/villes/ottawa/index.md",
+    "title": "Fournisseur de chlorure à Ottawa (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/quebec-city": {
+    "json": "fr/villes/quebec-city/index.json",
+    "markdown": "fr/villes/quebec-city/index.md",
+    "title": "Fournisseur de chlorure à Québec (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/red-deer": {
+    "json": "fr/villes/red-deer/index.json",
+    "markdown": "fr/villes/red-deer/index.md",
+    "title": "Fournisseur de chlorure à Red Deer (AB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/regina": {
+    "json": "fr/villes/regina/index.json",
+    "markdown": "fr/villes/regina/index.md",
+    "title": "Fournisseur de chlorure à Regina (SK) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/richmond": {
+    "json": "fr/villes/richmond/index.json",
+    "markdown": "fr/villes/richmond/index.md",
+    "title": "Fournisseur de chlorure à Richmond (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/saguenay": {
+    "json": "fr/villes/saguenay/index.json",
+    "markdown": "fr/villes/saguenay/index.md",
+    "title": "Fournisseur de chlorure à Saguenay (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/saint-john": {
+    "json": "fr/villes/saint-john/index.json",
+    "markdown": "fr/villes/saint-john/index.md",
+    "title": "Fournisseur de chlorure à Saint-Jean (NB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/saskatoon": {
+    "json": "fr/villes/saskatoon/index.json",
+    "markdown": "fr/villes/saskatoon/index.md",
+    "title": "Fournisseur de chlorure à Saskatoon (SK) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/sherbrooke": {
+    "json": "fr/villes/sherbrooke/index.json",
+    "markdown": "fr/villes/sherbrooke/index.md",
+    "title": "Fournisseur de chlorure à Sherbrooke (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/st-johns": {
+    "json": "fr/villes/st-johns/index.json",
+    "markdown": "fr/villes/st-johns/index.md",
+    "title": "Fournisseur de chlorure à Saint-Jean (T.-N.) (NL) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/sudbury": {
+    "json": "fr/villes/sudbury/index.json",
+    "markdown": "fr/villes/sudbury/index.md",
+    "title": "Fournisseur de chlorure à Sudbury (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/surrey": {
+    "json": "fr/villes/surrey/index.json",
+    "markdown": "fr/villes/surrey/index.md",
+    "title": "Fournisseur de chlorure à Surrey (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/thunder-bay": {
+    "json": "fr/villes/thunder-bay/index.json",
+    "markdown": "fr/villes/thunder-bay/index.md",
+    "title": "Fournisseur de chlorure à Thunder Bay (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/toronto": {
+    "json": "fr/villes/toronto/index.json",
+    "markdown": "fr/villes/toronto/index.md",
+    "title": "Fournisseur de chlorure à Toronto (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/trois-rivieres": {
+    "json": "fr/villes/trois-rivieres/index.json",
+    "markdown": "fr/villes/trois-rivieres/index.md",
+    "title": "Fournisseur de chlorure à Trois-Rivières (QC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/vancouver": {
+    "json": "fr/villes/vancouver/index.json",
+    "markdown": "fr/villes/vancouver/index.md",
+    "title": "Fournisseur de chlorure à Vancouver (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/vaughan": {
+    "json": "fr/villes/vaughan/index.json",
+    "markdown": "fr/villes/vaughan/index.md",
+    "title": "Fournisseur de chlorure à Vaughan (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/victoria": {
+    "json": "fr/villes/victoria/index.json",
+    "markdown": "fr/villes/victoria/index.md",
+    "title": "Fournisseur de chlorure à Victoria (BC) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/whitehorse": {
+    "json": "fr/villes/whitehorse/index.json",
+    "markdown": "fr/villes/whitehorse/index.md",
+    "title": "Fournisseur de chlorure à Whitehorse (YT) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/windsor": {
+    "json": "fr/villes/windsor/index.json",
+    "markdown": "fr/villes/windsor/index.md",
+    "title": "Fournisseur de chlorure à Windsor (ON) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/villes/winnipeg": {
+    "json": "fr/villes/winnipeg/index.json",
+    "markdown": "fr/villes/winnipeg/index.md",
+    "title": "Fournisseur de chlorure à Winnipeg (MB) | Chloride.ca",
+    "kind": "City",
+    "language": "fr-CA"
+  },
+  "/fr/zones-desservies": {
+    "json": "fr/zones-desservies/index.json",
+    "markdown": "fr/zones-desservies/index.md",
+    "title": "Livraison de chlorure partout au Canada | Chloride.ca",
+    "kind": "Delivery",
+    "language": "fr-CA"
+  },
+  "/guides": {
+    "json": "en/guides/index.json",
+    "markdown": "en/guides/index.md",
+    "title": "Chloride Guides & Resources | Chloride.ca",
+    "kind": "Directory",
+    "language": "en-CA"
+  },
+  "/guides/application-rates": {
+    "json": "en/guides/application-rates/index.json",
+    "markdown": "en/guides/application-rates/index.md",
+    "title": "De-Icer Application Rates | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/cacl2-vs-mgcl2": {
+    "json": "en/guides/cacl2-vs-mgcl2/index.json",
+    "markdown": "en/guides/cacl2-vs-mgcl2/index.md",
+    "title": "Calcium vs Magnesium Chloride | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/dust-control-howto": {
+    "json": "en/guides/dust-control-howto/index.json",
+    "markdown": "en/guides/dust-control-howto/index.md",
+    "title": "How to Apply Dust Control | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/ice-melt-coverage": {
+    "json": "en/guides/ice-melt-coverage/index.json",
+    "markdown": "en/guides/ice-melt-coverage/index.md",
+    "title": "Ice Melt Coverage Rates | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/liquid-vs-flake": {
+    "json": "en/guides/liquid-vs-flake/index.json",
+    "markdown": "en/guides/liquid-vs-flake/index.md",
+    "title": "Liquid vs Flake De-Icer | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/road-salt-vs-calcium": {
+    "json": "en/guides/road-salt-vs-calcium/index.json",
+    "markdown": "en/guides/road-salt-vs-calcium/index.md",
+    "title": "Road Salt vs Calcium Chloride | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/storage-handling": {
+    "json": "en/guides/storage-handling/index.json",
+    "markdown": "en/guides/storage-handling/index.md",
+    "title": "Storing & Handling Chloride | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/guides/water-softener-salt-guide": {
+    "json": "en/guides/water-softener-salt-guide/index.json",
+    "markdown": "en/guides/water-softener-salt-guide/index.md",
+    "title": "Water Softener Salt Guide | Chloride.ca",
+    "kind": "Guide",
+    "language": "en-CA"
+  },
+  "/industries": {
+    "json": "en/industries/index.json",
+    "markdown": "en/industries/index.md",
+    "title": "Industries We Supply | Chloride.ca",
+    "kind": "Directory",
+    "language": "en-CA"
+  },
+  "/industries/agriculture-food": {
+    "json": "en/industries/agriculture-food/index.json",
+    "markdown": "en/industries/agriculture-food/index.md",
+    "title": "Chloride Supply for Agriculture & Food | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/industries/municipalities": {
+    "json": "en/industries/municipalities/index.json",
+    "markdown": "en/industries/municipalities/index.md",
+    "title": "Chloride Supply for Municipalities | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/industries/oil-gas": {
+    "json": "en/industries/oil-gas/index.json",
+    "markdown": "en/industries/oil-gas/index.md",
+    "title": "Chloride Supply for Oil & Gas | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/industries/road-construction": {
+    "json": "en/industries/road-construction/index.json",
+    "markdown": "en/industries/road-construction/index.md",
+    "title": "Chloride Supply for Road Construction | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/industries/snow-ice-contractors": {
+    "json": "en/industries/snow-ice-contractors/index.json",
+    "markdown": "en/industries/snow-ice-contractors/index.md",
+    "title": "Chloride Supply for Snow & Ice Contractors | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/industries/water-treatment-facilities": {
+    "json": "en/industries/water-treatment-facilities/index.json",
+    "markdown": "en/industries/water-treatment-facilities/index.md",
+    "title": "Chloride Supply for Water Treatment Facilities | Chloride.ca",
+    "kind": "Industry",
+    "language": "en-CA"
+  },
+  "/privacy": {
+    "json": "en/privacy/index.json",
+    "markdown": "en/privacy/index.md",
+    "title": "Privacy Policy | Chloride.ca | Chloride.ca",
+    "kind": "Legal",
+    "language": "en-CA"
+  },
+  "/products": {
+    "json": "en/products/index.json",
+    "markdown": "en/products/index.md",
+    "title": "Chloride Products | Chloride.ca",
+    "kind": "Directory",
+    "language": "en-CA"
+  },
+  "/products/calcium-chloride": {
+    "json": "en/products/calcium-chloride/index.json",
+    "markdown": "en/products/calcium-chloride/index.md",
+    "title": "Calcium Chloride Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/products/ice-melt-blend": {
+    "json": "en/products/ice-melt-blend/index.json",
+    "markdown": "en/products/ice-melt-blend/index.md",
+    "title": "Ice Melt Blend Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/products/magnesium-chloride": {
+    "json": "en/products/magnesium-chloride/index.json",
+    "markdown": "en/products/magnesium-chloride/index.md",
+    "title": "Magnesium Chloride Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/products/potassium-chloride": {
+    "json": "en/products/potassium-chloride/index.json",
+    "markdown": "en/products/potassium-chloride/index.md",
+    "title": "Potassium Chloride Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/products/rock-salt": {
+    "json": "en/products/rock-salt/index.json",
+    "markdown": "en/products/rock-salt/index.md",
+    "title": "Rock Salt (Road Salt) Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/products/sodium-chloride": {
+    "json": "en/products/sodium-chloride/index.json",
+    "markdown": "en/products/sodium-chloride/index.md",
+    "title": "Sodium Chloride Supplier in Canada | Chloride.ca",
+    "kind": "Product",
+    "language": "en-CA"
+  },
+  "/request-a-quote": {
+    "json": "en/request-a-quote/index.json",
+    "markdown": "en/request-a-quote/index.md",
+    "title": "Request a Chloride Quote | Chloride.ca",
+    "kind": "Quote",
+    "language": "en-CA"
+  },
+  "/service-areas": {
+    "json": "en/service-areas/index.json",
+    "markdown": "en/service-areas/index.md",
+    "title": "Chloride Delivery Across Canada | Chloride.ca",
+    "kind": "Delivery",
+    "language": "en-CA"
+  },
+  "/terms": {
+    "json": "en/terms/index.json",
+    "markdown": "en/terms/index.md",
+    "title": "Terms of Service | Chloride.ca | Chloride.ca",
+    "kind": "Legal",
+    "language": "en-CA"
+  }
+}

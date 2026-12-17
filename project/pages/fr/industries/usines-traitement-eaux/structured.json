@@ -1,0 +1,79 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Usines de traitement des eaux",
+        "item": "https://chloride.ca/fr/industries/usines-traitement-eaux"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure pour Usines de traitement des eaux",
+    "description": "Les exploitants de traitement des eaux municipaux et industriels choisissent Chloride.ca pour l'adoucissement, la régénération par échange d'ions et les eaux de procédé. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/industries/usines-traitement-eaux"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Offrez-vous des prix contractuels pour les usines de traitement des eaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les usines de traitement des eaux partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels produits de chlorure conviennent le mieux aux usines de traitement des eaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel grade de sel faut-il aux usines de traitement des eaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Du chlorure de sodium de haute pureté — grade solaire ou évaporé — pour la régénération par échange d'ions, ou du chlorure de potassium là où le sodium est restreint. Les deux sont livrés avec certificat d'analyse pour la documentation réglementaire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pouvez-vous établir une livraison de sel planifiée pour une usine ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons le sel de traitement en sacs, en bacs et en vrac sur calendrier permanent synchronisé à vos cycles de régénération, pour que le système ne sèche jamais entre les livraisons."
+        }
+      }
+    ]
+  }
+]

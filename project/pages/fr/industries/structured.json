@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries desservies",
+        "item": "https://chloride.ca/fr/industries"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Industries desservies",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Municipalités",
+        "url": "https://chloride.ca/fr/industries/municipalites"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Entrepreneurs en déneigement",
+        "url": "https://chloride.ca/fr/industries/entrepreneurs-deneigement"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Construction routière",
+        "url": "https://chloride.ca/fr/industries/construction-routiere"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Usines de traitement des eaux",
+        "url": "https://chloride.ca/fr/industries/usines-traitement-eaux"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Pétrole et gaz",
+        "url": "https://chloride.ca/fr/industries/petrole-gaz"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Agriculture et alimentaire",
+        "url": "https://chloride.ca/fr/industries/agriculture-alimentation"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelles industries Chloride.ca dessert-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nous desservons les municipalités, les entrepreneurs en déneigement, la construction routière, les usines de traitement des eaux, le secteur pétrolier et gazier, ainsi que l’agriculture et la transformation alimentaire — chacun avec le grade et le format requis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Gérez-vous les volumes municipaux et contractuels ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. La fourniture en vrac et par contrat saisonnier est au cœur de nos activités pour les municipalités et les entrepreneurs, avec livraison coordonnée aux dépôts et sites partout au Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous des grades alimentaires et de traitement des eaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous fournissons du chlorure certifié de grade alimentaire et de traitement des eaux avec fiches de données de sécurité et certificats d’analyse sur demande."
+        }
+      }
+    ]
+  }
+]

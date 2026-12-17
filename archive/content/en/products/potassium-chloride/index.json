@@ -1,0 +1,1348 @@
+{
+  "url": "https://chloride.ca/products/potassium-chloride",
+  "path": "/products/potassium-chloride",
+  "language": "en-CA",
+  "kind": "Product",
+  "source": "site/products/potassium-chloride/index.html",
+  "sha256": "cf45a351abf0b0d953917d8b07c1a6ec1e6fcfcebe4c0769c52a1f1223cfdeb8",
+  "title": "Potassium Chloride Supplier in Canada | Chloride.ca",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "theme-color",
+      "content": "#0B1F38"
+    },
+    {
+      "name": "description",
+      "content": "Potassium Chloride (KCl) — bulk, liquid, tote and bagged across Canada. Request a quote."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "jT8jD7Fd83oDBNnDVkovwLeWouSmvB8mNJjq14DST4g"
+    },
+    {
+      "property": "og:title",
+      "content": "Potassium Chloride Supplier in Canada"
+    },
+    {
+      "property": "og:description",
+      "content": "Potassium Chloride (KCl) — bulk, liquid, tote and bagged across Canada. Request a quote."
+    },
+    {
+      "property": "og:url",
+      "content": "https://chloride.ca/products/potassium-chloride"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Potassium Chloride Supplier in Canada"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Potassium Chloride (KCl) — bulk, liquid, tote and bagged across Canada. Request a quote."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://chloride.ca/og-image.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Chloride.ca"
+    },
+    {
+      "name": "twitter:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "content": "630"
+    }
+  ],
+  "headLinks": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/03fc1b4a8d284b5e-s.p.09.f.n_ccld80.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/23b7a97ae3b5c134-s.p.0d-721.18xg51.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.0e5c5_wyqqx75.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/99e609270109b47d-s.p.0zci0fh8pcr5h.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/effe91970fc4db64-s.p.0pr49rb8n~frn.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=3840&q=75 3840w",
+      "imagesizes": "(max-width:1024px) 100vw, 420px"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/04htwqg_oyegf.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/05tsy9pxtuyv0.js"
+    },
+    {
+      "rel": "manifest",
+      "href": "/manifest.webmanifest"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://chloride.ca/products/potassium-chloride"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://chloride.ca/products/potassium-chloride"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://chloride.ca/fr/produits/chlorure-de-potassium"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://chloride.ca/products/potassium-chloride"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico?favicon.0..yv~n_w3dt2.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg?icon.07v4n51292bzw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://chloride.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://chloride.ca/products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Potassium Chloride",
+          "item": "https://chloride.ca/products/potassium-chloride"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Potassium Chloride Supplier in Canada",
+      "description": "Potassium chloride (KCl) is the specialist of the chloride family, chosen where sodium has to be kept out. As a water-softener salt it substitutes directly for sodium chloride but adds no sodium to the softened water — the reason it is specified for sodium-restricted households, gardens watered with softened water, and sites with limits on sodium in their wastewater discharge. KCl carries zero sodium into the discharge stream and ships as pellet, bagged and bulk, with food grade at 99 % purity. Its formula weight is 74.55 g/mol, delivering potassium alongside the chloride ion.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Chloride.ca"
+      },
+      "url": "https://chloride.ca/products/potassium-chloride",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "CAD",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "valueAddedTaxIncluded": false
+        },
+        "seller": {
+          "@type": "Organization",
+          "name": "Chloride.ca"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is potassium chloride used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Potassium chloride (KCl) is a salt used three ways: regenerating water softeners where sodium must stay out of the discharge, as a food-grade ingredient and low-sodium salt substitute, and as a potash nutrient input in agriculture. We supply softener pellet, food and technical grades with a certificate of analysis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use KCl instead of sodium chloride in a softener?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KCl adds no sodium to the softened water, so it is chosen for sodium-restricted use, for watering sensitive plants, and where local rules limit sodium in wastewater. It costs more but keeps sodium out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is your KCl food grade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We supply food-grade KCl that meets recognized food-chemical purity standards, distinct from technical grade, with a certificate of analysis for food and beverage processors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can KCl be used in agriculture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — as a potash input it supplies potassium, an essential crop nutrient. We supply agricultural-grade KCl in bagged and bulk quantities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver KCl across Canada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — pellet for softeners and bagged or bulk product for treatment, food and farm use, shipped nationwide with documentation."
+          }
+        }
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Potassium Chloride Supplier in Canada"
+    },
+    {
+      "tag": "h2",
+      "text": "Overview"
+    },
+    {
+      "tag": "h2",
+      "text": "Key features"
+    },
+    {
+      "tag": "h2",
+      "text": "Specifications"
+    },
+    {
+      "tag": "h2",
+      "text": "Available across Canada"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Need a quote on bulk or bagged chloride?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "a",
+          "text": "Home"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "a",
+          "text": "Products"
+        },
+        {
+          "tag": "span",
+          "text": "/"
+        },
+        {
+          "tag": "span",
+          "text": "Potassium Chloride"
+        },
+        {
+          "tag": "div",
+          "text": "KCl"
+        },
+        {
+          "tag": "h1",
+          "text": "Potassium Chloride Supplier in Canada"
+        },
+        {
+          "tag": "div",
+          "text": "Best for"
+        },
+        {
+          "tag": "div",
+          "text": ":"
+        },
+        {
+          "tag": "div",
+          "text": "Water softening & food-grade uses"
+        },
+        {
+          "tag": "a",
+          "text": "Get a quote"
+        },
+        {
+          "tag": "a",
+          "text": "FAQ"
+        },
+        {
+          "tag": "a",
+          "text": "Get a quote"
+        },
+        {
+          "tag": "span",
+          "text": "Melts to"
+        },
+        {
+          "tag": "span",
+          "text": "−7 °C"
+        },
+        {
+          "tag": "span",
+          "text": "Forms"
+        },
+        {
+          "tag": "span",
+          "text": "Pellet · Bagged"
+        },
+        {
+          "tag": "span",
+          "text": "Formula"
+        },
+        {
+          "tag": "span",
+          "text": "KCl"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Key takeaways"
+        },
+        {
+          "tag": "li",
+          "text": "✓ The low-sodium alternative for water softening — adds no sodium to treated water."
+        },
+        {
+          "tag": "li",
+          "text": "✓ Available in food-grade purity for food and beverage processing."
+        },
+        {
+          "tag": "li",
+          "text": "✓ Supplied as pellet and bagged product nationwide, with documentation."
+        },
+        {
+          "tag": "h2",
+          "text": "Overview"
+        },
+        {
+          "tag": "p",
+          "text": "Potassium chloride (KCl) is the specialist of the chloride family, chosen where sodium has to be kept out. As a water-softener salt it substitutes directly for sodium chloride but adds no sodium to the softened water — the reason it is specified for sodium-restricted households, gardens watered with softened water, and sites with limits on sodium in their wastewater discharge. KCl carries zero sodium into the discharge stream and ships as pellet, bagged and bulk, with food grade at 99 % purity. Its formula weight is 74.55 g/mol, delivering potassium alongside the chloride ion."
+        },
+        {
+          "tag": "p",
+          "text": "It costs more per tonne than sodium chloride and a softener may be set to use slightly more of it, but for the right application that trade-off is worth it. The same low-sodium property makes potassium chloride useful as a fertilizer-grade potash input in agriculture, where potassium is a key nutrient."
+        },
+        {
+          "tag": "p",
+          "text": "In food and beverage processing, food-grade potassium chloride serves as a salt substitute and a source of potassium, meeting recognized food-chemical purity standards distinct from technical grades. Each food or treatment use needs verified purity, which we back with a certificate of analysis."
+        },
+        {
+          "tag": "p",
+          "text": "Chloride.ca supplies potassium chloride as pellet for softeners and in bagged and bulk quantities for treatment, food and agricultural use, delivered across Canada. Tell us the application and we will match the grade, purity and packaging — call for a same-day quote."
+        },
+        {
+          "tag": "p",
+          "text": "Because KCl is a premium grade, it is worth specifying only where its low-sodium or food-grade properties are actually needed — a softener on a sodium-restricted home, a food line, or a field that needs potash. For ordinary softening with no sodium concern, standard sodium chloride is the more economical choice, and our team will tell you honestly which fits."
+        },
+        {
+          "tag": "h2",
+          "text": "Key features"
+        },
+        {
+          "tag": "li",
+          "text": "› Low-sodium softener salt — no sodium added to treated water"
+        },
+        {
+          "tag": "li",
+          "text": "› Food-grade purity available for food and beverage use"
+        },
+        {
+          "tag": "li",
+          "text": "› Also used as a potassium nutrient input in agriculture"
+        },
+        {
+          "tag": "li",
+          "text": "› Pellet and bagged formats, bulk on request"
+        },
+        {
+          "tag": "li",
+          "text": "› Certificate of analysis on food and treatment grades"
+        },
+        {
+          "tag": "h2",
+          "text": "Specifications"
+        },
+        {
+          "tag": "td",
+          "text": "Chemical formula"
+        },
+        {
+          "tag": "td",
+          "text": "KCl"
+        },
+        {
+          "tag": "td",
+          "text": "Lowest melt temp"
+        },
+        {
+          "tag": "td",
+          "text": "−7 °C"
+        },
+        {
+          "tag": "td",
+          "text": "Forms"
+        },
+        {
+          "tag": "td",
+          "text": "Pellet · Bagged"
+        },
+        {
+          "tag": "td",
+          "text": "Grades"
+        },
+        {
+          "tag": "td",
+          "text": "Softener · food-grade · agricultural"
+        },
+        {
+          "tag": "td",
+          "text": "Primary uses"
+        },
+        {
+          "tag": "td",
+          "text": "Water softening · food · agriculture"
+        },
+        {
+          "tag": "h2",
+          "text": "Available across Canada"
+        },
+        {
+          "tag": "span",
+          "text": "British Columbia"
+        },
+        {
+          "tag": "span",
+          "text": "Alberta"
+        },
+        {
+          "tag": "span",
+          "text": "Saskatchewan"
+        },
+        {
+          "tag": "span",
+          "text": "Manitoba"
+        },
+        {
+          "tag": "span",
+          "text": "Ontario"
+        },
+        {
+          "tag": "span",
+          "text": "Québec"
+        },
+        {
+          "tag": "span",
+          "text": "New Brunswick"
+        },
+        {
+          "tag": "span",
+          "text": "Nova Scotia"
+        },
+        {
+          "tag": "span",
+          "text": "Prince Edward Island"
+        },
+        {
+          "tag": "span",
+          "text": "Newfoundland & Labrador"
+        },
+        {
+          "tag": "span",
+          "text": "Yukon"
+        },
+        {
+          "tag": "span",
+          "text": "Northwest Territories"
+        },
+        {
+          "tag": "span",
+          "text": "Nunavut"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently asked questions"
+        },
+        {
+          "tag": "button",
+          "text": "What is potassium chloride used for? –"
+        },
+        {
+          "tag": "p",
+          "text": "Potassium chloride (KCl) is a salt used three ways: regenerating water softeners where sodium must stay out of the discharge, as a food-grade ingredient and low-sodium salt substitute, and as a potash nutrient input in agriculture. We supply softener pellet, food and technical grades with a certificate of analysis."
+        },
+        {
+          "tag": "button",
+          "text": "Why use KCl instead of sodium chloride in a softener? +"
+        },
+        {
+          "tag": "p",
+          "text": "KCl adds no sodium to the softened water, so it is chosen for sodium-restricted use, for watering sensitive plants, and where local rules limit sodium in wastewater. It costs more but keeps sodium out."
+        },
+        {
+          "tag": "button",
+          "text": "Is your KCl food grade? +"
+        },
+        {
+          "tag": "p",
+          "text": "We supply food-grade KCl that meets recognized food-chemical purity standards, distinct from technical grade, with a certificate of analysis for food and beverage processors."
+        },
+        {
+          "tag": "button",
+          "text": "Can KCl be used in agriculture? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — as a potash input it supplies potassium, an essential crop nutrient. We supply agricultural-grade KCl in bagged and bulk quantities."
+        },
+        {
+          "tag": "button",
+          "text": "Do you deliver KCl across Canada? +"
+        },
+        {
+          "tag": "p",
+          "text": "Yes — pellet for softeners and bagged or bulk product for treatment, food and farm use, shipped nationwide with documentation."
+        },
+        {
+          "tag": "div",
+          "text": "Related products"
+        },
+        {
+          "tag": "span",
+          "text": "CaCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Calcium Chloride"
+        },
+        {
+          "tag": "span",
+          "text": "MgCl₂"
+        },
+        {
+          "tag": "div",
+          "text": "Magnesium Chloride"
+        },
+        {
+          "tag": "span",
+          "text": "NaCl"
+        },
+        {
+          "tag": "div",
+          "text": "Sodium Chloride"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Need a quote on bulk or bagged chloride?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the product, volume and delivery point. Most quotes go out the same business day."
+        },
+        {
+          "tag": "a",
+          "text": "Request a Quote"
+        },
+        {
+          "tag": "a",
+          "text": "Call 1-833-40-CHLOR"
+        }
+      ]
+    }
+  ],
+  "shared": {
+    "header": [
+      {
+        "tag": "span",
+        "text": "Cl"
+      },
+      {
+        "tag": "span",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "a",
+        "text": "Products"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Applications"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Industries"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Guides"
+      },
+      {
+        "tag": "button",
+        "text": "▾"
+      },
+      {
+        "tag": "a",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "a",
+        "text": "Cities"
+      },
+      {
+        "tag": "a",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "span",
+        "text": "EN"
+      },
+      {
+        "tag": "span",
+        "text": "/"
+      },
+      {
+        "tag": "span",
+        "text": "FR"
+      },
+      {
+        "tag": "button",
+        "text": "☰"
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "text": "CHLORIDE"
+      },
+      {
+        "tag": "span",
+        "text": ".CA"
+      },
+      {
+        "tag": "p",
+        "text": "Bulk and bagged chloride supply for municipalities, contractors and industry — coast to coast."
+      },
+      {
+        "tag": "a",
+        "text": "1-833-40-CHLOR"
+      },
+      {
+        "tag": "div",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Calcium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Magnesium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Sodium Chloride"
+      },
+      {
+        "tag": "li",
+        "text": "Rock Salt"
+      },
+      {
+        "tag": "div",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Products"
+      },
+      {
+        "tag": "li",
+        "text": "Applications"
+      },
+      {
+        "tag": "li",
+        "text": "Service Areas"
+      },
+      {
+        "tag": "li",
+        "text": "Guides"
+      },
+      {
+        "tag": "li",
+        "text": "Cities"
+      },
+      {
+        "tag": "div",
+        "text": "Company"
+      },
+      {
+        "tag": "li",
+        "text": "About"
+      },
+      {
+        "tag": "li",
+        "text": "Contact"
+      },
+      {
+        "tag": "li",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "li",
+        "text": "FAQ"
+      },
+      {
+        "tag": "span",
+        "text": "© 2026 Chloride.ca — A Canadian chloride supplier. All rights reserved."
+      },
+      {
+        "tag": "a",
+        "text": "Français"
+      },
+      {
+        "tag": "a",
+        "text": "Privacy"
+      },
+      {
+        "tag": "a",
+        "text": "Terms"
+      }
+    ],
+    "other": [
+      {
+        "tag": "a",
+        "text": "Skip to content"
+      },
+      {
+        "tag": "a",
+        "text": "Call"
+      },
+      {
+        "tag": "a",
+        "text": "Request a Quote"
+      },
+      {
+        "tag": "a",
+        "text": "→"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is potassium chloride used for?",
+      "answer": "Potassium chloride (KCl) is a salt used three ways: regenerating water softeners where sodium must stay out of the discharge, as a food-grade ingredient and low-sodium salt substitute, and as a potash nutrient input in agriculture. We supply softener pellet, food and technical grades with a certificate of analysis.",
+      "expanded": true
+    },
+    {
+      "question": "Why use KCl instead of sodium chloride in a softener?",
+      "answer": "KCl adds no sodium to the softened water, so it is chosen for sodium-restricted use, for watering sensitive plants, and where local rules limit sodium in wastewater. It costs more but keeps sodium out.",
+      "expanded": false
+    },
+    {
+      "question": "Is your KCl food grade?",
+      "answer": "We supply food-grade KCl that meets recognized food-chemical purity standards, distinct from technical grade, with a certificate of analysis for food and beverage processors.",
+      "expanded": false
+    },
+    {
+      "question": "Can KCl be used in agriculture?",
+      "answer": "Yes — as a potash input it supplies potassium, an essential crop nutrient. We supply agricultural-grade KCl in bagged and bulk quantities.",
+      "expanded": false
+    },
+    {
+      "question": "Do you deliver KCl across Canada?",
+      "answer": "Yes — pellet for softeners and bagged or bulk product for treatment, food and farm use, shipped nationwide with documentation.",
+      "expanded": false
+    }
+  ],
+  "tables": [
+    {
+      "heading": "Specifications",
+      "rows": [
+        [
+          "Chemical formula",
+          "KCl"
+        ],
+        [
+          "Lowest melt temp",
+          "−7 °C"
+        ],
+        [
+          "Forms",
+          "Pellet · Bagged"
+        ],
+        [
+          "Grades",
+          "Softener · food-grade · agricultural"
+        ],
+        [
+          "Primary uses",
+          "Water softening · food · agriculture"
+        ]
+      ]
+    }
+  ],
+  "forms": [],
+  "buttons": [
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-products",
+        "aria-label": "Products menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-applications",
+        "aria-label": "Applications menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-industries",
+        "aria-label": "Industries menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "chl-mega-guides",
+        "aria-label": "Guides menu"
+      },
+      "label": "▾"
+    },
+    {
+      "attributes": {
+        "aria-label": "Menu"
+      },
+      "label": "☰"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "true",
+        "aria-controls": "_R_19dbsnpfeivb_-panel-0",
+        "id": "_R_19dbsnpfeivb_-btn-0"
+      },
+      "label": "What is potassium chloride used for? –"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_19dbsnpfeivb_-panel-1",
+        "id": "_R_19dbsnpfeivb_-btn-1"
+      },
+      "label": "Why use KCl instead of sodium chloride in a softener? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_19dbsnpfeivb_-panel-2",
+        "id": "_R_19dbsnpfeivb_-btn-2"
+      },
+      "label": "Is your KCl food grade? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_19dbsnpfeivb_-panel-3",
+        "id": "_R_19dbsnpfeivb_-btn-3"
+      },
+      "label": "Can KCl be used in agriculture? +"
+    },
+    {
+      "attributes": {
+        "aria-expanded": "false",
+        "aria-controls": "_R_19dbsnpfeivb_-panel-4",
+        "id": "_R_19dbsnpfeivb_-btn-4"
+      },
+      "label": "Do you deliver KCl across Canada? +"
+    }
+  ],
+  "media": [
+    {
+      "original": "/images/products/potassium-chloride.webp",
+      "attributes": {
+        "alt": "Bagged chloride product at a supply depot, Canada",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "sizes": "(max-width:1024px) 100vw, 420px",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fpotassium-chloride.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "links": [
+    {
+      "zone": "other",
+      "label": "Skip to content",
+      "attributes": {
+        "href": "#main-content"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cl CHLORIDE .CA",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Industries",
+      "attributes": {
+        "href": "/industries"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "href": "/fr/produits/chlorure-de-potassium"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "header",
+      "label": "EN / FR",
+      "attributes": {
+        "aria-label": "Switch to French",
+        "href": "/fr/produits/chlorure-de-potassium"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Home",
+      "attributes": {
+        "href": "/"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Get a quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Get a quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "CaCl₂ Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "MgCl₂ Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "NaCl Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "main",
+      "label": "Call 1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "1-833-40-CHLOR",
+      "attributes": {
+        "href": "tel:18334024567"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Calcium Chloride",
+      "attributes": {
+        "href": "/products/calcium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Magnesium Chloride",
+      "attributes": {
+        "href": "/products/magnesium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Sodium Chloride",
+      "attributes": {
+        "href": "/products/sodium-chloride"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Rock Salt",
+      "attributes": {
+        "href": "/products/rock-salt"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Products",
+      "attributes": {
+        "href": "/products"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Applications",
+      "attributes": {
+        "href": "/applications"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Service Areas",
+      "attributes": {
+        "href": "/service-areas"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Guides",
+      "attributes": {
+        "href": "/guides"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Cities",
+      "attributes": {
+        "href": "/cities"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "About",
+      "attributes": {
+        "href": "/about"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Contact",
+      "attributes": {
+        "href": "/contact"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Request a Quote",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "FAQ",
+      "attributes": {
+        "href": "/faq"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Français",
+      "attributes": {
+        "href": "/fr"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Privacy",
+      "attributes": {
+        "href": "/privacy"
+      }
+    },
+    {
+      "zone": "footer",
+      "label": "Terms",
+      "attributes": {
+        "href": "/terms"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Call",
+      "attributes": {
+        "href": "tel:18334024567",
+        "aria-label": "Call 1-833-40-CHLOR"
+      }
+    },
+    {
+      "zone": "other",
+      "label": "Request a Quote →",
+      "attributes": {
+        "href": "/request-a-quote"
+      }
+    }
+  ],
+  "ids": [
+    "main-content",
+    "_R_19dbsnpfeivb_-btn-0",
+    "_R_19dbsnpfeivb_-panel-0",
+    "_R_19dbsnpfeivb_-btn-1",
+    "_R_19dbsnpfeivb_-panel-1",
+    "_R_19dbsnpfeivb_-btn-2",
+    "_R_19dbsnpfeivb_-panel-2",
+    "_R_19dbsnpfeivb_-btn-3",
+    "_R_19dbsnpfeivb_-panel-3",
+    "_R_19dbsnpfeivb_-btn-4",
+    "_R_19dbsnpfeivb_-panel-4"
+  ],
+  "highlights": [
+    "KCl",
+    "KCl",
+    "99 %",
+    "74.55",
+    "KCl"
+  ]
+}

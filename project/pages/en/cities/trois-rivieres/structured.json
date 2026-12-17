@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Trois-Rivières",
+        "item": "https://chloride.ca/cities/trois-rivieres"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Trois-Rivières",
+    "description": "Winter supply for Trois-Rivières is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Quebec. Locally, midway on the Québec City–Montréal corridor, Trois-Rivières runs a dependable bulk winter program.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Trois-Rivières, Quebec"
+    },
+    "url": "https://chloride.ca/cities/trois-rivieres"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Trois-Rivières",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Trois-Rivières",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Trois-Rivières?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Trois-Rivières and throughout Quebec, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Trois-Rivières's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Trois-Rivières, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -17 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

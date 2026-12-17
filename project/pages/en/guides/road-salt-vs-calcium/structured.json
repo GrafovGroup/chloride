@@ -1,0 +1,43 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides & Resources",
+        "item": "https://chloride.ca/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Road Salt vs Calcium Chloride",
+        "item": "https://chloride.ca/guides/road-salt-vs-calcium"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Road Salt vs Calcium Chloride",
+    "description": "Rock salt and calcium chloride are the two workhorses of winter maintenance, and almost every de-icing budget comes down to how you balance them. Rock salt — sodium chloride — wins on price; calcium chloride wins on cold. Choosing well is not about picking one forever, but about knowing where each earns its keep so you are not overpaying for performance you do not need, or under-treating a deep freeze with salt that has quit. The two have very different price-per-tonne and very different cold-temperature limits, so the smartest programs use rock salt as the economical base and reserve calcium chloride for the conditions — deep cold, priority surfaces, pre-wetting — where its faster, lower-temperature melt actually pays for itself.",
+    "inLanguage": "en-CA",
+    "author": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chloride.ca",
+      "url": "https://chloride.ca"
+    },
+    "mainEntityOfPage": "https://chloride.ca/guides/road-salt-vs-calcium"
+  }
+]

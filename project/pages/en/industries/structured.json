@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries We Supply",
+        "item": "https://chloride.ca/industries"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Industries We Supply",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Municipalities",
+        "url": "https://chloride.ca/industries/municipalities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Snow & Ice Contractors",
+        "url": "https://chloride.ca/industries/snow-ice-contractors"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Road Construction",
+        "url": "https://chloride.ca/industries/road-construction"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Water Treatment Facilities",
+        "url": "https://chloride.ca/industries/water-treatment-facilities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Oil & Gas",
+        "url": "https://chloride.ca/industries/oil-gas"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Agriculture & Food",
+        "url": "https://chloride.ca/industries/agriculture-food"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which industries does Chloride.ca supply?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We supply municipalities, snow-and-ice contractors, road construction, water-treatment facilities, oil and gas, and agriculture and food processing — each with the chloride grade and format their operation requires."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you handle municipal and contract volumes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Bulk truckload and seasonal-contract supply is our core business for municipalities and contractors, with delivery coordinated to depots and sites across Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you supply food-grade and water-treatment grades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We supply certified food-grade and water-treatment chloride with Safety Data Sheets and certificates of analysis on request, so regulated facilities meet their specifications."
+        }
+      }
+    ]
+  }
+]

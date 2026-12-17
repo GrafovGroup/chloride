@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Chloride products",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Calcium Chloride",
+        "url": "https://chloride.ca/products/calcium-chloride"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Magnesium Chloride",
+        "url": "https://chloride.ca/products/magnesium-chloride"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sodium Chloride",
+        "url": "https://chloride.ca/products/sodium-chloride"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Potassium Chloride",
+        "url": "https://chloride.ca/products/potassium-chloride"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Rock Salt (Road Salt)",
+        "url": "https://chloride.ca/products/rock-salt"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Ice Melt Blend",
+        "url": "https://chloride.ca/products/ice-melt-blend"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which chloride product should I choose?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on temperature and use. Rock salt (sodium chloride) is the economical choice for everyday de-icing to about -7 °C; calcium chloride works in deep cold and acts fastest; magnesium chloride is gentler on vegetation and concrete; potassium chloride suits sensitive sites. Tell us your application and we recommend a grade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply liquid as well as solid chloride?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We supply dry flake, pellet and granular product plus liquid brine for pre-wetting and anti-icing. Liquid calcium and magnesium chloride are also used for dust control on gravel roads and lots."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What formats and quantities are available?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bulk truckloads, totes, and palletized bags. Minimums and pricing are set per quote based on product, volume and delivery location across Canada."
+        }
+      }
+    ]
+  }
+]

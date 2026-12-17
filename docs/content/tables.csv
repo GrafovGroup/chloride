@@ -1,0 +1,83 @@
+path,language,table,heading,row,label,value
+/applications/concrete,en-CA,1,Application guidance,1,Typical accelerator dose,1–2% by weight of cement
+/applications/concrete,en-CA,1,Application guidance,2,Cold-weather concreting,Combine with heated mix and curing protection
+/applications/de-icing,en-CA,1,Application guidance,1,Rock salt (above −7 °C),"Light maintenance rate, most events"
+/applications/de-icing,en-CA,1,Application guidance,2,CaCl₂ (deep cold),"Lower rate, faster melt to −32 °C"
+/applications/de-icing,en-CA,1,Application guidance,3,Brine pre-wet / anti-ice,Applied before the storm to cut total product
+/applications/dust-control,en-CA,1,Application guidance,1,Gravel roads (liquid),1.0–2.0 L/m² per season
+/applications/dust-control,en-CA,1,Application guidance,2,Gravel roads (flake),0.5–1.0 kg/m² per season
+/applications/dust-control,en-CA,1,Application guidance,3,Parking & lay-down yards,Reapply mid-season as traffic dictates
+/applications/refrigeration-brine,en-CA,1,Application guidance,1,Typical brine freeze point,down to ~−40 °C at ~29% CaCl₂
+/applications/refrigeration-brine,en-CA,1,Application guidance,2,Maintenance,Monitor specific gravity and inhibitor level
+/fr/applications/abat-poussiere,fr-CA,1,Conseils d'application,1,Routes de gravier (liquide),"1,0–2,0 L/m² par saison"
+/fr/applications/abat-poussiere,fr-CA,1,Conseils d'application,2,Routes de gravier (flocons),"0,5–1,0 kg/m² par saison"
+/fr/applications/abat-poussiere,fr-CA,1,Conseils d'application,3,Stationnements et aires,Réappliquer en mi-saison selon le trafic
+/fr/applications/beton,fr-CA,1,Conseils d'application,1,Dose accélératrice typique,1–2 % du poids de ciment
+/fr/applications/beton,fr-CA,1,Conseils d'application,2,Bétonnage par temps froid,Combiner avec mélange chauffé et protection de cure
+/fr/applications/deglacage,fr-CA,1,Conseils d'application,1,Sel de voirie (au-dessus de −7 °C),"Taux d'entretien léger, la plupart des épisodes"
+/fr/applications/deglacage,fr-CA,1,Conseils d'application,2,Chlorure de calcium (grand froid),"Taux plus faible, fonte rapide jusqu'à −32 °C"
+/fr/applications/deglacage,fr-CA,1,Conseils d'application,3,Prémouillage / antigivrage,Appliqué avant la tempête pour réduire le produit total
+/fr/applications/saumure-refrigeration,fr-CA,1,Conseils d'application,1,Point de congélation typique,jusqu'à ~−40 °C à ~29 % CaCl₂
+/fr/applications/saumure-refrigeration,fr-CA,1,Conseils d'application,2,Entretien,Surveiller la densité et le niveau d'inhibiteur
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,1,Formule chimique,CaCl₂
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,2,Concentration,77–94 % solide · 32–35 % liquide
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,3,Temp. de fonte min.,−32 °C / −25 °F
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,4,Apparence,Flocons / granules blancs / saumure claire
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,5,Emballage,Vrac · bac 1 t · sac 20 kg
+/fr/produits/chlorure-de-calcium,fr-CA,1,Spécifications,6,Usages principaux,Déglaçage · abat-poussière · béton · industriel
+/fr/produits/chlorure-de-magnesium,fr-CA,1,Spécifications,1,Formule chimique,MgCl₂
+/fr/produits/chlorure-de-magnesium,fr-CA,1,Spécifications,2,Temp. de fonte min.,−15 °C
+/fr/produits/chlorure-de-magnesium,fr-CA,1,Spécifications,3,Formes,Flocons · Liquide
+/fr/produits/chlorure-de-magnesium,fr-CA,1,Spécifications,4,Emballage,Vrac · bac 1 t · ensaché
+/fr/produits/chlorure-de-magnesium,fr-CA,1,Spécifications,5,Idéal pour,Abat-poussière · déglaçage peu corrosif
+/fr/produits/chlorure-de-potassium,fr-CA,1,Spécifications,1,Formule chimique,KCl
+/fr/produits/chlorure-de-potassium,fr-CA,1,Spécifications,2,Temp. de fonte min.,−7 °C
+/fr/produits/chlorure-de-potassium,fr-CA,1,Spécifications,3,Formes,Granules · Ensaché
+/fr/produits/chlorure-de-potassium,fr-CA,1,Spécifications,4,Grades,Adoucisseur · alimentaire · agricole
+/fr/produits/chlorure-de-potassium,fr-CA,1,Spécifications,5,Idéal pour,Adoucissement · alimentaire · agriculture
+/fr/produits/chlorure-de-sodium,fr-CA,1,Spécifications,1,Formule chimique,NaCl
+/fr/produits/chlorure-de-sodium,fr-CA,1,Spécifications,2,Temp. de fonte min.,−9 °C
+/fr/produits/chlorure-de-sodium,fr-CA,1,Spécifications,3,Formes,Vrac · Ensaché
+/fr/produits/chlorure-de-sodium,fr-CA,1,Spécifications,4,Grades,Déglaçage · traitement haute pureté
+/fr/produits/chlorure-de-sodium,fr-CA,1,Spécifications,5,Idéal pour,Déglaçage routier · adoucissement
+/fr/produits/melange-deglacant,fr-CA,1,Spécifications,1,Composition,Mélange CaCl₂ + NaCl
+/fr/produits/melange-deglacant,fr-CA,1,Spécifications,2,Temp. de fonte min.,−25 °C
+/fr/produits/melange-deglacant,fr-CA,1,Spécifications,3,Formes,Ensaché · Vrac
+/fr/produits/melange-deglacant,fr-CA,1,Spécifications,4,Meilleur usage,Fondant commercial tout usage
+/fr/produits/melange-deglacant,fr-CA,1,Spécifications,5,Emballage,Sac 20 kg · bac · vrac
+/fr/produits/sel-gemme,fr-CA,1,Spécifications,1,Formule chimique,NaCl
+/fr/produits/sel-gemme,fr-CA,1,Spécifications,2,Temp. de fonte min.,−9 °C
+/fr/produits/sel-gemme,fr-CA,1,Spécifications,3,Formes,Vrac · Ensaché
+/fr/produits/sel-gemme,fr-CA,1,Spécifications,4,Meilleur usage,Déglaçage routier à grand volume
+/fr/produits/sel-gemme,fr-CA,1,Spécifications,5,Emballage,Vrac · sac 20 kg · bac
+/products/calcium-chloride,en-CA,1,Specifications,1,Chemical formula,CaCl₂
+/products/calcium-chloride,en-CA,1,Specifications,2,Concentration,77–94% solid · 32–35% liquid
+/products/calcium-chloride,en-CA,1,Specifications,3,Lowest melt temp,−32 °C / −25 °F
+/products/calcium-chloride,en-CA,1,Specifications,4,Appearance,White flake / pellet / clear brine
+/products/calcium-chloride,en-CA,1,Specifications,5,Packaging,Bulk · 1 t tote · 20 kg bag
+/products/calcium-chloride,en-CA,1,Specifications,6,Primary uses,De-icing · dust control · concrete · industrial
+/products/ice-melt-blend,en-CA,1,Specifications,1,Composition,CaCl₂ + NaCl blend
+/products/ice-melt-blend,en-CA,1,Specifications,2,Lowest melt temp,−25 °C
+/products/ice-melt-blend,en-CA,1,Specifications,3,Forms,Bagged · Bulk
+/products/ice-melt-blend,en-CA,1,Specifications,4,Best use,All-purpose commercial ice melt
+/products/ice-melt-blend,en-CA,1,Specifications,5,Packaging,20 kg bag · tote · bulk
+/products/magnesium-chloride,en-CA,1,Specifications,1,Chemical formula,MgCl₂
+/products/magnesium-chloride,en-CA,1,Specifications,2,Lowest melt temp,−15 °C
+/products/magnesium-chloride,en-CA,1,Specifications,3,Forms,Flake · Liquid
+/products/magnesium-chloride,en-CA,1,Specifications,4,Packaging,Bulk · 1 t tote · bag
+/products/magnesium-chloride,en-CA,1,Specifications,5,Primary uses,Dust control · low-corrosion de-icing
+/products/potassium-chloride,en-CA,1,Specifications,1,Chemical formula,KCl
+/products/potassium-chloride,en-CA,1,Specifications,2,Lowest melt temp,−7 °C
+/products/potassium-chloride,en-CA,1,Specifications,3,Forms,Pellet · Bagged
+/products/potassium-chloride,en-CA,1,Specifications,4,Grades,Softener · food-grade · agricultural
+/products/potassium-chloride,en-CA,1,Specifications,5,Primary uses,Water softening · food · agriculture
+/products/rock-salt,en-CA,1,Specifications,1,Chemical formula,NaCl
+/products/rock-salt,en-CA,1,Specifications,2,Lowest melt temp,−9 °C
+/products/rock-salt,en-CA,1,Specifications,3,Forms,Bulk · Bagged
+/products/rock-salt,en-CA,1,Specifications,4,Best use,High-volume road and lot de-icing
+/products/rock-salt,en-CA,1,Specifications,5,Packaging,Bulk · 20 kg bag · tote
+/products/sodium-chloride,en-CA,1,Specifications,1,Chemical formula,NaCl
+/products/sodium-chloride,en-CA,1,Specifications,2,Lowest melt temp,−9 °C
+/products/sodium-chloride,en-CA,1,Specifications,3,Forms,Bulk · Bagged
+/products/sodium-chloride,en-CA,1,Specifications,4,Grades,De-icing · high-purity treatment
+/products/sodium-chloride,en-CA,1,Specifications,5,Primary uses,Road de-icing · water softening

@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Villes",
+        "item": "https://chloride.ca/fr/villes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Windsor",
+        "item": "https://chloride.ca/fr/villes/windsor"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Approvisionnement en chlorure à Windsor",
+    "description": "L'achat à Windsor relève de la proportion, pas de la panique : surtout du déglaçant économique, un peu de grade rapide — Chloride.ca fournit tout l'éventail au Ontario, gammes d'hiver comme d'été. Localement, les hivers doux de Windsor, modérés par le lac, font que le sel de voirie suffit la plupart du temps.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Windsor, Ontario"
+    },
+    "url": "https://chloride.ca/fr/villes/windsor"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Windsor",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Windsor",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Livrez-vous du chlorure à Windsor ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — nous livrons du chlorure en vrac, liquide, en bac et ensaché à Windsor et partout au Ontario, avec des calendriers contractuels pour les municipalités et entrepreneurs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient aux hivers de Windsor ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour Windsor, nous recommandons généralement rock salt et NaCl — selon votre épandeur, votre entreposage et le froid local de -7 °C. Notre équipe confirmera grade et format."
+        }
+      }
+    ]
+  }
+]

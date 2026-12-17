@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Vaughan",
+        "item": "https://chloride.ca/cities/vaughan"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Vaughan",
+    "description": "In Vaughan, Ontario, the everyday mix is salt with a deep-cold reserve on standby — Chloride.ca supplies both, plus dust-control and water-treatment chloride in all formats. Locally, Vaughan's logistics and big-box corridors along Highway 400 anchor large-lot de-icing accounts.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Vaughan, Ontario"
+    },
+    "url": "https://chloride.ca/cities/vaughan"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Vaughan",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vaughan",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Vaughan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Vaughan and across Ontario in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Vaughan's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vaughan's -11 °C winters generally point to rock salt and NaCl — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

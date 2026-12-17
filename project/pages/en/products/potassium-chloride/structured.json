@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Potassium Chloride",
+        "item": "https://chloride.ca/products/potassium-chloride"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Potassium Chloride Supplier in Canada",
+    "description": "Potassium chloride (KCl) is the specialist of the chloride family, chosen where sodium has to be kept out. As a water-softener salt it substitutes directly for sodium chloride but adds no sodium to the softened water — the reason it is specified for sodium-restricted households, gardens watered with softened water, and sites with limits on sodium in their wastewater discharge. KCl carries zero sodium into the discharge stream and ships as pellet, bagged and bulk, with food grade at 99 % purity. Its formula weight is 74.55 g/mol, delivering potassium alongside the chloride ion.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/potassium-chloride",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is potassium chloride used for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Potassium chloride (KCl) is a salt used three ways: regenerating water softeners where sodium must stay out of the discharge, as a food-grade ingredient and low-sodium salt substitute, and as a potash nutrient input in agriculture. We supply softener pellet, food and technical grades with a certificate of analysis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why use KCl instead of sodium chloride in a softener?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "KCl adds no sodium to the softened water, so it is chosen for sodium-restricted use, for watering sensitive plants, and where local rules limit sodium in wastewater. It costs more but keeps sodium out."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is your KCl food grade?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We supply food-grade KCl that meets recognized food-chemical purity standards, distinct from technical grade, with a certificate of analysis for food and beverage processors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can KCl be used in agriculture?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — as a potash input it supplies potassium, an essential crop nutrient. We supply agricultural-grade KCl in bagged and bulk quantities."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you deliver KCl across Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — pellet for softeners and bagged or bulk product for treatment, food and farm use, shipped nationwide with documentation."
+        }
+      }
+    ]
+  }
+]

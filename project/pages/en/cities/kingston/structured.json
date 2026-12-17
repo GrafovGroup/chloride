@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kingston",
+        "item": "https://chloride.ca/cities/kingston"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Kingston",
+    "description": "Kingston operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across Ontario. Locally, Kingston's St. Lawrence freeze-thaw cycles and limestone infrastructure favour corrosion-aware product choices.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Kingston, Ontario"
+    },
+    "url": "https://chloride.ca/cities/kingston"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Kingston",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kingston",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Kingston?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Chloride ships to Kingston and across Ontario in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Kingston's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Kingston's -13 °C winters generally point to CaCl₂ and rock salt — and we'll match grade, format and delivery to how you spread and store it."
+        }
+      }
+    ]
+  }
+]

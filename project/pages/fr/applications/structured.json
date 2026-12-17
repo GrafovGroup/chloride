@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Applications du chlorure",
+        "item": "https://chloride.ca/fr/applications"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Applications du chlorure",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sel de déglaçage et déglaçants",
+        "url": "https://chloride.ca/fr/applications/deglacage"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Abat-poussière",
+        "url": "https://chloride.ca/fr/applications/abat-poussiere"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Traitement des eaux et sel adoucisseur",
+        "url": "https://chloride.ca/fr/applications/traitement-des-eaux"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Procédés industriels",
+        "url": "https://chloride.ca/fr/applications/industriel"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Chlorure de qualité alimentaire",
+        "url": "https://chloride.ca/fr/applications/qualite-alimentaire"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Béton et construction",
+        "url": "https://chloride.ca/fr/applications/beton"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Réfrigération et saumure",
+        "url": "https://chloride.ca/fr/applications/saumure-refrigeration"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Dessiccant et séchage",
+        "url": "https://chloride.ca/fr/applications/dessiccant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelles sont les principales utilisations du chlorure ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les quatre plus importantes sont le déglaçage hivernal, l’abat-poussière sur surfaces non pavées, le traitement des eaux et la saumure, et les procédés industriels comme l’accélération du béton, la saumure de réfrigération et le séchage. Chacune emploie un grade et un format différents."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel chlorure convient le mieux à l’abat-poussière ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le chlorure de calcium et de magnésium sont les suppresseurs de poussière standards. Ils captent l’humidité de l’air pour lier les routes et terrains de gravier, réduisant la poussière tout au long de la saison sèche."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Un même produit peut-il servir à plusieurs applications ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Souvent, oui — le chlorure de calcium, par exemple, sert au déglaçage, à l’abat-poussière et au béton. Nous adaptons le grade, la pureté et le format à chaque application."
+        }
+      }
+    ]
+  }
+]

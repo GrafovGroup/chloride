@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Produits",
+        "item": "https://chloride.ca/fr/produits"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Produits de chlorure",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Chlorure de calcium",
+        "url": "https://chloride.ca/fr/produits/chlorure-de-calcium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Chlorure de magnésium",
+        "url": "https://chloride.ca/fr/produits/chlorure-de-magnesium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chlorure de sodium",
+        "url": "https://chloride.ca/fr/produits/chlorure-de-sodium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Chlorure de potassium",
+        "url": "https://chloride.ca/fr/produits/chlorure-de-potassium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Sel gemme (sel de voirie)",
+        "url": "https://chloride.ca/fr/produits/sel-gemme"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Fondant mélangé",
+        "url": "https://chloride.ca/fr/produits/melange-deglacant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel produit de chlorure choisir ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend de la température et de l’usage. Le sel gemme (chlorure de sodium) est économique pour le déglaçage courant jusqu’à environ -7 °C; le chlorure de calcium agit dans les grands froids et le plus vite; le chlorure de magnésium est plus doux pour la végétation et le béton; le chlorure de potassium convient aux sites sensibles. Décrivez votre application et nous recommandons un grade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous du chlorure liquide et solide ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous fournissons des flocons, granules et pastilles ainsi que de la saumure liquide pour le pré-mouillage et l’anti-givrage. Le chlorure de calcium et de magnésium liquide sert aussi à l’abat-poussière sur les routes et terrains de gravier."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels formats et quantités sont offerts ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chargements en vrac, totes et sacs sur palette. Les minimums et les prix sont établis par soumission selon le produit, le volume et le lieu de livraison au Canada."
+        }
+      }
+    ]
+  }
+]

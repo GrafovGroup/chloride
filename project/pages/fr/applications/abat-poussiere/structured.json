@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Applications du chlorure",
+        "item": "https://chloride.ca/fr/applications"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Abat-poussière",
+        "item": "https://chloride.ca/fr/applications/abat-poussiere"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chlorure pour Abat-poussière",
+    "description": "Le chlorure de calcium et de magnésium est la solution éprouvée et durable contre la poussière sur les routes de gravier, les stationnements, les sites miniers et les chemins de halage. Tous deux sont hygroscopiques — ils captent l'humidité de l'air et la retiennent dans la chaussée — si bien qu'une seule application fixe les fines pendant des semaines plutôt que les quelques heures qu'offre un camion-citerne.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "url": "https://chloride.ca/fr/applications/abat-poussiere"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Combien de temps dure une application d'abat-poussière au chlorure ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un traitement bien appliqué de chlorure de calcium ou de magnésium maîtrise généralement la poussière toute une saison, contre quelques heures pour l'eau. Un trafic intense ou la pluie peuvent exiger une retouche en mi-saison."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "L'abat-poussière au chlorure nuit-il à la végétation en bordure ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aux taux d'application recommandés, l'impact est minime. Là où la végétation est sensible, le chlorure de magnésium est l'option moins corrosive et plus douce — notre équipe conseille sur les taux."
+        }
+      }
+    ]
+  }
+]

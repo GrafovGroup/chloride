@@ -1,0 +1,106 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://chloride.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides et ressources",
+        "item": "https://chloride.ca/fr/guides"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Guides et ressources",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Chlorure de calcium ou de magnésium",
+        "url": "https://chloride.ca/fr/guides/cacl2-vs-mgcl2"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Taux de couverture des fondants",
+        "url": "https://chloride.ca/fr/guides/couverture-deglacant"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Déglaçant liquide ou en flocons",
+        "url": "https://chloride.ca/fr/guides/liquide-vs-flocons"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Comment appliquer l'abat-poussière",
+        "url": "https://chloride.ca/fr/guides/guide-abat-poussiere"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Guide du sel adoucisseur",
+        "url": "https://chloride.ca/fr/guides/guide-sel-adoucisseur"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Sel de voirie ou chlorure de calcium",
+        "url": "https://chloride.ca/fr/guides/sel-voirie-vs-calcium"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Entreposage et manutention du chlorure",
+        "url": "https://chloride.ca/fr/guides/entreposage-manutention"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Taux d'application des déglaçants",
+        "url": "https://chloride.ca/fr/guides/taux-application"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Comment ces guides m’aident-ils à choisir un produit ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chaque guide compare les grades, les taux de couverture et les usages — calcium contre magnésium, liquide contre flocons, sel de voirie contre calcium, taux d’application et entreposage — pour adapter le bon chlorure à votre température, surface et budget."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Les taux d’application sont-ils propres au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Les conseils de couverture et de taux d’application reflètent les conditions et surfaces hivernales canadiennes. Pour une recommandation propre à votre site, envoyez vos besoins et nous vous conseillons sur le grade et le taux."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que faire après avoir lu un guide ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chaque guide renvoie aux pages produits correspondantes et à une demande de soumission. Une fois le grade et le format connus, demandez une soumission pour un prix le jour même et une livraison partout au Canada."
+        }
+      }
+    ]
+  }
+]

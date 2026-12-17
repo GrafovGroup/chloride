@@ -1,0 +1,73 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cities",
+        "item": "https://chloride.ca/cities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Oshawa",
+        "item": "https://chloride.ca/cities/oshawa"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Chloride supply in Oshawa",
+    "description": "For Oshawa, Ontario, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Durham's auto-sector lots and the 401 corridor sustain commercial de-icing volume east of Toronto.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Chloride.ca"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Oshawa, Ontario"
+    },
+    "url": "https://chloride.ca/cities/oshawa"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "name": "Oshawa",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Oshawa",
+      "addressCountry": "CA"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you deliver chloride to Oshawa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we deliver bulk, liquid, tote and bagged chloride to Oshawa and throughout Ontario, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which chloride is best for Oshawa's winters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Oshawa, we typically recommend rock salt and NaCl — matched to your spreader, storage and the -10 °C local cold. Our team will confirm grade and format for your application."
+        }
+      }
+    ]
+  }
+]

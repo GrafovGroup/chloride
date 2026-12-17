@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://chloride.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://chloride.ca/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Magnesium Chloride",
+        "item": "https://chloride.ca/products/magnesium-chloride"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Magnesium Chloride Supplier in Canada",
+    "description": "Magnesium chloride (MgCl₂) is the lower-corrosion member of the chloride family, prized where infrastructure, vegetation and concrete need protecting. It melts ice to roughly −15 °C — colder than rock salt, warmer than calcium chloride — and does so more gently, which is exactly why crews choose it for parking structures, newer concrete, roadside planting and other corrosion-sensitive sites. Effective to about −15 °C, it is supplied as flakes, 30 % liquid and in 20 kg bags.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Chloride.ca"
+    },
+    "url": "https://chloride.ca/products/magnesium-chloride",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "priceCurrency": "CAD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "valueAddedTaxIncluded": false
+      },
+      "seller": {
+        "@type": "Organization",
+        "name": "Chloride.ca"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are the benefits of magnesium chloride — and is mag chloride good as ice melt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Buyers choose magnesium chloride ice melt — often just called mag chloride — for two benefits: it works to about −15 °C, and it is gentler on concrete, rebar and vegetation than the calcium grade. Mag chloride flakes dissolve quickly and are the common pick for property managers using magnesium chloride for ice melting around entrances, pet areas and landscaped edges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is magnesium chloride less corrosive than calcium chloride?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — magnesium chloride is generally lower-corrosion and gentler on concrete, metal and vegetation, which makes it the preferred de-icer for parking structures, newer concrete and sites with roadside planting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is magnesium chloride used for dust control?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is strongly hygroscopic, so it draws moisture from the air and holds it in a gravel surface, binding the fines for weeks. One liquid or flake application controls dust far longer than watering."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How cold does magnesium chloride work to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It melts ice to roughly −15 °C — colder than rock salt's −9 °C but warmer than calcium chloride's −32 °C. For deep cold, many programs pair it with calcium chloride."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply magnesium chloride in liquid and flake?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — liquid brine for spraying and pre-wetting and dry flake for spreaders, in bulk, tote and bagged formats delivered across Canada on contract pricing."
+        }
+      }
+    ]
+  }
+]
