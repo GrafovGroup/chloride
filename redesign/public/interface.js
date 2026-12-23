@@ -46,7 +46,7 @@
       toggle.focus();
     }
   });
-  matchMedia('(max-width:1020px)').addEventListener('change', () => menu(false));
+  matchMedia('(max-width:1199px)').addEventListener('change', () => menu(false));
   // No timers. Visitors choose the image and the text never jumps with it.
   const slides = $('.slides');
   if (slides) {

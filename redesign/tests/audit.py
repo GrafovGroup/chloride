@@ -35,6 +35,10 @@ def verify(out, production):
     for path, record in ROUTES.items():
         main = out / path.lstrip("/") / "index.html"
         doc = html.fromstring(main.read_text())
+        number = doc.xpath('//header//a[starts-with(@href, "tel:")]')
+        assert len(number) == 1 and not number[0].xpath('ancestor::nav[@id="site-nav"]'), path
+        assert number[0].text_content().strip() == "1-833-40-CHLOR", path
+        assert number[0].get("href") == "tel:18334024567", path
         headings.add(doc.xpath("string(//h1)"))
         titles.add(doc.findtext(".//title"))
         old = html.fromstring((ROOT / "export" / path.lstrip("/") / "index.html").read_text())

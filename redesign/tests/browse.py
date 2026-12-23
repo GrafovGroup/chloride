@@ -32,6 +32,13 @@ MEASURE = """async () => {
     }
   }
   if (document.querySelector('.mast').offsetHeight>parseInt(getComputedStyle(document.documentElement).getPropertyValue('--bar'))+1) problems.push('header too tall');
+  const call = document.querySelector('.mast .call');
+  const box = call?.getBoundingClientRect();
+  if (!box || box.height < 38 || box.left < 0 || box.right > width ||
+      !call.contains(document.elementFromPoint(box.x + box.width/2, box.y + box.height/2))) {
+    problems.push('header phone link hidden or obstructed');
+  }
+  if (document.querySelector('.mast .gold').offsetHeight > 50) problems.push('wrapped header quote button');
   if (document.querySelector('h1').offsetWidth < 1) problems.push('missing h1');
   const faqs = document.querySelectorAll('#faq details');
   for (const el of faqs) {
@@ -156,6 +163,8 @@ def test(port, engine, report, quick=False):
                         430,
                         600,
                         640,
+                        660,
+                        661,
                         760,
                         768,
                         820,
@@ -164,7 +173,13 @@ def test(port, engine, report, quick=False):
                         1024,
                         1120,
                         1121,
+                        1199,
+                        1200,
+                        1260,
+                        1261,
                         1280,
+                        1301,
+                        1401,
                         1536,
                         1920,
                     ):

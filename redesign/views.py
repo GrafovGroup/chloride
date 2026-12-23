@@ -100,9 +100,10 @@ class Site:
         return f"""<a class="skip" href="#main-content">{t('Skip to content','Aller au contenu')}</a>
         <header class="mast"><div class="wrap mast-line">
           {logo(self.home)}
-          <nav id="site-nav" aria-label="{t('Main navigation','Navigation principale')}">{nav}
-          <div class="mobile-call">{call()}</div></nav>
-          <div class="tools">{self.switch()}{self.quote(label=self.labels['request-a-quote'])}
+          <nav id="site-nav" aria-label="{t('Main navigation','Navigation principale')}">{nav}</nav>
+          <div class="tools">
+          <div class="mast-contact">{call()}{self.switch()}</div>
+          {self.quote(label=self.labels['request-a-quote'])}
           <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav"
                   aria-label="Menu">{icon('menu')}{icon('close')}</button></div>
         </div></header>
