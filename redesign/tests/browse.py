@@ -34,6 +34,13 @@ MEASURE = """async () => {
   if (document.querySelector('.mast').offsetHeight>parseInt(getComputedStyle(document.documentElement).getPropertyValue('--bar'))+1) problems.push('header too tall');
   const call = document.querySelector('.mast .call');
   const box = call?.getBoundingClientRect();
+  const menuPeer = document.querySelector(width >= 1200 ? '.nav-main' : '.mast-contact .language');
+  const sameType = (a,b) => ['fontSize','fontWeight','fontFamily','color'].every(
+    key => getComputedStyle(a)[key] === getComputedStyle(b)[key]
+  );
+  if (!call || !sameType(call,menuPeer) || getComputedStyle(call).backgroundColor !== 'rgba(0, 0, 0, 0)') {
+    problems.push('phone styling differs from navigation');
+  }
   if (!box || box.height < 38 || box.left < 0 || box.right > width ||
       !call.contains(document.elementFromPoint(box.x + box.width/2, box.y + box.height/2))) {
     problems.push('header phone link hidden or obstructed');
@@ -53,6 +60,8 @@ MEASURE = """async () => {
     el.open=false;
   }
   for (const a of document.querySelectorAll('a[href^="tel:"]')) {
+    const suffix = a.querySelector('.call-digits');
+    if (suffix && !sameType(suffix,suffix.parentElement)) problems.push('inconsistent phone typography');
     const panel = a.closest('details');
     if (panel) panel.open = true;
     const r = a.getBoundingClientRect(), parent = a.parentElement.getBoundingClientRect();
@@ -190,6 +199,8 @@ def test(port, engine, report, quick=False):
                         430,
                         440,
                         441,
+                        450,
+                        451,
                         600,
                         640,
                         760,
