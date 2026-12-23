@@ -13,7 +13,7 @@ The comparison baseline is the original preservation at `c307e69`. The rebuilt p
 | [Accessibility](accessibility.json) and [additional checks](review.txt) | Automated checks with axe-core across 15 routes on two viewport sizes reported no violations in the selected rules. Also checked the two languages with JS disabled, reduced motion, and 16 layouts equivalent to a 1440-pixel display at 200% zoom. These are browser emulations and automated checks, not a certification or a physical-device test. |
 | [Preview checksums](preview.sha256) and [release checksums](release.sha256) | 1,457 preview files and 1,459 delivery-enabled output files, each with a path and SHA-256. Run the checksum verification from inside the corresponding output directory. |
 
-The [review gallery](../review/index.html) contains 32 full-page examples and the four original homepage captures. The original site did not supply verified article dates, sales prices, mailbox access or private business systems. Live form routing beyond the browser, inbox delivery, analytics, technical claims and search rankings need separate verification. See the [handoff](../README.md).
+The [review gallery](../review/index.html) contains 32 full-page examples and the four original homepage captures. The original site did not supply verified article dates, sales prices, mailbox access or private business systems. The post-launch checks below cover live delivery. Analytics, technical claims and search rankings need separate verification. See the [handoff](../README.md).
 
 ## December 23, 2026 public release
 
@@ -29,4 +29,10 @@ The [production package](../hosting/README.md) was verified on an isolated Apach
 
 A separate check revisited the original 114 missing paths. 113 served the matching English or French 404 page. The old `/index.html` path now redirects to `/` with 308. An initial intermittent French directory redirect on the host and a recursive error response were resolved before the DNS switch. The [file manifest](whc.sha256) includes server rules and the error handler. Both are tested by their HTTP behaviour, without exposing server code.
 
-At desktop and mobile widths, the browser opened both homepages and navigated from the de-icing filter to calcium chloride and a preselected quote. Switching to French retained the product. The phone menu reached Contact and the language switch returned to English. All four forms had production delivery enabled at the requested Formspree URL. No real form was sent. Acceptance, spam handling, forwarding and inbox receipt remain unverified.
+At desktop and mobile widths, the browser opened both homepages and navigated from the de-icing filter to calcium chloride and a preselected quote. Switching to French retained the product. The phone menu reached Contact and the language switch returned to English. All four forms had production delivery enabled at the requested Formspree URL. The initial launch checks used read-only requests.
+
+## Post-launch checks
+
+On December 23, 2026, one labelled test went through each live contact and quote form in English and French. The browser confirmed all four submissions. Four distinct Formspree notifications in the destination inbox matched the test references, form types and languages. Reply handling was outside this test.
+
+The shared footer no longer includes the image disclaimer. A comparison with the launch package confirmed that only the disclaimer and its dedicated CSS rule changed. All 178 canonical pages, both localized 404 responses and the stylesheet matched the updated deployment byte for byte over HTTPS. The 61 additional HTTP checks passed. Both homepages retained their footer links at 390 and 1,440 pixels. The 32 desktop and mobile examples in the review gallery were regenerated from the updated preview.

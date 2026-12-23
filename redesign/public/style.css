@@ -1052,11 +1052,6 @@ footer .i-phone {
 .legal .language {
   margin-left: auto;
 }
-footer small {
-  display: block;
-  margin-top: 10px;
-  color: #a9bace;
-}
 /* Article, guide and product pages */
 .crumbs {
   display: flex;

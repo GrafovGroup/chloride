@@ -138,8 +138,6 @@ class Site:
           <div class="legal"><span>© 2026 Chloride.ca</span>
           <a href="{self.url('privacy')}">{self.labels['privacy']}</a>
           <a href="{self.url('terms')}">{self.labels['terms']}</a>{self.switch()}</div>
-          <small>{t('Images are illustrative. Equipment, materials and packaging may vary.',
-          'Images à titre indicatif. L’équipement, les produits et les emballages peuvent varier.')}</small>
         </div></footer>"""
 
     def head(self, meta, ld):
