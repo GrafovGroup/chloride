@@ -38,6 +38,12 @@ MEASURE = """async () => {
       !call.contains(document.elementFromPoint(box.x + box.width/2, box.y + box.height/2))) {
     problems.push('header phone link hidden or obstructed');
   }
+  const digits = call?.querySelector('.call-digits')?.getBoundingClientRect();
+  if (!digits || digits.height < 12 || digits.left < box.left - 1 || digits.right > box.right + 1 ||
+      digits.bottom > box.bottom + 1 ||
+      !call.contains(document.elementFromPoint(digits.x + digits.width/2, digits.y + digits.height/2))) {
+    problems.push('numeric phone number clipped or obstructed');
+  }
   if (document.querySelector('.mast .gold').offsetHeight > 50) problems.push('wrapped header quote button');
   if (document.querySelector('h1').offsetWidth < 1) problems.push('missing h1');
   const faqs = document.querySelectorAll('#faq details');
@@ -158,14 +164,18 @@ def test(port, engine, report, quick=False):
                     for w in (
                         320,
                         360,
+                        374,
                         375,
+                        390,
+                        401,
                         414,
                         430,
                         600,
                         640,
-                        660,
-                        661,
+                        720,
+                        721,
                         760,
+                        761,
                         768,
                         820,
                         900,
@@ -175,13 +185,14 @@ def test(port, engine, report, quick=False):
                         1121,
                         1199,
                         1200,
-                        1260,
-                        1261,
                         1280,
                         1301,
+                        1310,
+                        1311,
                         1401,
                         1536,
                         1920,
+                        3440,
                     ):
                         page.set_viewport_size({"width": w, "height": 900})
                         data = page.evaluate(MEASURE)

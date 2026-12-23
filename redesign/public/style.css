@@ -299,7 +299,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
   min-height: var(--bar);
 }
 .logo {
@@ -335,7 +335,7 @@ p {
   align-items: center;
 }
 .mast nav {
-  gap: clamp(15px, 1.4vw, 22px);
+  gap: clamp(15px, 5vw - 55px, 19px);
 }
 .nav-main {
   gap: 6px;
@@ -369,27 +369,43 @@ p {
   transform: rotate(180deg);
 }
 .tools {
-  gap: clamp(14px, 1.3vw, 20px);
+  gap: 14px;
 }
 .mast-contact {
   gap: inherit;
 }
 .mast-contact .call {
-  min-height: 44px;
-  gap: 7px;
-  font-size: 0.96rem;
-  font-weight: 730;
+  min-height: 50px;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--gold);
+  font-size: 1.125rem;
+  font-weight: 800;
+  line-height: 1.1;
   white-space: nowrap;
-  color: var(--ink);
+  text-align: center;
+}
+.mast-contact .call-digits {
+  display: block;
+  margin-top: 2px;
+  color: white;
+  font-size: 0.84375rem;
+  font-weight: 560;
+  letter-spacing: 0.035em;
+}
+.mast-contact .call:hover {
+  text-decoration: none;
+  background: var(--blue);
 }
 .mast-contact .i-phone {
-  width: 18px;
-  height: 18px;
-  color: var(--ochre);
-  stroke-width: 2.3;
+  width: 21px;
+  height: 21px;
+  stroke-width: 2.2;
 }
 .tools .gold {
-  min-height: 46px;
+  min-height: 50px;
   padding: 12px 18px;
   font-size: 0.94rem;
   gap: 14px;
@@ -1574,7 +1590,12 @@ html:lang(fr) .deck {
 @media (min-width: 1199px) and (max-width: 1400px) {
   .mast-line,
   .tools {
-    gap: 14px;
+    gap: 12px;
+  }
+  .mast-contact .call {
+    font-size: 1.0625rem;
+    padding-inline: 10px;
+    gap: 6px;
   }
   .mast .logo {
     font-size: 26px;
@@ -1592,7 +1613,8 @@ html:lang(fr) .deck {
     gap: 8px;
   }
 }
-@media (min-width: 1199px) and (max-width: 1260px) {
+@media (min-width: 1199px) and (max-width: 1310px) {
+  .tools .language .icon,
   .tools .gold .icon {
     display: none;
   }
@@ -1667,9 +1689,6 @@ html:lang(fr) .deck {
 @media (max-width: 1199px) {
   .mast-line {
     position: static;
-  }
-  .tools {
-    gap: 18px;
   }
   .menu-toggle {
     height: 44px;
@@ -1908,7 +1927,6 @@ html:lang(fr) .deck {
   }
   .tools .gold {
     font-size: 0.85rem;
-    min-height: 40px;
   }
   .tools .gold .icon {
     width: 16px;
@@ -2088,13 +2106,16 @@ html:lang(fr) .deck {
     flex-wrap: wrap;
   }
 }
-@media (max-width: 660px) {
+@media (max-width: 720px) {
   :root {
-    --bar: 100px;
-    --contact-height: 40px;
+    --bar: 104px;
+    --contact-height: 44px;
   }
   .mast-line {
     padding-top: var(--contact-height);
+  }
+  .tools .gold {
+    min-height: 40px;
   }
   .mast-contact {
     position: absolute;
@@ -2108,12 +2129,46 @@ html:lang(fr) .deck {
   .mast-contact .call,
   .mast-contact .language {
     min-height: var(--contact-height);
-    color: inherit;
     outline-offset: -2px;
   }
-  .mast-contact .i-phone,
+  .mast-contact .call {
+    padding: 0;
+    font-size: clamp(1.0625rem, 4.45vw, 1.1875rem);
+    gap: 6px;
+  }
+  .mast-contact .call-digits {
+    display: inline;
+    font-size: clamp(0.8125rem, 3.5vw, 0.875rem);
+    letter-spacing: 0;
+  }
+  .mast-contact .call:hover {
+    background: transparent;
+    color: white;
+  }
   .mast-contact .language:hover {
     color: var(--gold);
+  }
+}
+@media (max-width: 400px) {
+  .mast-contact {
+    gap: 8px;
+  }
+  .mast-contact .i-phone {
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (max-width: 374px) {
+  :root {
+    --bar: 112px;
+    --contact-height: 52px;
+  }
+  .mast-contact .call {
+    text-align: left;
+  }
+  .mast-contact .call-digits {
+    display: block;
+    font-size: 0.875rem;
   }
 }
 @media (max-width: 600px) {

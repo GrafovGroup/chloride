@@ -27,7 +27,6 @@ class Site:
         self.detail = "/" in self.key
         self.form = self.key in ("contact", "request-a-quote")
         self.home = self.url("")
-        self.phone = "1-833-402-4567"
         self.email = self.t("sales@chloride.ca", "ventes@chloride.ca")
         self.labels = {
             "products": self.t("Products", "Produits"),
@@ -102,7 +101,7 @@ class Site:
           {logo(self.home)}
           <nav id="site-nav" aria-label="{t('Main navigation','Navigation principale')}">{nav}</nav>
           <div class="tools">
-          <div class="mast-contact">{call()}{self.switch()}</div>
+          <div class="mast-contact">{call(show_digits=True)}{self.switch()}</div>
           {self.quote(label=self.labels['request-a-quote'])}
           <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav"
                   aria-label="Menu">{icon('menu')}{icon('close')}</button></div>

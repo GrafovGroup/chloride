@@ -72,8 +72,13 @@ def action(url, label, style="gold", glyph="arrow", attrs=""):
     )
 
 
-def call(extra=""):
-    return f'<a class="call {extra}" href="tel:18334024567">{icon("phone")}1-833-40-CHLOR</a>'
+def call(extra="", *, show_digits=False):
+    number = "1-833-402-4567"
+    label = "1-833-40-CHLOR"
+    if show_digits:
+        label = f'<span>{label} <span class="call-digits">({number})</span></span>'
+    dial = number.replace("-", "")
+    return f'<a class="call {extra}" href="tel:{dial}">{icon("phone")}{label}</a>'
 
 
 def kicker(label):
