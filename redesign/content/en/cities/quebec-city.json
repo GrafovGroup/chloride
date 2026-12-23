@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Quebec City, Quebec",
+  "intro": "For Quebec City and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -17 °C stretches — every format, on contract or on demand. Locally, Québec City's −17 °C lows and historic hill streets demand fast-acting calcium chloride for safe grades.",
+  "sections": [
+    {
+      "title": "How Quebec City handles ice",
+      "body": [
+        "Quebec City winters reach <strong>-17 °C</strong>. The practical mix: bulk salt for volume, a deep-cold <strong>CaCl₂</strong> grade held back for the days when the bond won't break otherwise."
+      ]
+    },
+    {
+      "title": "Supply patterns in Quebec City",
+      "body": [
+        "As a major centre of roughly <strong>0.5 million</strong> people, long, cold eastern winters mean Quebec City values reliable bulk delivery and complete documentation over spot buying. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Quebec City and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/industrial",
+    "/cities/montreal",
+    "/cities/laval",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke",
+    "/cities/saguenay"
+  ],
+  "name": "Quebec City",
+  "image": "/images/cities/quebec-city.webp",
+  "alt": "Chloride supply and winter de-icing in Quebec City, Quebec, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Quebec City?",
+      "We do. Quebec City and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Quebec City's winters?",
+      "In Quebec City, CaCl₂ and rock salt usually fit best given the -17 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

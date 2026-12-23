@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Sherbrooke (Québec)",
+  "intro": "Les opérations de Sherbrooke obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Québec. Localement, le froid de −17 °C des Cantons-de-l'Est et le relief vallonné rendent le chlorure de calcium essentiel à Sherbrooke.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Sherbrooke",
+      "body": [
+        "Jusqu'à <strong>-17 °C</strong>, les équipes étirent les grades économiques sur la plupart des épisodes et ne sortent le déglaçant rapide que pour les périodes les plus froides."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Sherbrooke",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>172</strong> <strong>000</strong> habitants, durant la longue saison de l'est, les comptes de Sherbrooke planifient autour d'un approvisionnement en vrac régulier et des documents requis. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/saguenay"
+  ],
+  "name": "Sherbrooke",
+  "image": "/images/cities/sherbrooke.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Sherbrooke, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Sherbrooke ?",
+      "Oui. Les livraisons à Sherbrooke (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Sherbrooke ?",
+      "À Sherbrooke, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

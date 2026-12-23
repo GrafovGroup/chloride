@@ -1,0 +1,69 @@
+{
+  "heading": "Sel de déglaçage et déglaçants",
+  "name": "Sel de déglaçage et déglaçants",
+  "image": "/images/applications/de-icing.webp",
+  "alt": "Contrôle de la glace routière hivernale au chlorure, Canada",
+  "sub": "Sel de déglaçage, déglaçant et fondant à glace pour garder routes, stationnements et trottoirs dégagés tout l'hiver.",
+  "intro": "Le déglaçage est le plus grand usage du chlorure au Canada, et le bon produit garde routes, stationnements et trottoirs sécuritaires durant le cœur de l'hiver. Chloride.ca fournit toute la gamme de déglaçage — sel de voirie économique, chlorure de calcium à action rapide, chlorure de magnésium peu corrosif et fondant mélangé — en vrac, saumure liquide et ensaché, livré aux municipalités, entrepreneurs et installations de chaque province et territoire. Que vous gériez un réseau routier municipal, un contrat de déneigement, une propriété commerciale ou un simple stationnement, l'objectif est le même — le bon déglaçant, dans le bon format, sur place avant la tempête — et le choix entre sel de voirie, chlorure de calcium et fondant mélangé dépend du froid de vos sites et de ce que vous dégagez.",
+  "sections": [
+    {
+      "title": "Choisir le bon déglaçant",
+      "body": [
+        "Aucun déglaçant n'est le meilleur pour toutes les conditions. Le sel de voirie (chlorure de sodium) est la bête de somme économique jusqu'à environ <strong>−7 °C</strong> et gère la majorité des épisodes. À mesure que le froid s'installe, le chlorure de calcium prend le relais — il fond jusqu'à environ <strong>−32 °C</strong>, dégage de la chaleur en se dissolvant et agit le plus vite. Le chlorure de magnésium se situe entre les deux, avec un profil plus doux et moins corrosif pour les sites sensibles."
+      ]
+    },
+    {
+      "title": "Antigivrage ou déglaçage",
+      "body": [
+        "Il y a deux façons de combattre la glace, et les programmes les plus économiques utilisent les deux. L'antigivrage applique de la saumure liquide avant une tempête pour que la neige et la glace n'adhèrent pas au pavé, réduisant la matière et la main-d'œuvre ensuite. Le déglaçage fait ensuite fondre l'accumulation, les flocons et granules solides offrant la plus grande capacité de fonte. Le prémouillage des solides à la saumure les garde sur la route."
+      ]
+    },
+    {
+      "title": "Formats et approvisionnement",
+      "body": [
+        "Nous livrons le chlorure de déglaçage en flocons, granules et produit granulaire, en saumure liquide pour l'antigivrage et le prémouillage, et en sacs sur palette pour les sites sans manutention en vrac. Les comptes contractuels obtiennent un prix saisonnier verrouillé et un réapprovisionnement prioritaire, et chaque chargement arrive avec une FDS à jour."
+      ]
+    },
+    {
+      "title": "Conseils d'application",
+      "body": [],
+      "table": [
+        [
+          "Sel de voirie (au-dessus de −7 °C)",
+          "Taux d'entretien léger, la plupart des épisodes"
+        ],
+        [
+          "Chlorure de calcium (grand froid)",
+          "Taux plus faible, fonte rapide jusqu'à −32 °C"
+        ],
+        [
+          "Prémouillage / antigivrage",
+          "Appliqué avant la tempête pour réduire le produit total"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium"
+  ],
+  "faq": [
+    [
+      "Quel sel choisir pour le déglaçage ?",
+      "Le sel gemme est une option économique pour les travaux courants. Pour les périodes plus froides, comparez les mélanges au chlorure de calcium. La température de la chaussée et la surface déterminent le choix."
+    ],
+    [
+      "Quel est le meilleur fondant par grand froid ?",
+      "Le chlorure de calcium est le déglaçant le plus performant par grand froid — il fond jusqu'à environ −32 °C et dégage de la chaleur, là où le sel de voirie a cessé d'agir vers −7 °C. Beaucoup de programmes utilisent une base de sel et réservent le calcium au grand froid et aux surfaces prioritaires."
+    ],
+    [
+      "Livrez-vous sel de déglaçage et fondant partout au Canada ?",
+      "Oui — sel de voirie, chlorure de calcium, chlorure de magnésium et fondant mélangé en vrac, liquide et ensaché dans chaque province et territoire, sur contrat saisonnier ou à la demande."
+    ],
+    [
+      "Quelle saumure fournissez-vous pour les routes ?",
+      "Nous livrons de la saumure liquide en vrac ou en bacs pour les routes, les stationnements et les trottoirs. Indiquez la quantité, la destination et votre capacité d’entreposage pour comparer les grades."
+    ]
+  ]
+}

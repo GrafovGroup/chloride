@@ -1,0 +1,38 @@
+{
+  "heading": "Fournisseur de chlorure à Halifax (Nouvelle-Écosse)",
+  "intro": "Pour Halifax (Nouvelle-Écosse), Chloride.ca fournit le mélange hivernal pratique — sel au quotidien, grade rapide pour les surfaces prioritaires — ainsi que le chlorure d'abat-poussière et de traitement des eaux. Localement, le gel-dégel côtier de Halifax et son infrastructure portuaire favorisent une livraison réactive.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Halifax",
+      "body": [
+        "Les creux hivernaux de Halifax, près de <strong>-8 °C</strong>, restent dans la plage efficace du sel pour la plupart des épisodes, le chlorure de calcium étant réservé aux grands froids et aux surfaces prioritaires."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Halifax",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>440</strong> <strong>000</strong> habitants, le climat atlantique apporte gel-dégel et humidité côtière; les programmes de Halifax privilégient une livraison réactive et des choix tenant compte de la corrosion. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux"
+  ],
+  "name": "Halifax",
+  "image": "/images/cities/halifax.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Halifax, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Halifax ?",
+      "Oui. Les livraisons à Halifax (Nouvelle-Écosse) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Halifax ?",
+      "À Halifax, les options à comparer sont le sel gemme (NaCl) pour les volumes importants et le chlorure de calcium pour les périodes plus froides. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "heading": "Fournisseur de chlorure à Saint-Jean (Nouveau-Brunswick)",
+  "intro": "L'approvisionnement hivernal de Saint-Jean tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Nouveau-Brunswick. Localement, le brouillard de la baie de Fundy de Saint-Jean et ses rues portuaires escarpées mêlent humidité et vraies pentes glacées.",
+  "sections": [
+    {
+      "title": "La chimie hivernale de Saint-Jean",
+      "body": [
+        "À Saint-Jean, le programme est à deux vitesses : le sel de voirie pour l'ordinaire, une application ciblée de chlorure de calcium pour les épisodes à <strong>-13 °C</strong> — moins de produit, chaussée dégagée plus vite."
+      ]
+    },
+    {
+      "title": "Ce qui bouge à Saint-Jean",
+      "body": [
+        "Pour une communauté d'environ <strong>69</strong> <strong>000</strong> habitants, le climat atlantique apporte gel-dégel et humidité côtière; les programmes de Saint-Jean privilégient une livraison réactive et des choix tenant compte de la corrosion. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/moncton",
+    "/fr/villes/fredericton"
+  ],
+  "name": "Saint-Jean",
+  "image": "/images/cities/saint-john.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Saint-Jean, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Saint-Jean ?",
+      "Oui. Les livraisons à Saint-Jean (Nouveau-Brunswick) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Saint-Jean ?",
+      "À Saint-Jean, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

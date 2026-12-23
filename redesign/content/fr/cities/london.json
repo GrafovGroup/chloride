@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à London (Ontario)",
+  "intro": "À London (Ontario), le mélange courant est le sel avec une réserve grand-froid — Chloride.ca fournit les deux, plus le chlorure d'abat-poussière et de traitement des eaux dans tous les formats. Localement, la position de London dans la zone de neige du lac Huron amène des épisodes de neige par effet de lac.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à London",
+      "body": [
+        "Avec des creux autour de <strong>-11 °C</strong>, London emploie un programme de sel au quotidien et n'ajoute du <strong>CaCl₂</strong> que lors des pointes de froid ou sur les surfaces critiques."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de London",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>422</strong> <strong>000</strong> habitants, le réseau routier chargé de London exige un programme hivernal complet — sel en volume, saumure et chlorure pour surfaces prioritaires — que nous contractons pour la saison. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/markham"
+  ],
+  "name": "London",
+  "image": "/images/cities/london.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à London, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à London ?",
+      "Oui. Les livraisons à London (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de London ?",
+      "À London, les options à comparer sont le sel gemme (NaCl) pour les volumes importants et le chlorure de calcium pour les périodes plus froides. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

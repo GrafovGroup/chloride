@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Guelph, Ontario",
+  "intro": "For Guelph and Ontario, Chloride.ca pairs bulk road salt with fast calcium chloride for the -12 °C stretches — every format, on contract or on demand. Locally, Guelph's university and food-processing sites run tidy, documentation-first winter programs.",
+  "sections": [
+    {
+      "title": "How Guelph handles ice",
+      "body": [
+        "Guelph winters reach <strong>-12 °C</strong>. The practical mix: bulk salt for volume, a deep-cold <strong>CaCl₂</strong> grade held back for the days when the bond won't break otherwise."
+      ]
+    },
+    {
+      "title": "Supply patterns in Guelph",
+      "body": [
+        "For a community of about <strong>144,000,</strong> dense traffic and commercial lots keep Guelph on a full maintenance schedule, from bulk salt to pre-wetting brine, supplied on seasonal contract. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Guelph and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/toronto",
+    "/cities/ottawa",
+    "/cities/mississauga",
+    "/cities/brampton",
+    "/cities/hamilton",
+    "/cities/london"
+  ],
+  "name": "Guelph",
+  "image": "/images/cities/guelph.webp",
+  "alt": "Chloride supply and winter de-icing in Guelph, Ontario, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Guelph?",
+      "We do. Guelph and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Guelph's winters?",
+      "In Guelph, CaCl₂ and rock salt usually fit best given the -12 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

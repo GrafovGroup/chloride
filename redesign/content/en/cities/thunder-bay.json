@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Thunder Bay, Ontario",
+  "intro": "Thunder Bay cold reaches -20 °C, well past where plain salt works — Chloride.ca supplies the deep-cold and low-corrosion grades that keep its roads and lots clear throughout Ontario. Locally, Thunder Bay's port and −20 °C cold snaps make calcium chloride a winter staple, not a backup.",
+  "sections": [
+    {
+      "title": "How Thunder Bay handles ice",
+      "body": [
+        "At <strong>-20 °C</strong> plain salt is inert. Thunder Bay crews therefore build around <strong>CaCl₂</strong>, an exothermic de-icer that releases heat as it dissolves and keeps cutting ice deep into the cold."
+      ]
+    },
+    {
+      "title": "Supply patterns in Thunder Bay",
+      "body": [
+        "For a community of about <strong>108,000,</strong> a long northern winter means Thunder Bay can't risk running out — we reserve contract volume and prioritise restock through the season. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Thunder Bay and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/magnesium-chloride",
+    "/products/rock-salt",
+    "/applications/de-icing",
+    "/applications/industrial",
+    "/cities/toronto",
+    "/cities/ottawa",
+    "/cities/mississauga",
+    "/cities/brampton",
+    "/cities/hamilton",
+    "/cities/london"
+  ],
+  "name": "Thunder Bay",
+  "image": "/images/cities/thunder-bay.webp",
+  "alt": "Chloride supply and winter de-icing in Thunder Bay, Ontario, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Thunder Bay?",
+      "We do. Thunder Bay and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Thunder Bay's winters?",
+      "In Thunder Bay, CaCl₂ and MgCl₂ usually fit best given the -20 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

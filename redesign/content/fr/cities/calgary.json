@@ -1,0 +1,41 @@
+{
+  "heading": "Fournisseur de chlorure à Calgary (Alberta)",
+  "intro": "Chloride.ca approvisionne Calgary et la région du Alberta avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les chinooks de Calgary provoquent de rapides cycles gel-dégel; les équipes gardent sel et chlorure de calcium prêts.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Calgary",
+      "body": [
+        "Avec des creux autour de <strong>-15 °C</strong>, les opérations de Calgary utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Calgary",
+      "body": [
+        "Grand centre d'environ <strong>1.3 million</strong> d'habitants, dans les Prairies, l'abat-poussière estival au chlorure de calcium et de magnésium est aussi important que le déglaçage hivernal — nous fournissons les deux programmes aux entrepreneurs et municipalités de Alberta. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/villes/edmonton",
+    "/fr/villes/red-deer",
+    "/fr/villes/lethbridge"
+  ],
+  "name": "Calgary",
+  "image": "/images/cities/calgary.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Calgary, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Calgary ?",
+      "Oui. Les livraisons à Calgary (Alberta) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Calgary ?",
+      "À Calgary, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

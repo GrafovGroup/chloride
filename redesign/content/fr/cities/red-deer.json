@@ -1,0 +1,41 @@
+{
+  "heading": "Fournisseur de chlorure à Red Deer (Alberta)",
+  "intro": "L'approvisionnement hivernal de Red Deer tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Alberta. Localement, à mi-chemin sur la QEII entre Calgary et Edmonton, Red Deer connaît un hiver froid et une saison d'abat-poussière.",
+  "sections": [
+    {
+      "title": "La chimie hivernale de Red Deer",
+      "body": [
+        "À Red Deer, le programme est à deux vitesses : le sel de voirie pour l'ordinaire, une application ciblée de chlorure de calcium pour les épisodes à <strong>-18 °C</strong> — moins de produit, chaussée dégagée plus vite."
+      ]
+    },
+    {
+      "title": "Ce qui bouge à Red Deer",
+      "body": [
+        "Pour une communauté d'environ <strong>100</strong> <strong>000</strong> habitants, dans les Prairies, l'abat-poussière estival au chlorure de calcium et de magnésium est aussi important que le déglaçage hivernal — nous fournissons les deux programmes aux entrepreneurs et municipalités de Alberta. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/villes/calgary",
+    "/fr/villes/edmonton",
+    "/fr/villes/lethbridge"
+  ],
+  "name": "Red Deer",
+  "image": "/images/cities/red-deer.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Red Deer, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Red Deer ?",
+      "Oui. Les livraisons à Red Deer (Alberta) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Red Deer ?",
+      "À Red Deer, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

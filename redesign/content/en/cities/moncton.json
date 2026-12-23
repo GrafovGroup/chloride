@@ -1,0 +1,40 @@
+{
+  "heading": "Chloride Supplier in Moncton, New Brunswick",
+  "intro": "Moncton operations get a complete winter line from Chloride.ca — volume salt, deep-cold melt for the hard days, and liquid, tote and bagged grades delivered across New Brunswick. Locally, Moncton's −14 °C winters and hub-city logistics anchor a dependable Maritime de-icing program.",
+  "sections": [
+    {
+      "title": "De-icing through a Moncton winter",
+      "body": [
+        "Down to <strong>-14 °C</strong>, crews here stretch the economical grades across most events and bring out the fast ice melt only for the coldest stretches and stubborn pack."
+      ]
+    },
+    {
+      "title": "The Moncton order book",
+      "body": [
+        "For a community of about <strong>79,000,</strong> with constant freeze-thaw on the coast, Moncton programs lean on responsive restock and corrosion-conscious chloride. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Moncton and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/fredericton",
+    "/cities/saint-john"
+  ],
+  "name": "Moncton",
+  "image": "/images/cities/moncton.webp",
+  "alt": "Chloride supply and winter de-icing in Moncton, New Brunswick, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Moncton?",
+      "Yes. Chloride ships to Moncton and across New Brunswick in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+    ],
+    [
+      "Which chloride is best for Moncton's winters?",
+      "Moncton's -14 °C winters generally point to CaCl₂ and rock salt — and we'll match grade, format and delivery to how you spread and store it."
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Victoria (Colombie-Britannique)",
+  "intro": "La glace est occasionnelle à Victoria, alors Chloride.ca garde les acheteurs prêts avec des petits formats et du produit peu corrosif, tout en fournissant le chlorure de traitement des eaux au Colombie-Britannique toute l'année. Localement, les hivers presque sans gel de Victoria font du déglaçage un achat rare et du chlorure de traitement des eaux le besoin constant.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Victoria",
+      "body": [
+        "Comme Victoria reste près de <strong>2 °C</strong>, la glace est occasionnelle et un stock modeste de déglaçant et de grades peu corrosifs couvre l'année."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Victoria",
+      "body": [
+        "Pour une communauté d'environ <strong>92</strong> <strong>000</strong> habitants, près de l'eau, les programmes de Victoria privilégient un chlorure tenant compte de la corrosion et un entreposage sec. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/melange-deglacant",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/vancouver",
+    "/fr/villes/surrey",
+    "/fr/villes/burnaby",
+    "/fr/villes/richmond",
+    "/fr/villes/kelowna",
+    "/fr/villes/abbotsford"
+  ],
+  "name": "Victoria",
+  "image": "/images/cities/victoria.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Victoria, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Victoria ?",
+      "Oui. Les livraisons à Victoria (Colombie-Britannique) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Victoria ?",
+      "À Victoria, les options à comparer sont le sel gemme et le chlorure de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

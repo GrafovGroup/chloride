@@ -1,0 +1,48 @@
+{
+  "heading": "Sel de voirie ou chlorure de calcium",
+  "name": "Sel de voirie ou chlorure de calcium",
+  "image": "/images/guides/road-salt-vs-calcium.webp",
+  "alt": "Sel de voirie en vrac ou chlorure de calcium, Canada",
+  "sub": "L'économie et la performance des deux déglaçants les plus courants.",
+  "intro": "Le sel de voirie et le chlorure de calcium sont les deux piliers de l'entretien hivernal, et presque chaque budget de déglaçage se résume à leur équilibre. Le sel de voirie — chlorure de sodium — l'emporte sur le prix; le chlorure de calcium l'emporte sur le froid. Bien choisir, ce n'est pas en élire un pour toujours, mais savoir où chacun se justifie pour ne pas surpayer une performance inutile ni sous-traiter un grand froid avec un sel qui a abandonné. Les deux ont un prix à la tonne et des limites de froid très différents; les programmes les plus malins utilisent donc le sel de voirie comme base économique et réservent le chlorure de calcium aux conditions — grand froid, surfaces prioritaires, prémouillage — où sa fonte plus rapide et à plus basse température se rentabilise vraiment.",
+  "sections": [
+    {
+      "title": "Coût et volume",
+      "body": [
+        "Le sel de voirie est de loin le déglaçant le plus économique à la tonne, d'où son rôle par défaut pour le travail routier à grand volume. Il fond efficacement jusqu'à environ <strong>−9 °C</strong>, couvrant la majorité des épisodes dans une grande partie du pays. Au-dessus de ce seuil, rien de plus cher ne se justifie souvent — le sel fait le travail, et l'achat en vrac sur contrat garde le coût à la tonne au plus bas."
+      ]
+    },
+    {
+      "title": "Performance par grand froid",
+      "body": [
+        "Le chlorure de calcium coûte plus cher à la tonne mais agit jusqu'à environ <strong>−32 °C</strong> et fond plus vite, car il libère de la chaleur en se dissolvant. Sous environ <strong>−9 °C</strong>, le sel de voirie ralentit puis s'arrête, tandis que le chlorure de calcium brise encore activement la glace. C'est l'écart que comble le calcium : grand froid, réponse rapide sur surfaces prioritaires, et prémouillage du sel."
+      ]
+    },
+    {
+      "title": "Performance par dollar",
+      "body": [
+        "La vraie comparaison n'est pas le prix à la tonne mais la glace fondue par dollar à la température réelle. À <strong>−5 °C</strong>, le sel de voirie est imbattable. À <strong>−20 °C</strong>, une tonne de sel fond très peu, si bien que le chlorure de calcium plus cher est souvent la façon la moins chère de réellement dégager la glace. Adapter le produit à la température, c'est là que se trouvent les vraies économies."
+      ]
+    },
+    {
+      "title": "Bâtir un programme économique",
+      "body": [
+        "Pour la plupart des municipalités et entrepreneurs, la stratégie économique est en couches : une base de sel de voirie à grand volume sur les voies ouvertes, le prémouillage à la saumure pour réduire les pertes, et un grade de chlorure de calcium plus rapide réservé aux intersections, côtes, tabliers de pont et nuits les plus froides. Chloride.ca fournit sel de voirie et chlorure de calcium partout au Canada sur prix de contrat."
+      ]
+    },
+    {
+      "title": "Notes sur les surfaces et l'environnement",
+      "body": [
+        "Au-delà du coût et du froid, les deux déglaçants traitent différemment leur environnement. Le sel de voirie est plus rude pour la végétation bordière et accumule plus de chlorure dans le sol à forts taux, tandis que le chlorure de calcium, appliqué aux taux plus faibles que sa performance permet, peut signifier moins de matière totale au sol pour le même résultat. Aucun ne devrait être surdosé près du béton neuf, des aménagements sensibles ou des cours d'eau. Balayer l'excédent après la fonte et prémouiller pour garder le produit sur le pavé réduisent le ruissellement. Adapter le taux à la température, plutôt qu'une passe lourde par défaut, est la façon la plus simple de limiter la charge environnementale tout en gardant les surfaces sécuritaires."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/guides/cacl2-vs-mgcl2",
+    "/fr/guides/couverture-deglacant",
+    "/fr/guides/liquide-vs-flocons",
+    "/fr/guides/guide-abat-poussiere"
+  ]
+}

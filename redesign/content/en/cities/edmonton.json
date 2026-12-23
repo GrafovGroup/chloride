@@ -1,0 +1,41 @@
+{
+  "heading": "Chloride Supplier in Edmonton, Alberta",
+  "intro": "For Edmonton and Alberta, Chloride.ca pairs bulk road salt with fast calcium chloride for the -19 °C stretches — every format, on contract or on demand. Locally, Edmonton's −19 °C cold and the Anthony Henday ring road make calcium chloride central to its long winter program.",
+  "sections": [
+    {
+      "title": "How Edmonton handles ice",
+      "body": [
+        "Edmonton winters reach <strong>-19 °C</strong>. The practical mix: bulk salt for volume, a deep-cold <strong>CaCl₂</strong> grade held back for the days when the bond won't break otherwise."
+      ]
+    },
+    {
+      "title": "Supply patterns in Edmonton",
+      "body": [
+        "As a major centre of roughly <strong>1.0 million</strong> people, prairie operations split the year between winter melt and summer dust suppression, and we keep Alberta contractors stocked for both seasons. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Edmonton and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/dust-control",
+    "/cities/calgary",
+    "/cities/red-deer",
+    "/cities/lethbridge"
+  ],
+  "name": "Edmonton",
+  "image": "/images/cities/edmonton.webp",
+  "alt": "Chloride supply and winter de-icing in Edmonton, Alberta, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Edmonton?",
+      "We do. Edmonton and the rest of Alberta are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Edmonton's winters?",
+      "In Edmonton, CaCl₂ and rock salt usually fit best given the -19 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

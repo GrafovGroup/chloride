@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Ottawa (Ontario)",
+  "intro": "Les opérations de Ottawa obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Ontario. Localement, le long gel de la capitale et le corridor Queensway exigent un volume hivernal constant et un vrai recours au prémouillage liquide.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Ottawa",
+      "body": [
+        "Jusqu'à <strong>-15 °C</strong>, les équipes étirent les grades économiques sur la plupart des épisodes et ne sortent le déglaçant rapide que pour les périodes les plus froides."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Ottawa",
+      "body": [
+        "Grand centre d'environ <strong>1.0 million</strong> d'habitants, le réseau routier chargé de Ottawa exige un programme hivernal complet — sel en volume, saumure et chlorure pour surfaces prioritaires — que nous contractons pour la saison. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london",
+    "/fr/villes/markham"
+  ],
+  "name": "Ottawa",
+  "image": "/images/cities/ottawa.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Ottawa, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Ottawa ?",
+      "Oui. Les livraisons à Ottawa (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Ottawa ?",
+      "À Ottawa, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

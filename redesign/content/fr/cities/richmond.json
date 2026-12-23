@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Richmond (Colombie-Britannique)",
+  "intro": "Chloride.ca ajuste l'offre à l'hiver léger de Richmond — déglaçant ensaché pour le gel occasionnel, et grades industriels et de traitement des eaux réguliers toute l'année. Localement, le terrain bas de Richmond protégé par des digues et sa logistique portuaire favorisent des grades peu corrosifs.",
+  "sections": [
+    {
+      "title": "Garder Richmond dégagée",
+      "body": [
+        "L'hiver doux (creux typique de <strong>1 °C</strong>) fait que les acheteurs de Richmond optimisent la conservation et la manutention, pas le tonnage — petits formats et chlorure peu corrosif suffisent."
+      ]
+    },
+    {
+      "title": "La demande locale à Richmond",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>209</strong> <strong>000</strong> habitants, l'humidité côtière et l'eau salée orientent les acheteurs de Richmond vers des grades peu corrosifs et un entreposage soigné. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/melange-deglacant",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/vancouver",
+    "/fr/villes/surrey",
+    "/fr/villes/burnaby",
+    "/fr/villes/victoria",
+    "/fr/villes/kelowna",
+    "/fr/villes/abbotsford"
+  ],
+  "name": "Richmond",
+  "image": "/images/cities/richmond.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Richmond, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Richmond ?",
+      "Oui. Les livraisons à Richmond (Colombie-Britannique) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Richmond ?",
+      "À Richmond, les options à comparer sont le sel gemme et le chlorure de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

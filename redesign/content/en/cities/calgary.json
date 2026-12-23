@@ -1,0 +1,41 @@
+{
+  "heading": "Chloride Supplier in Calgary, Alberta",
+  "intro": "Chloride.ca supplies Calgary and the wider Alberta region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Calgary's chinooks drive rapid freeze-thaw swings, so crews keep both rock salt and fast calcium chloride staged.",
+  "sections": [
+    {
+      "title": "Winter de-icing in Calgary",
+      "body": [
+        "With winter lows around <strong>-15 °C</strong>, Calgary operations run economical road salt as the base and keep calcium chloride on hand for the cold snaps and bonded ice that plain salt can't touch."
+      ]
+    },
+    {
+      "title": "What Calgary operations buy",
+      "body": [
+        "As a major centre of roughly <strong>1.3 million</strong> people, across the prairie, summer gravel-road dust control with calcium and magnesium chloride is as important as winter de-icing — we supply both programs to Alberta contractors and rural municipalities. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Calgary and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/dust-control",
+    "/cities/edmonton",
+    "/cities/red-deer",
+    "/cities/lethbridge"
+  ],
+  "name": "Calgary",
+  "image": "/images/cities/calgary.webp",
+  "alt": "Chloride supply and winter de-icing in Calgary, Alberta, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Calgary?",
+      "Yes — we deliver bulk, liquid, tote and bagged chloride to Calgary and throughout Alberta, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+    ],
+    [
+      "Which chloride is best for Calgary's winters?",
+      "For Calgary, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -15 °C local cold. Our team will confirm grade and format for your application."
+    ]
+  ]
+}

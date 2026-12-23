@@ -1,0 +1,61 @@
+{
+  "heading": "Approvisionnement en chlorure pour construction routière",
+  "name": "Construction routière",
+  "image": "/images/industries/road-construction.webp",
+  "alt": "Équipe d’entretien routier appliquant un déglaçant au chlorure, Canada",
+  "intro": "Les constructeurs routiers, niveleuses et exploitations de granulats choisissent Chloride.ca pour maîtriser la poussière et stabiliser les chemins de halage et surfaces de gravier. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+  "sections": [
+    {
+      "title": "Ce sur quoi comptent les construction routière",
+      "body": [
+        "Sur les chantiers et chemins de halage, la poussière est un enjeu de sécurité, d'équipement et de conformité. Le chlorure de calcium et de magnésium fixe les fines pendant des semaines, réduisant les passages de camion-citerne, la tôle ondulée et la perte de granulat. La même chimie aide à la stabilisation de la fondation par temps sec. Une seule application de <strong>CaCl₂</strong> liquide à <strong>35 %</strong> ou de flocons de <strong>MgCl₂</strong> après nivelage tient généralement une surface de gravier toute la saison sèche. Les chantiers d'hiver prennent aussi du produit de déglaçage standard pour l'accès."
+      ]
+    },
+    {
+      "title": "Comment nous vous approvisionnons",
+      "body": [
+        "Nous fournissons du chlorure liquide pour rampe de pulvérisation et des flocons pour épandeurs, en vrac et en bac livrés au chantier. Notre équipe ajuste les taux d'application selon votre trafic et votre climat."
+      ]
+    },
+    {
+      "title": "Un abat-poussière qui protège équipement et calendrier",
+      "body": [
+        "Sur un chantier actif, la poussière est plus qu'une nuisance — elle use l'équipement, réduit la visibilité des opérateurs et déclenche enjeux de conformité et plaintes du voisinage. Une application synchronisée de chlorure de calcium ou de magnésium lie les fines de surface des semaines durant, gardant les chemins de halage carrossables et libérant les niveleuses pour du travail productif plutôt qu'un arrosage constant. La seule réduction des passages de camion-citerne couvre souvent le coût du chlorure sur une saison sèche."
+      ]
+    },
+    {
+      "title": "Stabilisation de fondation et soutien technique",
+      "body": [
+        "Au-delà de la suppression de poussière, l'action hygroscopique du chlorure aide à la compaction et à la stabilisation de fondation par temps sec, aidant une surface de gravier à garder sa forme sous charge. Nous fournissons le liquide pour rampe de pulvérisation et les flocons pour épandeurs en vrac et en bac livrés au chantier, et notre équipe ajuste les taux selon votre trafic, votre climat et votre surface pour ne ni sous-traiter ni surdoser."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/applications/abat-poussiere",
+    "/fr/industries/municipalites",
+    "/fr/industries/entrepreneurs-deneigement",
+    "/fr/industries/usines-traitement-eaux",
+    "/fr/industries/petrole-gaz",
+    "/fr/industries/agriculture-alimentation"
+  ],
+  "faq": [
+    [
+      "Offrez-vous des prix contractuels pour les construction routière ?",
+      "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les construction routière partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+    ],
+    [
+      "Quels produits de chlorure conviennent le mieux aux construction routière ?",
+      "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+    ],
+    [
+      "Combien de temps tient un traitement d'abat-poussière sur un chemin de halage ?",
+      "Une application de chlorure de calcium ou de magnésium bien synchronisée tient généralement la majeure partie d'une saison sèche, un trafic intense exigeant parfois une retouche légère de mi-saison plutôt qu'un traitement complet."
+    ],
+    [
+      "Fournissez-vous du chlorure pour la stabilisation de fondation ?",
+      "Oui — le même chlorure de calcium et de magnésium qui supprime la poussière aide à la compaction et à la stabilisation par temps sec; nous le fournissons en liquide et flocons, en vrac et en bac, et conseillons sur les taux."
+    ]
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "heading": "CaCl₂ for Concrete & Construction",
+  "name": "Concrete & Construction",
+  "image": "/images/applications/concrete.webp",
+  "alt": "Calcium chloride accelerator added to fresh concrete, Canada",
+  "sub": "Set acceleration and cold-weather concreting.",
+  "intro": "CaCl₂ is the original concrete set-accelerator — it speeds early strength gain and lets crews place concrete in cold weather without waiting days for it to cure. Chloride.ca supplies accelerator-grade CaCl₂ in flake, pellet and liquid to ready-mix plants, precasters and contractors across Canada. It is the go-to admixture for keeping winter pours on schedule, but it has to be dosed correctly and used with care in reinforced work — so the right supply is as much about matching the product and rate to your concrete spec as it is about getting flake, pellet or liquid to the plant on time.",
+  "sections": [
+    {
+      "title": "How CaCl₂ accelerates concrete",
+      "body": [
+        "Added at the mix, <strong>CaCl₂</strong> shortens setting time and boosts early strength, which keeps winter pours on schedule and lets forms be stripped sooner. It is dosed by weight of cement and is most common in non-reinforced and plain concrete; for reinforced or prestressed work, dosage limits apply to manage corrosion — our team advises on rate."
+      ]
+    },
+    {
+      "title": "Grades and supply",
+      "body": [
+        "We supply accelerator-grade <strong>CaCl₂</strong> as <strong>77</strong>–<strong>94%</strong> flake and pellet and as <strong>32</strong>–<strong>35%</strong> liquid for batching, in bagged and bulk formats with full documentation, delivered to plants and job sites nationwide on contract pricing."
+      ]
+    },
+    {
+      "title": "Cold-weather concreting",
+      "body": [
+        "The biggest reason crews reach for <strong>CaCl₂</strong> is winter. As temperatures fall, ordinary concrete sets slowly and risks freezing before it gains strength; a <strong>CaCl₂</strong> accelerator speeds early strength gain so forms can be stripped on schedule and pours stay on the calendar through the cold months. It is used alongside heated mix water and curing protection rather than as a substitute for them — the chloride speeds the chemistry, the heat and cover protect the placement."
+      ]
+    },
+    {
+      "title": "Dosage and reinforced work",
+      "body": [
+        "<strong>CaCl₂</strong> is dosed by weight of cement, typically <strong>1</strong>–<strong>2%</strong>, and is most straightforward in plain, non-reinforced concrete. In reinforced or prestressed work many specifications limit or prohibit it to manage chloride-induced corrosion of the steel, so the right answer depends on the spec and the structure. Our team helps ready-mix plants, precasters and contractors match product and rate to the job and supplies accelerator-grade flake, pellet and liquid on contract."
+      ]
+    },
+    {
+      "title": "Application guidance",
+      "body": [],
+      "table": [
+        [
+          "Typical accelerator dose",
+          "1–2% by weight of cement"
+        ],
+        [
+          "Cold-weather concreting",
+          "Combine with heated mix and curing protection"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride"
+  ],
+  "faq": [
+    [
+      "Does CaCl₂ speed up concrete setting?",
+      "Yes — CaCl₂ is a set-accelerator that shortens setting time and increases early strength, widely used for cold-weather concreting and faster form turnover."
+    ],
+    [
+      "Can CaCl₂ be used in reinforced concrete?",
+      "It can, within dosage limits that manage chloride-induced corrosion risk; many specs restrict it in reinforced or prestressed work. We help match the right product and rate to your spec."
+    ]
+  ]
+}

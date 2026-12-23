@@ -1,0 +1,40 @@
+{
+  "heading": "Chloride Supplier in Fredericton, New Brunswick",
+  "intro": "For Fredericton and New Brunswick, Chloride.ca pairs bulk road salt with fast calcium chloride for the -15 °C stretches — every format, on contract or on demand. Locally, Fredericton's river-valley cold and provincial-capital campuses run tidy, documented winter accounts.",
+  "sections": [
+    {
+      "title": "How Fredericton handles ice",
+      "body": [
+        "Fredericton winters reach <strong>-15 °C</strong>. The practical mix: bulk salt for volume, a deep-cold <strong>CaCl₂</strong> grade held back for the days when the bond won't break otherwise."
+      ]
+    },
+    {
+      "title": "Supply patterns in Fredericton",
+      "body": [
+        "For a community of about <strong>63,000,</strong> freeze-thaw and salt air define the Atlantic season, so Fredericton accounts prioritise quick delivery and low-corrosion grades. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Fredericton and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/moncton",
+    "/cities/saint-john"
+  ],
+  "name": "Fredericton",
+  "image": "/images/cities/fredericton.webp",
+  "alt": "Chloride supply and winter de-icing in Fredericton, New Brunswick, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Fredericton?",
+      "We do. Fredericton and the rest of New Brunswick are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Fredericton's winters?",
+      "In Fredericton, CaCl₂ and rock salt usually fit best given the -15 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

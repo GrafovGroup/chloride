@@ -1,0 +1,38 @@
+{
+  "heading": "Applications du chlorure",
+  "intro": "Comparez les chlorures utilisés pour le déglaçage, la réduction de la poussière, le traitement des eaux et les procédés industriels.",
+  "items": [
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/applications/industriel",
+    "/fr/applications/qualite-alimentaire",
+    "/fr/applications/beton",
+    "/fr/applications/saumure-refrigeration",
+    "/fr/applications/dessiccant"
+  ],
+  "sections": [
+    {
+      "title": "Une chimie, de multiples applications",
+      "body": [
+        "La même famille de sels de chlorure résout un éventail étonnant de problèmes dans l’économie canadienne. L’hiver, le chlorure de calcium, de sodium et de magnésium garde routes, stationnements et trottoirs dégagés; l’été, le calcium et le magnésium suppriment la poussière des routes de gravier et chemins de halage. Le sodium et le potassium de haute pureté adoucissent et traitent l’eau; le calcium et le potassium de qualité alimentaire servent à la transformation; et les grades industriels alimentent saumures de réfrigération, séchage et fluides pétroliers. Chaque application ci-dessous précise le grade, le format et le taux qui conviennent.",
+        "Ce qui change d’une application à l’autre, c’est le grade, la pureté et le format — pas le fournisseur. Un sel de déglaçage ne convient pas à un adoucisseur, et un grade technique n’a pas sa place dans la production alimentaire; adapter le produit à l’usage est donc tout l’enjeu. Chloride.ca fournit chaque grade en vrac, liquide, en bac et ensaché partout au pays, avec certificats d’analyse au besoin, pour qu’un seul compte couvre déglaçage, abat-poussière, traitement des eaux et besoins industriels.",
+        "Chaque page d’application ci-dessous va plus loin — les grades qui conviennent, les formats offerts, les taux d’application typiques et la documentation qu’exigent les usages réglementés — et renvoie aux produits correspondants, de sorte que le chemin de l’application à la commande est court."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Quelles sont les principales utilisations du chlorure ?",
+      "Les quatre plus importantes sont le déglaçage hivernal, l’abat-poussière sur surfaces non pavées, le traitement des eaux et la saumure, et les procédés industriels comme l’accélération du béton, la saumure de réfrigération et le séchage. Chacune emploie un grade et un format différents."
+    ],
+    [
+      "Quel chlorure convient le mieux à l’abat-poussière ?",
+      "Le chlorure de calcium et de magnésium sont les suppresseurs de poussière standards. Ils captent l’humidité de l’air pour lier les routes et terrains de gravier, réduisant la poussière tout au long de la saison sèche."
+    ],
+    [
+      "Un même produit peut-il servir à plusieurs applications ?",
+      "Souvent, oui — le chlorure de calcium, par exemple, sert au déglaçage, à l’abat-poussière et au béton. Nous adaptons le grade, la pureté et le format à chaque application."
+    ]
+  ]
+}

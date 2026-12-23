@@ -1,0 +1,38 @@
+{
+  "heading": "Chloride Supplier in Halifax, Nova Scotia",
+  "intro": "For Halifax, Nova Scotia, Chloride.ca supplies the practical winter mix — everyday salt, a fast grade for priority surfaces — plus dust-control and water-treatment chloride in bulk, liquid, tote and bagged form. Locally, Halifax's coastal freeze-thaw and harbour infrastructure favour responsive delivery and corrosion-aware grades.",
+  "sections": [
+    {
+      "title": "Winter de-icing in Halifax",
+      "body": [
+        "Halifax's winter lows near <strong>-8 °C</strong> sit inside rock salt's effective range for most events, with calcium chloride reserved for the occasional deep freeze and priority surfaces."
+      ]
+    },
+    {
+      "title": "What Halifax operations buy",
+      "body": [
+        "As a mid-size centre of about <strong>440,000,</strong> atlantic weather brings freeze-thaw and coastal humidity, so Halifax programs favour responsive delivery and corrosion-aware product choices. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Halifax and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/products/calcium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment"
+  ],
+  "name": "Halifax",
+  "image": "/images/cities/halifax.webp",
+  "alt": "Chloride supply and winter de-icing in Halifax, Nova Scotia, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Halifax?",
+      "Yes — we deliver bulk, liquid, tote and bagged chloride to Halifax and throughout Nova Scotia, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+    ],
+    [
+      "Which chloride is best for Halifax's winters?",
+      "For Halifax, compare rock salt (sodium chloride) for routine volume work with calcium chloride for colder conditions. Pavement temperature, your spreader and storage determine the right grade and format."
+    ]
+  ]
+}

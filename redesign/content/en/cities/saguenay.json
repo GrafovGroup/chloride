@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Saguenay, Quebec",
+  "intro": "When Saguenay winters bite to -22 °C, ordinary road salt quits — so Chloride.ca keeps local crews supplied with a deep-cold calcium grade that actually melts, alongside bulk salt and bagged product, delivered across Quebec. Locally, Saguenay's −22 °C deep cold puts it firmly in calcium-chloride territory for any reliable winter melt.",
+  "sections": [
+    {
+      "title": "Winter de-icing in Saguenay",
+      "body": [
+        "Saguenay sees winter lows near <strong>-22 °C</strong>, where ordinary road salt stops working entirely. <strong>CaCl₂</strong> — effective to <strong>−32 °C</strong> — is the melt agent that still performs here, with a low-corrosion magnesium grade for sensitive infrastructure."
+      ]
+    },
+    {
+      "title": "What Saguenay operations buy",
+      "body": [
+        "For a community of about <strong>145,000,</strong> northern operations face a long, hard season, so we hold contract volume and priority restock for Saguenay crews who can't afford to run short mid-storm. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Saguenay and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/magnesium-chloride",
+    "/products/rock-salt",
+    "/applications/de-icing",
+    "/applications/industrial",
+    "/cities/montreal",
+    "/cities/quebec-city",
+    "/cities/laval",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke"
+  ],
+  "name": "Saguenay",
+  "image": "/images/cities/saguenay.webp",
+  "alt": "Chloride supply and winter de-icing in Saguenay, Quebec, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Saguenay?",
+      "Yes — we deliver bulk, liquid, tote and bagged chloride to Saguenay and throughout Quebec, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+    ],
+    [
+      "Which chloride is best for Saguenay's winters?",
+      "For Saguenay, we typically recommend CaCl₂ and MgCl₂ — matched to your spreader, storage and the -22 °C local cold. Our team will confirm grade and format for your application."
+    ]
+  ]
+}

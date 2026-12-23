@@ -1,0 +1,49 @@
+{
+  "heading": "Chlorure industriel — saumure, séchage et procédé",
+  "name": "Procédés industriels",
+  "image": "/images/applications/industrial.webp",
+  "alt": "Épandeur de sel chargeant du chlorure, Canada",
+  "sub": "Séchage, saumure et chimie de procédé.",
+  "intro": "La chimie du chlorure traverse discrètement l'industrie canadienne — comme saumure de réfrigération, comme dessiccant qui retire l'eau du gaz et de l'air, dans les procédés pétroliers et métallurgiques, et comme matière première. Chloride.ca fournit du chlorure de calcium, de sodium, de magnésium et de potassium de grade industriel en vrac, liquide et ensaché, adapté à chaque procédé et appuyé d'une documentation complète. Les acheteurs industriels veulent rarement un produit générique — une saumure, un sécheur de gaz et un fluide de forage exigent chacun un grade, une concentration et une pureté précis — nous traitons donc l'approvisionnement industriel d'abord comme un appariement de devis, ensuite comme une logistique.",
+  "sections": [
+    {
+      "title": "Saumure et réfrigération",
+      "body": [
+        "La saumure de chlorure de calcium est un fluide caloporteur de choix en réfrigération industrielle et en entreposage frigorifique, restant liquide bien sous le point de congélation de l'eau pour transporter le froid dans un système. La concentration et la pureté sont déterminantes ici, car elles fixent le point de congélation et protègent l'équipement — nous fournissons le chlorure de calcium pour la préparation de saumure avec certificat d'analyse."
+      ]
+    },
+    {
+      "title": "Dessiccant et séchage",
+      "body": [
+        "Comme le chlorure de calcium est fortement hygroscopique, il sert largement de dessiccant industriel — séchage de l'air comprimé et du gaz, contrôle de l'humidité en entreposage et expédition, et retrait de l'eau des liquides et solides. La même propriété d'absorption qui en fait un déglaçant en fait un agent de séchage efficace et peu coûteux."
+      ]
+    },
+    {
+      "title": "Usage pétrolier, gazier et métallurgique",
+      "body": [
+        "Les sels de chlorure se retrouvent dans toute l'industrie lourde : chlorure de calcium dans les fluides de forage et de complétion et pour l'abat-poussière des chemins, et divers grades dans les procédés métallurgiques et chimiques. Nous fournissons le grade et le format requis, dans les volumes des comptes industriels."
+      ]
+    },
+    {
+      "title": "Approvisionnement et documentation",
+      "body": [
+        "Les acheteurs industriels exigent autant de constance et de paperasse que de produit. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/chlorure-de-potassium"
+  ],
+  "faq": [
+    [
+      "À quoi sert la saumure de chlorure de calcium ?",
+      "La saumure de chlorure de calcium est un fluide caloporteur en réfrigération industrielle — elle reste liquide bien sous 0 °C pour transporter le froid. La concentration et la pureté fixent le point de congélation, d'où l'importance d'un approvisionnement constant; nous fournissons un certificat d'analyse pour le produit de grade saumure."
+    ],
+    [
+      "Fournissez-vous du chlorure industriel pour séchage et procédé ?",
+      "Oui — chlorure de calcium, sodium, magnésium et potassium de grade industriel pour dessiccant, saumure, pétrolier et procédé, en vrac, liquide et ensaché partout au pays avec documentation."
+    ]
+  ]
+}

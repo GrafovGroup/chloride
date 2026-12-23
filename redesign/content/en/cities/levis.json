@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Lévis, Quebec",
+  "intro": "Chloride.ca supplies Lévis and the wider Quebec region with a full winter line — economical salt for volume, a deep-cold grade for the snaps, plus liquid, tote and bagged formats on contract or on demand. Locally, Lévis's south-shore position across from Québec City shares the region's −17 °C cold and long season.",
+  "sections": [
+    {
+      "title": "Winter de-icing in Lévis",
+      "body": [
+        "With winter lows around <strong>-17 °C</strong>, Lévis operations run economical road salt as the base and keep calcium chloride on hand for the cold snaps and bonded ice that plain salt can't touch."
+      ]
+    },
+    {
+      "title": "What Lévis operations buy",
+      "body": [
+        "For a community of about <strong>149,000,</strong> eastern Quebec winters are long and cold; Lévis crews rely on dependable bulk delivery and full product documentation through the season. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Lévis and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/industrial",
+    "/cities/montreal",
+    "/cities/quebec-city",
+    "/cities/laval",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke"
+  ],
+  "name": "Lévis",
+  "image": "/images/cities/levis.webp",
+  "alt": "Chloride supply and winter de-icing in Lévis, Quebec, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Lévis?",
+      "Yes — we deliver bulk, liquid, tote and bagged chloride to Lévis and throughout Quebec, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+    ],
+    [
+      "Which chloride is best for Lévis's winters?",
+      "For Lévis, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -17 °C local cold. Our team will confirm grade and format for your application."
+    ]
+  ]
+}

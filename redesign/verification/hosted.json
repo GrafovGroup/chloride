@@ -1,0 +1,14 @@
+{
+  "passed": {
+    "pages": 178,
+    "redirects": 177,
+    "canonical": 3,
+    "errors": 6,
+    "French entry": 10,
+    "quotes": 1,
+    "assets": 1278,
+    "image queries": 1155
+  },
+  "failed": 0,
+  "details": []
+}

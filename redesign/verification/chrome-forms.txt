@@ -1,0 +1,9 @@
+Pass (1440, False, False, 0)
+Pass (1440, False, True, 8)
+Pass (1440, True, False, 0)
+Pass (1440, True, True, 8)
+Pass (390, False, False, 0)
+Pass (390, False, True, 8)
+Pass (390, True, False, 0)
+Pass (390, True, True, 8)
+chrome 8 journeys, intercepted POSTs 32 real deliveries 0

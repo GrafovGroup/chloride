@@ -1,0 +1,38 @@
+{
+  "heading": "Guides & Resources",
+  "intro": "Practical guidance on choosing, applying and storing chloride products — written for the people who actually order and spread them.",
+  "items": [
+    "/guides/cacl2-vs-mgcl2",
+    "/guides/ice-melt-coverage",
+    "/guides/liquid-vs-flake",
+    "/guides/dust-control-howto",
+    "/guides/water-softener-salt-guide",
+    "/guides/road-salt-vs-calcium",
+    "/guides/storage-handling",
+    "/guides/application-rates"
+  ],
+  "sections": [
+    {
+      "title": "Practical chloride guides",
+      "body": [
+        "These guides answer the questions buyers actually ask before they order — which de-icer works in deep cold, how much product a surface really needs, when to use liquid versus flake, how to apply dust control, what softener salt to buy, and how to store chloride so it stays free-flowing. Each one compares grades, coverage rates and use cases in plain terms, grounded in Canadian winter conditions rather than generic advice.",
+        "Read together, the guides build a working knowledge of the chloride family: how calcium, magnesium, sodium and potassium chloride differ on temperature, speed, corrosion and cost, and how to combine them into a cost-effective program. Each guide links to the matching product pages and to a quote request, so once you know the grade and format you need, supply is a single step away — a delivered quote, shipping across Canada and documentation on request.",
+        "The guidance here is deliberately practical rather than promotional. Coverage rates, application methods and storage advice are what actually decide whether a de-icing or dust-control program runs cleanly and on budget, and getting them right saves far more than it costs. If a question is not answered in a guide, our team will advise on grade, rate and format for your specific surfaces, climate and equipment."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How do these guides help me choose a product?",
+      "Each guide compares grades, coverage rates and use cases — calcium versus magnesium chloride, liquid versus flake, road salt versus calcium, application rates and storage — so you can match the right chloride to your temperature, surface and budget."
+    ],
+    [
+      "Are the application rates Canada-specific?",
+      "Yes. Coverage and application-rate guidance reflects Canadian winter conditions and surfaces. For a site-specific recommendation, send your requirements and we advise on grade and rate."
+    ],
+    [
+      "Where do I go after reading a guide?",
+      "Each guide links to the matching product pages and to a quote request. Once you know the grade and format you need, request a quote for pricing and Canada-wide delivery."
+    ]
+  ]
+}

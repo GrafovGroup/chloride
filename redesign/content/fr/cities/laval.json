@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Laval (Québec)",
+  "intro": "Chloride.ca garde Laval approvisionnée à travers un vrai hiver du Québec : sel en vrac au quotidien, CaCl₂ pour les pointes à -14 °C, tous formats, toute la saison. Localement, les artères insulaires de Laval et ses corridors commerciaux gardent le déglaçage actif au nord de Montréal.",
+  "sections": [
+    {
+      "title": "Garder Laval dégagée",
+      "body": [
+        "L'hiver de Laval se gère — jusqu'au jour où il ne se gère plus. Les creux de <strong>-14 °C</strong> arrivent quelques fois par saison, et les opérations prévoyantes gardent un grade grand-froid à côté de leur réserve de sel."
+      ]
+    },
+    {
+      "title": "La demande locale à Laval",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>438</strong> <strong>000</strong> habitants, le trafic dense et les stationnements commerciaux maintiennent Laval sur un programme complet, du sel en vrac à la saumure de prémouillage, fourni par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke",
+    "/fr/villes/saguenay"
+  ],
+  "name": "Laval",
+  "image": "/images/cities/laval.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Laval, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Laval ?",
+      "Oui. Les livraisons à Laval (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Laval ?",
+      "À Laval, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "heading": "Fournisseur de fondant mélangé au Canada",
+  "name": "Fondant mélangé",
+  "image": "/images/products/ice-melt-blend.webp",
+  "alt": "Mélange de granules de déglaçant bleus et blancs",
+  "slug": "ice-melt-blend",
+  "sub": "CaCl₂ + NaCl",
+  "forms": "Ensaché · Vrac",
+  "tag": "Équilibre vitesse, valeur et couverture.",
+  "use": "Fondant commercial tout usage",
+  "takeaways": [
+    "Un mélange de chlorure de calcium et de sodium efficace jusqu'à environ −25 °C.",
+    "Allie l'économie du sel gemme à la rapidité du chlorure de calcium par grand froid.",
+    "Offert ensaché et en vrac pour propriétés commerciales et entrepreneurs."
+  ],
+  "sections": [
+    {
+      "title": "Aperçu",
+      "body": [
+        "Le fondant mélangé jumelle le chlorure de sodium au chlorure de calcium pour se situer entre les deux sur le prix et la performance. Le sel garde le coût bas; le chlorure de calcium étend la plage d'efficacité et accélère la fonte, si bien qu'un seul produit ensaché couvre une plage de conditions plus large que le sel gemme seul — efficace jusqu'à environ <strong>−25 °C</strong>. Le mélange est formulé pour agir jusqu'à environ <strong>−25 °C</strong> — entre le sel (<strong>−9 °C</strong>) et le <strong>CaCl₂</strong> pur (<strong>−32 °C</strong>) — en sacs de <strong>20 kg</strong>.",
+        "Ce caractère tout usage explique pourquoi le fondant mélangé est le produit ensaché par défaut des propriétés commerciales, des entrepreneurs en déneigement et des équipes d'entretien. Une palette gère stationnements, entrées, escaliers et trottoirs sans avoir à stocker plusieurs produits, et il s'épand proprement à la main ou à l'épandeur.",
+        "Comparé au chlorure de calcium pur, un mélange coûte moins et se manipule plus doucement; comparé au sel gemme seul, il agit par temps plus froid et plus vite sur la glace adhérée. Pour la plupart des sites commerciaux, ce mélange de coût, de plage et de commodité est le compromis pratique.",
+        "Chloride.ca fournit le fondant mélangé en sacs palettisés pour les routes et équipes et en vrac pour les comptes à plus fort volume, livré dans chaque province et territoire avec prix contractuel et réapprovisionnement saisonnier prioritaire. Appelez pour une soumission personnalisée."
+      ]
+    },
+    {
+      "title": "Caractéristiques",
+      "body": [],
+      "points": [
+        "Mélange CaCl₂ + NaCl efficace jusqu'à environ −25 °C",
+        "Tout usage : stationnements, entrées, escaliers et trottoirs",
+        "Moins cher que le calcium pur, plus froid que le sel seul",
+        "Sacs palettisés pour les routes et vrac pour le volume",
+        "Prix contractuel et réapprovisionnement saisonnier prioritaire"
+      ]
+    },
+    {
+      "title": "Spécifications",
+      "body": [],
+      "table": [
+        [
+          "Composition",
+          "Mélange CaCl₂ + NaCl"
+        ],
+        [
+          "Temp. de fonte min.",
+          "−25 °C"
+        ],
+        [
+          "Formes",
+          "Ensaché · Vrac"
+        ],
+        [
+          "Meilleur usage",
+          "Fondant commercial tout usage"
+        ],
+        [
+          "Emballage",
+          "Sac 20 kg · bac · vrac"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/chlorure-de-sodium"
+  ],
+  "faq": [
+    [
+      "Offrez-vous un fondant pour les zones fréquentées par des animaux ou pour les toits ?",
+      "Nous ne garantissons pas qu’un produit soit sans risque pour les animaux ou compatible avec une toiture. Demandez la composition et la FDS du mélange envisagé. Faites valider les usages en toiture par un spécialiste."
+    ],
+    [
+      "De quoi est fait le fondant mélangé ?",
+      "C'est un mélange de chlorure de sodium et de chlorure de calcium — le sel garde le coût bas pendant que le chlorure de calcium étend la plage de température et accélère la fonte, efficace jusqu'à environ −25 °C."
+    ],
+    [
+      "Quand utiliser un mélange plutôt que le sel gemme ou le calcium ?",
+      "Un mélange convient aux sites commerciaux qui veulent un seul produit ensaché tout usage : plus froid et plus rapide que le sel gemme, plus économique et plus facile à manipuler que le calcium pur."
+    ],
+    [
+      "Le fondant mélangé convient-il aux trottoirs et entrées ?",
+      "Oui — il s'épand proprement à la main ou à l'épandeur et gère stationnements, escaliers, entrées et trottoirs à partir d'une palette, d'où sa faveur auprès des entrepreneurs."
+    ],
+    [
+      "Fournissez-vous le fondant mélangé ensaché et en vrac ?",
+      "Oui — sacs palettisés pour équipes et routes et vrac pour les comptes à plus fort volume, livré partout au pays avec prix contractuel et réapprovisionnement prioritaire."
+    ]
+  ]
+}

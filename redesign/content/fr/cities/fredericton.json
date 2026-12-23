@@ -1,0 +1,40 @@
+{
+  "heading": "Fournisseur de chlorure à Fredericton (Nouveau-Brunswick)",
+  "intro": "Pour Fredericton et le Nouveau-Brunswick, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -15 °C — tous les formats, sur contrat ou à la demande. Localement, le froid de la vallée fluviale de Fredericton et ses campus de capitale mènent des comptes hivernaux soignés.",
+  "sections": [
+    {
+      "title": "Comment Fredericton gère la glace",
+      "body": [
+        "Les hivers de Fredericton atteignent <strong>-15 °C</strong>; le mélange pratique : sel en vrac pour le volume, <strong>CaCl₂</strong> réservé aux jours où rien d'autre ne brise l'adhérence."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Fredericton",
+      "body": [
+        "Pour une communauté d'environ <strong>63</strong> <strong>000</strong> habitants, le gel-dégel et l'air salin définissent la saison atlantique, alors les comptes de Fredericton priorisent la livraison rapide et les grades peu corrosifs. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/moncton",
+    "/fr/villes/saint-john"
+  ],
+  "name": "Fredericton",
+  "image": "/images/cities/fredericton.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Fredericton, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Fredericton ?",
+      "Oui. Les livraisons à Fredericton (Nouveau-Brunswick) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Fredericton ?",
+      "À Fredericton, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

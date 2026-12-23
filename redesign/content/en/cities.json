@@ -1,0 +1,150 @@
+{
+  "heading": "Chloride Delivery by City",
+  "intro": "Bulk, liquid and bagged chloride delivered to major cities in every province — de-icing salt, calcium and magnesium chloride, dust control and water treatment, on contract or on demand.",
+  "items": [
+    "/cities/toronto",
+    "/cities/ottawa",
+    "/cities/mississauga",
+    "/cities/brampton",
+    "/cities/hamilton",
+    "/cities/london",
+    "/cities/markham",
+    "/cities/vaughan",
+    "/cities/kitchener",
+    "/cities/windsor",
+    "/cities/oshawa",
+    "/cities/barrie",
+    "/cities/kingston",
+    "/cities/guelph",
+    "/cities/sudbury",
+    "/cities/thunder-bay",
+    "/cities/montreal",
+    "/cities/quebec-city",
+    "/cities/laval",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke",
+    "/cities/saguenay",
+    "/cities/trois-rivieres",
+    "/cities/levis",
+    "/cities/vancouver",
+    "/cities/surrey",
+    "/cities/burnaby",
+    "/cities/victoria",
+    "/cities/richmond",
+    "/cities/kelowna",
+    "/cities/abbotsford",
+    "/cities/nanaimo",
+    "/cities/coquitlam",
+    "/cities/calgary",
+    "/cities/edmonton",
+    "/cities/red-deer",
+    "/cities/lethbridge",
+    "/cities/winnipeg",
+    "/cities/whitehorse",
+    "/cities/saskatoon",
+    "/cities/regina",
+    "/cities/halifax",
+    "/cities/moncton",
+    "/cities/fredericton",
+    "/cities/saint-john",
+    "/cities/st-johns",
+    "/cities/charlottetown"
+  ],
+  "sections": [
+    {
+      "title": "Chloride delivery in every province",
+      "body": [
+        "Chloride.ca delivers bulk, liquid and bagged chloride to major cities in all ten provinces and the territories. Winter demand is heaviest where the cold runs deepest — the Prairie and northern cities that fall below <strong>−20 °C</strong> and rely on calcium chloride — while milder coastal and central markets clear most events with economical rock salt. Summer brings dust-control demand on gravel roads in rural and interior regions. Select your city below to see the products and applications we supply locally.",
+        "Wherever you operate, the supply model is the same: seasonal contract pricing and priority restock for municipalities and snow-and-ice contractors, on-demand orders for smaller accounts, and delivery coordinated to your storage and schedule. Ask about current lead times. Each load ships with a current Safety Data Sheet and certificate of analysis on request. Because pricing reflects product, format, volume and delivery distance, the most accurate number comes from a quick city-specific quote.",
+        "Each city page sets out the local picture — the typical winter low, the products that suit that climate and the applications most in demand — because a chloride program in a deep-cold Prairie city looks different from one on the mild coast. If your city is not listed individually we still deliver there; the cities below are simply the largest markets in each province."
+      ]
+    }
+  ],
+  "regions": {
+    "Ontario": [
+      "/cities/toronto",
+      "/cities/ottawa",
+      "/cities/mississauga",
+      "/cities/brampton",
+      "/cities/hamilton",
+      "/cities/london",
+      "/cities/markham",
+      "/cities/vaughan",
+      "/cities/kitchener",
+      "/cities/windsor",
+      "/cities/oshawa",
+      "/cities/barrie",
+      "/cities/kingston",
+      "/cities/guelph",
+      "/cities/sudbury",
+      "/cities/thunder-bay"
+    ],
+    "Quebec": [
+      "/cities/montreal",
+      "/cities/quebec-city",
+      "/cities/laval",
+      "/cities/gatineau",
+      "/cities/longueuil",
+      "/cities/sherbrooke",
+      "/cities/saguenay",
+      "/cities/trois-rivieres",
+      "/cities/levis"
+    ],
+    "British Columbia": [
+      "/cities/vancouver",
+      "/cities/surrey",
+      "/cities/burnaby",
+      "/cities/victoria",
+      "/cities/richmond",
+      "/cities/kelowna",
+      "/cities/abbotsford",
+      "/cities/nanaimo",
+      "/cities/coquitlam"
+    ],
+    "Alberta": [
+      "/cities/calgary",
+      "/cities/edmonton",
+      "/cities/red-deer",
+      "/cities/lethbridge"
+    ],
+    "Manitoba": [
+      "/cities/winnipeg"
+    ],
+    "Yukon": [
+      "/cities/whitehorse"
+    ],
+    "Saskatchewan": [
+      "/cities/saskatoon",
+      "/cities/regina"
+    ],
+    "Nova Scotia": [
+      "/cities/halifax"
+    ],
+    "New Brunswick": [
+      "/cities/moncton",
+      "/cities/fredericton",
+      "/cities/saint-john"
+    ],
+    "Newfoundland and Labrador": [
+      "/cities/st-johns"
+    ],
+    "Prince Edward Island": [
+      "/cities/charlottetown"
+    ]
+  },
+  "faq": [
+    [
+      "Do you deliver chloride to my city?",
+      "We deliver to major cities in every province and to the territories. Bulk, liquid and bagged chloride is shipped on contract or on demand — select your city to see the products and applications we supply locally."
+    ],
+    [
+      "How fast can you deliver?",
+      "Delivery is scheduled to your site or depot based on product, volume and location. Seasonal contracts lock in supply ahead of the winter de-icing season."
+    ],
+    [
+      "Is pricing the same in every city?",
+      "Pricing is by quote and reflects product, format, volume and delivery distance, so it varies by location. Submit your requirements for an accurate city-specific quote."
+    ]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "heading": "Industries desservies",
+  "intro": "Partout au pays, les acheteurs comptent sur Chloride.ca pour des volumes fiables, le bon grade et la livraison dans chaque province et territoire.",
+  "items": [
+    "/fr/industries/municipalites",
+    "/fr/industries/entrepreneurs-deneigement",
+    "/fr/industries/construction-routiere",
+    "/fr/industries/usines-traitement-eaux",
+    "/fr/industries/petrole-gaz",
+    "/fr/industries/agriculture-alimentation"
+  ],
+  "sections": [
+    {
+      "title": "Approvisionnement en chlorure pour chaque secteur",
+      "body": [
+        "Des cours de travaux publics aux baux pétroliers, les opérations qui dépendent du chlorure ont chacune leurs grades, formats et réalités de livraison. Municipalités et entrepreneurs en déneigement ont besoin d’un approvisionnement hivernal fiable; constructeurs routiers et exploitations de granulats ont besoin d’abat-poussière et de stabilisation; les usines de traitement des eaux ont besoin de sel adoucisseur de haute pureté; le secteur pétrolier et gazier a besoin de grades de saumure et de contrôle des argiles; et l’agriculture et l’alimentaire couvrent le sel pour bétail, le chlorure alimentaire et l’abat-poussière. Chaque page sectorielle ci-dessous précise ce que le secteur achète.",
+        "Ce que partage chaque secteur, c’est un besoin d’approvisionnement constant, du bon grade et d’une documentation qui résiste à l’approvisionnement et à l’audit. Chloride.ca offre des prix contractuels saisonniers et par volume avec réapprovisionnement prioritaire, expédie en vrac, en bac et ensaché dans chaque province et territoire, et fournit FDS et certificat d’analyse au besoin. Un seul compte peut couvrir les besoins d’hiver, d’été et de procédé d’une opération sur toute l’année.",
+        "Parce que nous sommes en amont, comme fournisseur plutôt que comme entrepreneur de service, nous ne concurrençons pas les opérateurs, usines et transformateurs que nous desservons — nous les approvisionnons. L’accent est mis sur l’acheminement du bon chlorure à votre site, dans le volume et le format voulus, avec la documentation qu’exige votre secteur.",
+        "Si vous hésitez sur les produits qui conviennent à votre opération, le plus rapide est une courte conversation : décrivez vos sites, votre climat et ce que vous dégagez ou traitez, et notre équipe recommandera les grades, les formats et un calendrier d’approvisionnement. La plupart des comptes débutent par une soumission personnalisée et évoluent vers un contrat saisonnier."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Quelles industries Chloride.ca dessert-il ?",
+      "Nous desservons les municipalités, les entrepreneurs en déneigement, la construction routière, les usines de traitement des eaux, le secteur pétrolier et gazier, ainsi que l’agriculture et la transformation alimentaire — chacun avec le grade et le format requis."
+    ],
+    [
+      "Gérez-vous les volumes municipaux et contractuels ?",
+      "Oui. La fourniture en vrac et par contrat saisonnier est au cœur de nos activités pour les municipalités et les entrepreneurs, avec livraison coordonnée aux dépôts et sites partout au Canada."
+    ],
+    [
+      "Fournissez-vous des grades alimentaires et de traitement des eaux ?",
+      "Oui. Nous fournissons du chlorure certifié de grade alimentaire et de traitement des eaux avec fiches de données de sécurité et certificats d’analyse sur demande."
+    ]
+  ]
+}

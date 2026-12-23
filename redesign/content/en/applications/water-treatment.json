@@ -1,0 +1,48 @@
+{
+  "heading": "Water Treatment & Softener Salt Supplier",
+  "name": "Water Treatment",
+  "image": "/images/applications/water-treatment.webp",
+  "alt": "Sodium chloride for water treatment and softening, Canada",
+  "sub": "Softening, regeneration and process water.",
+  "intro": "From municipal water plants to commercial softeners, chloride salts keep treated water clean, soft and within spec. Chloride.ca supplies high-purity sodium chloride and potassium chloride for water softening, brine regeneration and process water — in bulk, tote and bagged formats, with certificates of analysis for facilities that have to document what goes into the water. Hardness, flow and discharge rules differ from one site to the next, so the salt you choose — a high-purity sodium chloride for most softeners, or potassium chloride where sodium has to be kept out of the water or the wastewater — should follow the system and the regulations, not just the lowest price per bag.",
+  "sections": [
+    {
+      "title": "Softening and resin regeneration",
+      "body": [
+        "Water softeners work by passing hard water through a resin that swaps calcium and magnesium for sodium; that resin is recharged with a strong sodium chloride brine. Clean, high-purity softener salt regenerates the resin efficiently and leaves little residue to foul the brine tank — which is why evaporated and pellet grades are preferred for high-use commercial and municipal systems over cheaper, less pure salt."
+      ]
+    },
+    {
+      "title": "The potassium chloride option",
+      "body": [
+        "Where sodium in the softened water or the discharge is a concern — for sodium-restricted use, sensitive landscaping, or local effluent limits — potassium chloride substitutes directly for sodium chloride softener salt. It costs more per tonne and the system may use slightly more of it, but it adds no sodium to the treated water at all."
+      ]
+    },
+    {
+      "title": "Process and municipal water",
+      "body": [
+        "Beyond softening, chloride salts are used in brine systems, pH and mineral balancing, and a range of process-water applications. Municipal and industrial facilities need consistent purity and reliable supply, both of which we back with documentation and contract volume delivery nationwide."
+      ]
+    },
+    {
+      "title": "Bagged, bulk and scheduled supply",
+      "body": [
+        "Water-treatment and softener salt is bought very differently depending on the site. A single commercial softener might take bagged pellet by the pallet, while a municipal plant or a property with many softeners orders bulk <strong>NaCl</strong> on a standing schedule. We supply both — bagged and palletized grades for hand-loaded brine tanks, and bulk sodium and <strong>KCl</strong> for high-throughput systems — with resupply timed to your regeneration cycle so a softener never sits in bypass waiting on salt, and a certificate of analysis wherever the treated water has to be documented."
+      ]
+    }
+  ],
+  "related": [
+    "/products/sodium-chloride",
+    "/products/potassium-chloride"
+  ],
+  "faq": [
+    [
+      "What salt is used in water softeners?",
+      "Most softeners use high-purity NaCl — solar, evaporated or pellet grade. KCl is the low-sodium alternative where sodium intake or discharge matters. We supply both in bagged and bulk quantities with a certificate of analysis where purity is documented."
+    ],
+    [
+      "Can you supply water-treatment grade chloride with documentation?",
+      "Yes — NaCl and KCl for water treatment ship nationwide with current Safety Data Sheets and certificates of analysis, suited to municipal plants and commercial facilities."
+    ]
+  ]
+}

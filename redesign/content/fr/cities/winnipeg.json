@@ -1,0 +1,38 @@
+{
+  "heading": "Fournisseur de chlorure à Winnipeg (Manitoba)",
+  "intro": "Le grand froid définit l'hiver ici; Chloride.ca bâtit l'approvisionnement de Winnipeg autour des grades CaCl₂ rapides pour les jours à -23 °C, avec sel économique et formats ensachés au Manitoba. Localement, le grand froid de −23 °C de Winnipeg et la route Perimeter rendent le chlorure de calcium indispensable.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Winnipeg",
+      "body": [
+        "Le grand froid est la contrainte déterminante : Winnipeg atteint régulièrement <strong>-23 °C</strong>, et le programme hivernal repose sur le grade le plus rapide plutôt que sur le volume, avec du <strong>MgCl₂</strong> là où la corrosion préoccupe."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Winnipeg",
+      "body": [
+        "Grand centre d'environ <strong>0.7 million</strong> d'habitants, dans les Prairies, les mêmes comptes qui achètent le chlorure d'hiver reviennent pour l'abat-poussière d'été, d'où un approvisionnement à l'année pour Manitoba. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/sel-gemme",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere"
+  ],
+  "name": "Winnipeg",
+  "image": "/images/cities/winnipeg.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Winnipeg, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Winnipeg ?",
+      "Oui. Les livraisons à Winnipeg (Manitoba) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Winnipeg ?",
+      "À Winnipeg, les options à comparer sont les chlorures de calcium et de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Nanaimo (Colombie-Britannique)",
+  "intro": "Pour Nanaimo, le chlorure d'hiver est un à-côté et le chlorure de procédé est l'affaire à l'année — Chloride.ca fournit les deux au Colombie-Britannique. Localement, les hivers insulaires doux de Nanaimo gardent le déglaçage léger, l'humidité marine influençant l'entreposage.",
+  "sections": [
+    {
+      "title": "La chimie hivernale de Nanaimo",
+      "body": [
+        "À Nanaimo, le déglaçage est une assurance, pas une routine : quelques palettes de produit ensaché et un grade peu corrosif pour les rares matins de gel."
+      ]
+    },
+    {
+      "title": "Ce qui bouge à Nanaimo",
+      "body": [
+        "Pour une communauté d'environ <strong>99</strong> <strong>000</strong> habitants, sur la côte, les grades peu corrosifs protègent les infrastructures près de l'eau salée, et l'humidité constante fait de l'entreposage un vrai enjeu. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/melange-deglacant",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/vancouver",
+    "/fr/villes/surrey",
+    "/fr/villes/burnaby",
+    "/fr/villes/victoria",
+    "/fr/villes/richmond",
+    "/fr/villes/kelowna"
+  ],
+  "name": "Nanaimo",
+  "image": "/images/cities/nanaimo.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Nanaimo, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Nanaimo ?",
+      "Oui. Les livraisons à Nanaimo (Colombie-Britannique) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Nanaimo ?",
+      "À Nanaimo, les options à comparer sont le sel gemme et le chlorure de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

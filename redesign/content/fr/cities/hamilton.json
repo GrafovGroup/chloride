@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Hamilton (Ontario)",
+  "intro": "Chloride.ca garde Hamilton (Ontario) approvisionnée d'une gamme pratique — sel courant, chlorure de calcium pour les lots prioritaires — avec grades d'abat-poussière et de traitement des eaux. Localement, les pentes de l'escarpement et le port industriel façonnent le mélange routier et industriel de Hamilton.",
+  "sections": [
+    {
+      "title": "Comment Hamilton gère la glace",
+      "body": [
+        "La plupart des épisodes de glace se situent au-dessus de <strong>-9 °C</strong>, dans la plage du sel courant; le grade rapide est l'ajout ciblé pour les rares gels intenses."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Hamilton",
+      "body": [
+        "Grand centre d'environ <strong>0.6 million</strong> d'habitants, le trafic dense et les stationnements commerciaux maintiennent Hamilton sur un programme complet, du sel en vrac à la saumure de prémouillage, fourni par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/london",
+    "/fr/villes/markham"
+  ],
+  "name": "Hamilton",
+  "image": "/images/cities/hamilton.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Hamilton, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Hamilton ?",
+      "Oui. Les livraisons à Hamilton (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Hamilton ?",
+      "À Hamilton, les options à comparer sont le sel gemme (NaCl) pour les volumes importants et le chlorure de calcium pour les périodes plus froides. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

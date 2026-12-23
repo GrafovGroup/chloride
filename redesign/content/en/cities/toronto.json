@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Toronto, Ontario",
+  "intro": "Chloride.ca keeps Toronto, Ontario stocked with a practical range — workhorse road salt, calcium chloride for priority lots — alongside dust-control and water-treatment grades in every format. Locally, the Gardiner, the 400-series highways and thousands of commercial lots keep Toronto's de-icing demand among the largest in the country.",
+  "sections": [
+    {
+      "title": "How Toronto handles ice",
+      "body": [
+        "Most ice events here fall within plain salt's working range above <strong>-10 °C</strong>, so the fast-acting grade is a targeted add-on for rare hard freezes and high-priority lots."
+      ]
+    },
+    {
+      "title": "Supply patterns in Toronto",
+      "body": [
+        "As a major centre of roughly <strong>2.9 million</strong> people, dense traffic and commercial lots keep Toronto on a full maintenance schedule, from bulk salt to pre-wetting brine, supplied on seasonal contract. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Toronto and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/products/calcium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/ottawa",
+    "/cities/mississauga",
+    "/cities/brampton",
+    "/cities/hamilton",
+    "/cities/london",
+    "/cities/markham"
+  ],
+  "name": "Toronto",
+  "image": "/images/cities/toronto.webp",
+  "alt": "Chloride supply and winter de-icing in Toronto, Ontario, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Toronto?",
+      "We do. Toronto and the rest of Ontario are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Toronto's winters?",
+      "For Toronto, compare rock salt (sodium chloride) for routine volume work with calcium chloride for colder conditions. Pavement temperature, your spreader and storage determine the right grade and format."
+    ]
+  ]
+}

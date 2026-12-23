@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Gatineau (Québec)",
+  "intro": "Chloride.ca approvisionne Gatineau et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les hivers de −16 °C de Gatineau et ses stationnements de campus fédéraux partagent le froid de la région d'Ottawa.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Gatineau",
+      "body": [
+        "Avec des creux autour de <strong>-16 °C</strong>, les opérations de Gatineau utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Gatineau",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>291</strong> <strong>000</strong> habitants, la demande dans l'ouest de Québec couvre le déglaçage hivernal et l'abat-poussière estival, et nous adaptons grade et format à chaque opération de Gatineau. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke",
+    "/fr/villes/saguenay"
+  ],
+  "name": "Gatineau",
+  "image": "/images/cities/gatineau.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Gatineau, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Gatineau ?",
+      "Oui. Les livraisons à Gatineau (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Gatineau ?",
+      "À Gatineau, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

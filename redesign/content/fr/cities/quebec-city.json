@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Québec (Québec)",
+  "intro": "Pour Québec et le Québec, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -17 °C — tous les formats, sur contrat ou à la demande. Localement, les creux de −17 °C de Québec et ses rues en pente exigent un chlorure de calcium à action rapide.",
+  "sections": [
+    {
+      "title": "Comment Québec gère la glace",
+      "body": [
+        "Les hivers de Québec atteignent <strong>-17 °C</strong>; le mélange pratique : sel en vrac pour le volume, <strong>CaCl₂</strong> réservé aux jours où rien d'autre ne brise l'adhérence."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Québec",
+      "body": [
+        "Grand centre d'environ <strong>0.5 million</strong> d'habitants, de longs hivers froids font que Québec privilégie une livraison en vrac fiable et une documentation complète plutôt que l'achat ponctuel. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/montreal",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke",
+    "/fr/villes/saguenay"
+  ],
+  "name": "Québec",
+  "image": "/images/cities/quebec-city.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Québec, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Québec ?",
+      "Oui. Les livraisons à Québec (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Québec ?",
+      "À Québec, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

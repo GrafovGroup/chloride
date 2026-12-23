@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Mississauga (Ontario)",
+  "intro": "Chloride.ca sert Mississauga avec le mélange qu'un hiver modéré du Ontario exige — sel en volume, CaCl₂ ciblé — plus le chlorure industriel et de traitement des eaux à l'année. Localement, les cours logistiques près de Pearson et la QEW génèrent un fort déglaçage de stationnements et d'entrepôts.",
+  "sections": [
+    {
+      "title": "Garder Mississauga dégagée",
+      "body": [
+        "À <strong>-10 °C</strong> de creux typique, Mississauga a rarement besoin de la grosse chimie — le sel porte la saison, un stock modeste de chlorure de calcium couvre les exceptions."
+      ]
+    },
+    {
+      "title": "La demande locale à Mississauga",
+      "body": [
+        "Grand centre d'environ <strong>0.7 million</strong> d'habitants, le trafic dense et les stationnements commerciaux maintiennent Mississauga sur un programme complet, du sel en vrac à la saumure de prémouillage, fourni par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london",
+    "/fr/villes/markham"
+  ],
+  "name": "Mississauga",
+  "image": "/images/cities/mississauga.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Mississauga, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Mississauga ?",
+      "Oui. Les livraisons à Mississauga (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Mississauga ?",
+      "À Mississauga, les options à comparer sont le sel gemme (NaCl) pour les volumes importants et le chlorure de calcium pour les périodes plus froides. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

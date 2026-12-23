@@ -1,0 +1,150 @@
+{
+  "heading": "Livraison de chlorure par ville",
+  "intro": "Chlorure en vrac, liquide et ensaché livré dans les grandes villes de chaque province — sel de déglaçage, chlorure de calcium et de magnésium, abat-poussière et traitement des eaux.",
+  "items": [
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london",
+    "/fr/villes/markham",
+    "/fr/villes/vaughan",
+    "/fr/villes/kitchener",
+    "/fr/villes/windsor",
+    "/fr/villes/oshawa",
+    "/fr/villes/barrie",
+    "/fr/villes/kingston",
+    "/fr/villes/guelph",
+    "/fr/villes/sudbury",
+    "/fr/villes/thunder-bay",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke",
+    "/fr/villes/saguenay",
+    "/fr/villes/trois-rivieres",
+    "/fr/villes/levis",
+    "/fr/villes/vancouver",
+    "/fr/villes/surrey",
+    "/fr/villes/burnaby",
+    "/fr/villes/victoria",
+    "/fr/villes/richmond",
+    "/fr/villes/kelowna",
+    "/fr/villes/abbotsford",
+    "/fr/villes/nanaimo",
+    "/fr/villes/coquitlam",
+    "/fr/villes/calgary",
+    "/fr/villes/edmonton",
+    "/fr/villes/red-deer",
+    "/fr/villes/lethbridge",
+    "/fr/villes/winnipeg",
+    "/fr/villes/whitehorse",
+    "/fr/villes/saskatoon",
+    "/fr/villes/regina",
+    "/fr/villes/halifax",
+    "/fr/villes/moncton",
+    "/fr/villes/fredericton",
+    "/fr/villes/saint-john",
+    "/fr/villes/st-johns",
+    "/fr/villes/charlottetown"
+  ],
+  "sections": [
+    {
+      "title": "Livraison de chlorure dans chaque province",
+      "body": [
+        "Chloride.ca livre du chlorure en vrac, liquide et ensaché dans les grandes villes des dix provinces et des territoires. La demande hivernale est la plus forte là où le froid est le plus intense — les villes des Prairies et du Nord qui descendent sous <strong>−20 °C</strong> et comptent sur le chlorure de calcium — tandis que les marchés côtiers et centraux plus doux dégagent la plupart des épisodes avec du sel gemme économique. L’été amène la demande d’abat-poussière sur les routes de gravier. Choisissez votre ville ci-dessous pour voir les produits et applications offerts localement.",
+        "Où que vous opériez, le modèle d’approvisionnement est le même : prix contractuel saisonnier et réapprovisionnement prioritaire pour municipalités et entrepreneurs, commandes à la demande pour les plus petits comptes, et livraison coordonnée à votre entreposage et votre horaire. Demandez la FDS et le certificat d’analyse pour le grade choisi. Comme le prix reflète produit, format, volume et distance, le chiffre le plus précis vient d’une soumission par ville.",
+        "Chaque page de ville présente le portrait local — le creux hivernal typique, les produits adaptés à ce climat et les applications les plus demandées — car un programme de chlorure dans une ville des Prairies diffère de celui d’une côte douce. Si votre ville n’est pas listée, nous y livrons quand même; ce sont simplement les plus grands marchés de chaque province."
+      ]
+    }
+  ],
+  "regions": {
+    "Ontario": [
+      "/fr/villes/toronto",
+      "/fr/villes/ottawa",
+      "/fr/villes/mississauga",
+      "/fr/villes/brampton",
+      "/fr/villes/hamilton",
+      "/fr/villes/london",
+      "/fr/villes/markham",
+      "/fr/villes/vaughan",
+      "/fr/villes/kitchener",
+      "/fr/villes/windsor",
+      "/fr/villes/oshawa",
+      "/fr/villes/barrie",
+      "/fr/villes/kingston",
+      "/fr/villes/guelph",
+      "/fr/villes/sudbury",
+      "/fr/villes/thunder-bay"
+    ],
+    "Québec": [
+      "/fr/villes/montreal",
+      "/fr/villes/quebec-city",
+      "/fr/villes/laval",
+      "/fr/villes/gatineau",
+      "/fr/villes/longueuil",
+      "/fr/villes/sherbrooke",
+      "/fr/villes/saguenay",
+      "/fr/villes/trois-rivieres",
+      "/fr/villes/levis"
+    ],
+    "Colombie-Britannique": [
+      "/fr/villes/vancouver",
+      "/fr/villes/surrey",
+      "/fr/villes/burnaby",
+      "/fr/villes/victoria",
+      "/fr/villes/richmond",
+      "/fr/villes/kelowna",
+      "/fr/villes/abbotsford",
+      "/fr/villes/nanaimo",
+      "/fr/villes/coquitlam"
+    ],
+    "Alberta": [
+      "/fr/villes/calgary",
+      "/fr/villes/edmonton",
+      "/fr/villes/red-deer",
+      "/fr/villes/lethbridge"
+    ],
+    "Manitoba": [
+      "/fr/villes/winnipeg"
+    ],
+    "Yukon": [
+      "/fr/villes/whitehorse"
+    ],
+    "Saskatchewan": [
+      "/fr/villes/saskatoon",
+      "/fr/villes/regina"
+    ],
+    "Nouvelle-Écosse": [
+      "/fr/villes/halifax"
+    ],
+    "Nouveau-Brunswick": [
+      "/fr/villes/moncton",
+      "/fr/villes/fredericton",
+      "/fr/villes/saint-john"
+    ],
+    "Terre-Neuve-et-Labrador": [
+      "/fr/villes/st-johns"
+    ],
+    "Île-du-Prince-Édouard": [
+      "/fr/villes/charlottetown"
+    ]
+  },
+  "faq": [
+    [
+      "Livrez-vous du chlorure dans ma ville ?",
+      "Nous livrons dans les grandes villes de chaque province et dans les territoires. Le chlorure en vrac, liquide et ensaché est expédié sur contrat ou à la demande — choisissez votre ville pour voir les produits et applications offerts localement."
+    ],
+    [
+      "Quelle est la rapidité de livraison ?",
+      "La livraison est planifiée à votre site ou dépôt selon le produit, le volume et l’emplacement. Les contrats saisonniers garantissent l’approvisionnement avant la saison de déglaçage."
+    ],
+    [
+      "Le prix est-il le même dans chaque ville ?",
+      "Le prix est sur soumission et reflète le produit, le format, le volume et la distance de livraison; il varie donc selon l’emplacement. Envoyez vos besoins pour une soumission précise par ville."
+    ]
+  ]
+}

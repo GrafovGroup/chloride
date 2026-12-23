@@ -1,0 +1,48 @@
+{
+  "heading": "How to Apply Dust Control",
+  "name": "How to Apply Dust Control",
+  "image": "/images/guides/dust-control-howto.webp",
+  "alt": "Applying magnesium chloride for dust control, Canada",
+  "sub": "Rates, timing and method for gravel-road chloride treatment.",
+  "intro": "Calcium and magnesium chloride control dust on gravel roads by doing something water cannot: they pull moisture from the air and hold it in the road surface, keeping the fine particles bound together instead of blowing away. Done right, one well-timed treatment can hold a road through most of the dry season. Done wrong — too late, too dry, or on an ungraded surface — it washes away its value. Calcium and magnesium chloride are the two grades used for this, and both work by holding moisture in the road surface rather than evaporating like water; the steps below cover preparation, timing, rate and upkeep so a single treatment carries a gravel road through the dry months.",
+  "sections": [
+    {
+      "title": "Prep and timing",
+      "body": [
+        "Timing is everything with dust control. Grade and lightly compact the road first, then apply when the surface is damp but not saturated — typically late spring, before the season's fines have been lost to traffic and wind. Applying to a dry, dusty, ungraded road wastes product, because there is nothing left for the chloride to bind. The goal is to lock in the surface while the fines are still there."
+      ]
+    },
+    {
+      "title": "Application rate and method",
+      "body": [
+        "Liquid calcium or magnesium chloride is applied at roughly <strong>1</strong>–<strong>2</strong> L/m² over a season; flake at about <strong>0.5</strong>–<strong>1 kg</strong>/m² worked into the damp surface. Apply evenly with a calibrated distributor or spreader rather than in heavy bands, and let it penetrate before reopening the road to full traffic. An even, moderate application outperforms a heavy one that pools and runs off."
+      ]
+    },
+    {
+      "title": "Reapplication and maintenance",
+      "body": [
+        "A heavy wet-dry cycle, washboarding or intense traffic may call for a lighter mid-season touch-up rather than a full re-treatment — it is cheaper to top up a road that is still holding than to rebuild one that has dried out and ravelled. Light grading between treatments helps the chloride keep working."
+      ]
+    },
+    {
+      "title": "Why it pays off",
+      "body": [
+        "Beyond the obvious dust reduction, a chloride-treated gravel road sheds less material, needs less frequent grading and stays more comfortable and safer to drive. For rural municipalities and contractors that maintain kilometres of gravel, the season-long savings in grading and lost aggregate usually outweigh the product cost. Chloride.ca supplies dust-control calcium and magnesium chloride in bulk liquid and flake across Canada."
+      ]
+    },
+    {
+      "title": "Common mistakes to avoid",
+      "body": [
+        "Most dust-control disappointments trace back to a handful of avoidable errors. Applying to a dry, ungraded road wastes product because there are no fines left to bind; applying too late in the season means the road has already lost its surface material to traffic and wind. Over-applying liquid so it pools and runs off does nothing but cost money, while under-applying leaves bare patches that ravel first. Skipping the light mid-season touch-up on a heavy-traffic road lets a treatment that was holding fine deteriorate into a full re-treatment. Get the timing, grading and rate right and a single chloride application does the work of repeated grading, and the road stays safer and more comfortable to drive between treatments."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/magnesium-chloride",
+    "/guides/cacl2-vs-mgcl2",
+    "/guides/ice-melt-coverage",
+    "/guides/liquid-vs-flake",
+    "/guides/water-softener-salt-guide"
+  ]
+}

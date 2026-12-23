@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Vancouver, British Columbia",
+  "intro": "Even with a mild Vancouver winter, the icy mornings come — Chloride.ca supplies event-scale ice melt and low-corrosion grades, plus water-treatment and industrial chloride year-round across British Columbia. Locally, Vancouver's mild, wet winters mean de-icing is occasional and event-driven, with low-corrosion grades favoured near the harbour.",
+  "sections": [
+    {
+      "title": "How Vancouver handles ice",
+      "body": [
+        "Winters here seldom pass <strong>1 °C</strong>, making de-icing an event-driven purchase — salt for the cold mornings, <strong>MgCl₂</strong> where corrosion matters."
+      ]
+    },
+    {
+      "title": "Supply patterns in Vancouver",
+      "body": [
+        "As a major centre of roughly <strong>0.7 million</strong> people, coastal humidity and saltwater exposure push Vancouver buyers toward low-corrosion grades and careful storage to keep product free-flowing. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Vancouver and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/rock-salt",
+    "/products/magnesium-chloride",
+    "/products/ice-melt-blend",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/surrey",
+    "/cities/burnaby",
+    "/cities/victoria",
+    "/cities/richmond",
+    "/cities/kelowna",
+    "/cities/abbotsford"
+  ],
+  "name": "Vancouver",
+  "image": "/images/cities/vancouver.webp",
+  "alt": "Chloride supply and winter de-icing in Vancouver, British Columbia, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Vancouver?",
+      "We do. Vancouver and the rest of British Columbia are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Vancouver's winters?",
+      "In Vancouver, rock salt and MgCl₂ usually fit best given the 1 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

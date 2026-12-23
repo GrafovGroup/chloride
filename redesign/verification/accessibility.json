@@ -1,0 +1,163 @@
+{
+  "version": "axe-core 4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "checks": [
+    {
+      "width": 1440,
+      "path": "/",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/fr",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/products",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/products/calcium-chloride",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/fr/demander-une-soumission",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/contact",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/cities",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/fr/villes/quebec-city",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/fr/zones-desservies",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/guides",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/guides/storage-handling",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/faq",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/privacy",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/industries/municipalities",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "path": "/applications/industrial",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/fr",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/products",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/products/calcium-chloride",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/fr/demander-une-soumission",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/contact",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/cities",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/fr/villes/quebec-city",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/fr/zones-desservies",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/guides",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/guides/storage-handling",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/faq",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/privacy",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/industries/municipalities",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "path": "/applications/industrial",
+      "violations": 0
+    }
+  ]
+}

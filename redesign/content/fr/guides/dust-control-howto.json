@@ -1,0 +1,48 @@
+{
+  "heading": "Comment appliquer l'abat-poussière",
+  "name": "Comment appliquer l'abat-poussière",
+  "image": "/images/guides/dust-control-howto.webp",
+  "alt": "Application de chlorure de magnésium pour l’abat-poussière, Canada",
+  "sub": "Taux, moment et méthode pour le traitement des routes de gravier.",
+  "intro": "Le chlorure de calcium et de magnésium maîtrise la poussière des routes de gravier en faisant ce que l'eau ne peut pas : il capte l'humidité de l'air et la retient dans la surface, gardant les fines liées au lieu de s'envoler. Bien fait, un seul traitement bien synchronisé peut tenir une route une bonne partie de la saison sèche. Mal fait — trop tard, trop sec ou sur une surface non nivelée — il perd sa valeur au premier lessivage. Le chlorure de calcium et de magnésium sont les deux grades utilisés, et tous deux agissent en retenant l'humidité dans la surface plutôt qu'en s'évaporant comme l'eau; les étapes ci-dessous couvrent préparation, moment, taux et entretien pour qu'un seul traitement porte une route de gravier durant les mois secs.",
+  "sections": [
+    {
+      "title": "Préparation et moment",
+      "body": [
+        "Le moment fait tout en abat-poussière. Nivelez et compactez légèrement la route, puis appliquez quand la surface est humide sans être saturée — généralement à la fin du printemps, avant que les fines de la saison ne soient perdues au trafic et au vent. Appliquer sur une route sèche, poussiéreuse et non nivelée gaspille le produit, car il ne reste rien à lier. L'objectif est de verrouiller la surface tant que les fines sont encore là."
+      ]
+    },
+    {
+      "title": "Taux et méthode d'application",
+      "body": [
+        "Le chlorure de calcium ou de magnésium liquide s'applique à environ <strong>1</strong>–<strong>2</strong> L/m² par saison; les flocons à environ <strong>0,5</strong>–<strong>1 kg</strong>/m² incorporés à la surface humide. Appliquez uniformément avec un distributeur calibré plutôt qu'en bandes épaisses, et laissez pénétrer avant de rouvrir la route au plein trafic. Une application uniforme et modérée surpasse une application lourde qui s'accumule et ruisselle."
+      ]
+    },
+    {
+      "title": "Réapplication et entretien",
+      "body": [
+        "Un fort cycle humide-sec, de la tôle ondulée ou un trafic intense peut exiger une retouche légère en mi-saison plutôt qu'un traitement complet — il est moins coûteux de compléter une route qui tient encore que d'en refaire une qui a séché et s'est délitée. Un nivellement léger entre les traitements aide le chlorure à continuer d'agir."
+      ]
+    },
+    {
+      "title": "Pourquoi c'est rentable",
+      "body": [
+        "Au-delà de la réduction de poussière, une route de gravier traitée au chlorure perd moins de matériau, exige un nivellement moins fréquent et reste plus confortable et sécuritaire. Pour les municipalités rurales et entrepreneurs qui entretiennent des kilomètres de gravier, les économies de nivellement et d'agrégat sur la saison dépassent généralement le coût du produit. Chloride.ca fournit le chlorure de calcium et de magnésium d'abat-poussière en vrac liquide et en flocons partout au Canada."
+      ]
+    },
+    {
+      "title": "Erreurs courantes à éviter",
+      "body": [
+        "La plupart des déceptions en abat-poussière découlent de quelques erreurs évitables. Appliquer sur une route sèche et non nivelée gaspille le produit faute de fines à lier; appliquer trop tard en saison signifie que la route a déjà perdu son matériau de surface au trafic et au vent. Surdoser le liquide au point qu'il s'accumule et ruisselle ne fait que coûter de l'argent, tandis que sous-doser laisse des plaques nues qui se délitent en premier. Sauter la retouche légère de mi-saison sur une route à fort trafic laisse un traitement qui tenait bien se dégrader en traitement complet. Avec le bon moment, le bon nivellement et le bon taux, une seule application de chlorure remplace des nivellements répétés."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/guides/cacl2-vs-mgcl2",
+    "/fr/guides/couverture-deglacant",
+    "/fr/guides/liquide-vs-flocons",
+    "/fr/guides/guide-sel-adoucisseur"
+  ]
+}

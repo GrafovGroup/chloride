@@ -1,0 +1,40 @@
+{
+  "heading": "Fournisseur de chlorure à Moncton (Nouveau-Brunswick)",
+  "intro": "Les opérations de Moncton obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Nouveau-Brunswick. Localement, les hivers de −14 °C de Moncton et sa logistique de ville-carrefour ancrent un programme maritime fiable.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Moncton",
+      "body": [
+        "Jusqu'à <strong>-14 °C</strong>, les équipes étirent les grades économiques sur la plupart des épisodes et ne sortent le déglaçant rapide que pour les périodes les plus froides."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Moncton",
+      "body": [
+        "Pour une communauté d'environ <strong>79</strong> <strong>000</strong> habitants, avec un gel-dégel constant sur la côte, les programmes de Moncton reposent sur le réapprovisionnement réactif et un chlorure soucieux de la corrosion. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/fredericton",
+    "/fr/villes/saint-john"
+  ],
+  "name": "Moncton",
+  "image": "/images/cities/moncton.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Moncton, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Moncton ?",
+      "Oui. Les livraisons à Moncton (Nouveau-Brunswick) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Moncton ?",
+      "À Moncton, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

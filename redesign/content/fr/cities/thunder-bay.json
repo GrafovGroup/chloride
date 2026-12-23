@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Thunder Bay (Ontario)",
+  "intro": "Le froid de Thunder Bay atteint -20 °C, bien au-delà du sel — Chloride.ca fournit les grades grand-froid et peu corrosifs qui gardent routes et stationnements dégagés partout au Ontario. Localement, le port de Thunder Bay et les froids de −20 °C font du chlorure de calcium un incontournable hivernal.",
+  "sections": [
+    {
+      "title": "Comment Thunder Bay gère la glace",
+      "body": [
+        "À <strong>-20 °C</strong>, le sel est inerte. Les équipes de Thunder Bay bâtissent donc autour du <strong>CaCl₂</strong>, un déglaçant exothermique qui dégage de la chaleur en se dissolvant et continue de mordre par grand froid."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Thunder Bay",
+      "body": [
+        "Pour une communauté d'environ <strong>108</strong> <strong>000</strong> habitants, un long hiver nordique fait que Thunder Bay ne peut risquer la rupture — nous réservons le volume contractuel et priorisons le réapprovisionnement. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/sel-gemme",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london"
+  ],
+  "name": "Thunder Bay",
+  "image": "/images/cities/thunder-bay.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Thunder Bay, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Thunder Bay ?",
+      "Oui. Les livraisons à Thunder Bay (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Thunder Bay ?",
+      "À Thunder Bay, les options à comparer sont les chlorures de calcium et de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

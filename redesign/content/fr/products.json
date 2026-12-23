@@ -1,0 +1,36 @@
+{
+  "heading": "Produits de chlorure",
+  "intro": "Comparez six produits selon votre usage et le format de livraison.",
+  "items": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/produits/chlorure-de-potassium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/melange-deglacant"
+  ],
+  "sections": [
+    {
+      "title": "Choisir le bon produit de chlorure",
+      "body": [
+        "Chloride.ca fournit toute la gamme de produits chimiques de chlorure qu’utilisent réellement les opérations canadiennes — chlorure de calcium pour le grand froid et la fonte la plus rapide, chlorure de magnésium pour un déglaçage peu corrosif et l’abat-poussière, chlorure de sodium et sel gemme pour le travail routier économique à grand volume, chlorure de potassium pour l’adoucissement faible en sodium et l’usage alimentaire, et un fondant mélangé calcium-sodium pour le travail commercial tout usage. Chaque page produit ci-dessous précise la température d’efficacité, les formats offerts et les meilleurs usages.",
+        "Le bon choix tient généralement à la température et à la surface. Au-dessus d’environ <strong>−7 °C</strong>, le sel gemme économique dégage la plupart des épisodes; par grand froid, le chlorure de calcium fond jusqu’à environ <strong>−32 °C</strong> là où le sel a cessé. Là où la corrosion, le béton ou la végétation préoccupe, le chlorure de magnésium est l’option plus douce, et pour le traitement des eaux ou l’alimentaire, les grades de sodium et de potassium de haute pureté s’appliquent. Chaque produit est livré en vrac, liquide, en bac et ensaché avec une FDS à jour.",
+        "La plupart des opérations achètent plusieurs de ces produits plutôt qu’un seul — une base de sel gemme pour le volume, du chlorure de calcium pour le grand froid et les surfaces prioritaires, et des grades d’abat-poussière l’été. Acheter toute la gamme sur un seul contrat garde le prix à la tonne prévisible et nous permet d’adapter chaque grade au travail."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Quel produit de chlorure choisir ?",
+      "Cela dépend de la température et de l’usage. Le sel gemme (chlorure de sodium) est économique pour le déglaçage courant jusqu’à environ -7 °C; le chlorure de calcium agit dans les grands froids et le plus vite; le chlorure de magnésium est plus doux pour la végétation et le béton; le chlorure de potassium convient aux sites sensibles. Décrivez votre application et nous recommandons un grade."
+    ],
+    [
+      "Fournissez-vous du chlorure liquide et solide ?",
+      "Oui. Nous fournissons des flocons, granules et pastilles ainsi que de la saumure liquide pour le pré-mouillage et l’anti-givrage. Le chlorure de calcium et de magnésium liquide sert aussi à l’abat-poussière sur les routes et terrains de gravier."
+    ],
+    [
+      "Quels formats et quantités sont offerts ?",
+      "Chargements en vrac, totes et sacs sur palette. Les minimums et les prix sont établis par soumission selon le produit, le volume et le lieu de livraison au Canada."
+    ]
+  ]
+}

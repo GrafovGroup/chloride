@@ -1,0 +1,61 @@
+{
+  "heading": "Approvisionnement en chlorure pour pétrole et gaz",
+  "name": "Pétrole et gaz",
+  "image": "/images/industries/oil-gas.webp",
+  "alt": "Dépôt d’approvisionnement en chlorure pour le secteur pétrolier et gazier, Canada",
+  "intro": "Les opérateurs de forage, complétion et entretien de puits choisissent Chloride.ca pour les fluides de saumure, le contrôle de densité et la stabilisation des argiles. Nous adaptons les bons produits et formats à la tâche et livrons dans chaque province et territoire.",
+  "sections": [
+    {
+      "title": "Ce sur quoi comptent les pétrole et gaz",
+      "body": [
+        "Les opérations pétrolières et gazières reposent sur les saumures de chlorure pour les fluides de complétion, le contrôle de densité et l'inhibition des argiles. Chloride.ca fournit du chlorure de calcium et de potassium de haut grade pour la préparation de saumure, en solide vrac et en liquide concentré pour mélange au puits. Les saumures de <strong>CaCl₂</strong> sont les fluides de complétion courants, et les chemins de site reçoivent le même liquide à <strong>35 %</strong> que le gravier municipal."
+      ]
+    },
+    {
+      "title": "Comment nous vous approvisionnons",
+      "body": [
+        "Nous acheminons le produit vers des zones éloignées de l'Ouest canadien et des territoires, en coordonnant la logistique selon l'accès aux baux et les fenêtres d'intervention, avec documentation complète à chaque chargement. Les saumures de complétion atteignent une densité de <strong>1,39</strong> avec le <strong>CaCl₂</strong> seul."
+      ]
+    },
+    {
+      "title": "Préparation de saumure et contrôle des argiles",
+      "body": [
+        "Les saumures de chlorure font un vrai travail en fond de puits : le chlorure de calcium augmente la densité du fluide pour le contrôle de pression, et le chlorure de potassium inhibe le gonflement des argiles réactives qui déstabiliseraient autrement la formation. Les deux dépendent d'un grade et d'une concentration constants, car la densité et l'inhibition de la saumure ne valent que le sel qui les compose. Nous fournissons du chlorure de calcium et de potassium de haut grade en solide vrac et liquide concentré pour mélange au puits."
+      ]
+    },
+    {
+      "title": "Logistique vers les zones éloignées",
+      "body": [
+        "L'approvisionnement pétrolier est autant un problème de logistique que de chimie. Nous acheminons le produit vers des zones éloignées de l'Ouest canadien et des territoires, en coordonnant selon l'accès aux baux, les restrictions routières et des fenêtres d'intervention serrées pour qu'une complétion n'attende pas la saumure. Chaque chargement arrive avec documentation complète, et notre équipe planifie la livraison selon votre programme plutôt que de laisser le réapprovisionnement au hasard sur un bail isolé."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-potassium",
+    "/fr/applications/industriel",
+    "/fr/industries/municipalites",
+    "/fr/industries/entrepreneurs-deneigement",
+    "/fr/industries/construction-routiere",
+    "/fr/industries/usines-traitement-eaux",
+    "/fr/industries/agriculture-alimentation"
+  ],
+  "faq": [
+    [
+      "Offrez-vous des prix contractuels pour les pétrole et gaz ?",
+      "Oui. Nous offrons des prix contractuels saisonniers et par volume pour les pétrole et gaz partout au Canada, avec réapprovisionnement prioritaire. Contactez-nous pour ouvrir un compte."
+    ],
+    [
+      "Quels produits de chlorure conviennent le mieux aux pétrole et gaz ?",
+      "Cela dépend de votre application et de votre climat — notre équipe recommandera le bon grade et format. Les produits listés sur cette page sont le point de départ le plus courant."
+    ],
+    [
+      "Quels produits de chlorure servent aux fluides de forage et de complétion ?",
+      "Le chlorure de calcium pour la densité et le contrôle de pression et le chlorure de potassium pour la stabilisation des argiles sont les deux piliers; nous fournissons les deux en solide vrac et liquide concentré pour mélange au puits."
+    ],
+    [
+      "Livrez-vous aux zones de service pétrolières éloignées ?",
+      "Oui — nous coordonnons la logistique vers des sites éloignés de l'Ouest canadien et des territoires selon l'accès aux baux et les fenêtres d'intervention, avec documentation complète à chaque chargement."
+    ]
+  ]
+}

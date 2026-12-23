@@ -1,0 +1,88 @@
+{
+  "heading": "Rock Salt (Road Salt) Supplier in Canada",
+  "name": "Rock Salt (Road Salt)",
+  "image": "/images/products/rock-salt.webp",
+  "alt": "A stockpile of coarse rock salt under cover",
+  "slug": "rock-salt",
+  "sub": "NaCl",
+  "forms": "Bulk · Bagged",
+  "tag": "Bulk highway & parking-lot melting.",
+  "use": "Highways, lots & sidewalks",
+  "takeaways": [
+    "The economical, high-volume road de-icer, effective to about −9 °C.",
+    "Mined sodium chloride supplied as bulk and bagged product.",
+    "Pre-wets well with brine to cut bounce, scatter and waste."
+  ],
+  "sections": [
+    {
+      "title": "Overview",
+      "body": [
+        "Rock salt is mined sodium chloride (<strong>NaCl</strong>) — the de-icer that clears the majority of Canada's roads, parking lots and sidewalks every winter. Its appeal is simple economics: it is the lowest-cost de-icer per tonne and melts ice effectively down to about <strong>−9 °C</strong>, which covers most events through much of the country. Working range runs to about <strong>−9 °C</strong>, with bulk delivery by the tonne and <strong>20 kg</strong> bags on pallets.",
+        "For high-volume road and lot work, nothing beats it on price. Crews spread it mechanically at maintenance rates, and pre-wetting it with liquid brine keeps the granules on the road instead of bouncing into the gutter, so each tonne goes further and the melt starts sooner.",
+        "Its limit is deep cold: below roughly <strong>−9 °C</strong> rock salt slows and then stops, so winter programs in cold regions keep calcium chloride on hand for the coldest nights, bridge decks and priority surfaces while rock salt carries the bulk of the season.",
+        "Chloride.ca supplies bulk road salt for municipalities and snow-and-ice contractors and palletized bagged rock salt for properties and walkways, delivered to every province and territory on contract volume pricing. Order bulk for the yard and bags for the truck on a single delivery — call for a delivered quote.",
+        "Salt and refined sodium chloride are the same compound, but the mined de-icing grade is coarser and less pure than the treatment grade used in softeners — which is exactly what road work wants, since purity is irrelevant on pavement and the lower price is what matters at high volume. We supply the de-icing grade sized for spreaders and storage."
+      ]
+    },
+    {
+      "title": "Key features",
+      "body": [],
+      "points": [
+        "Lowest-cost de-icer per tonne, effective to about −9 °C",
+        "Mined sodium chloride for roads, lots and sidewalks",
+        "Pre-wets with brine to cut bounce and scatter",
+        "Bulk for yards plus palletized bags for routes",
+        "Contract volume pricing and priority restock"
+      ]
+    },
+    {
+      "title": "Specifications",
+      "body": [],
+      "table": [
+        [
+          "Chemical formula",
+          "NaCl"
+        ],
+        [
+          "Lowest melt temp",
+          "−9 °C"
+        ],
+        [
+          "Forms",
+          "Bulk · Bagged"
+        ],
+        [
+          "Best use",
+          "High-volume road and lot de-icing"
+        ],
+        [
+          "Packaging",
+          "Bulk · 20 kg bag · tote"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/magnesium-chloride",
+    "/products/sodium-chloride"
+  ],
+  "faq": [
+    [
+      "How cold does salt work to?",
+      "Salt melts ice effectively to about −9 °C. Below that it slows down, so crews in cold regions reserve calcium chloride for deep cold while salt handles the bulk of the season."
+    ],
+    [
+      "Is salt the cheapest de-icer?",
+      "Yes — per tonne, salt is the most economical de-icer, which is why it is the default for high-volume road and lot work above about −9 °C."
+    ],
+    [
+      "Should I pre-wet salt?",
+      "Pre-wetting with brine helps salt stick to the road instead of bouncing and scattering, so it activates sooner and you use less. We supply both the salt and liquid brine."
+    ],
+    [
+      "Do you deliver bulk and bagged salt across Canada?",
+      "Yes — bulk for municipal and contractor yards and palletized bags for properties, shipped to every province and territory on contract pricing."
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Kitchener (Ontario)",
+  "intro": "L'approvisionnement hivernal de Kitchener tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Ontario. Localement, la base manufacturière de la région de Waterloo et son périphérique soutiennent un programme hivernal fiable.",
+  "sections": [
+    {
+      "title": "La chimie hivernale de Kitchener",
+      "body": [
+        "À Kitchener, le programme est à deux vitesses : le sel de voirie pour l'ordinaire, une application ciblée de chlorure de calcium pour les épisodes à <strong>-12 °C</strong> — moins de produit, chaussée dégagée plus vite."
+      ]
+    },
+    {
+      "title": "Ce qui bouge à Kitchener",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>257</strong> <strong>000</strong> habitants, carrefour à fort trafic, Kitchener mène des programmes complets d'entretien hivernal — vrac, saumure de prémouillage et surfaces prioritaires — que nous fournissons par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london"
+  ],
+  "name": "Kitchener",
+  "image": "/images/cities/kitchener.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Kitchener, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Kitchener ?",
+      "Oui. Les livraisons à Kitchener (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Kitchener ?",
+      "À Kitchener, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

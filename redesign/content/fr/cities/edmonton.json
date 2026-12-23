@@ -1,0 +1,41 @@
+{
+  "heading": "Fournisseur de chlorure à Edmonton (Alberta)",
+  "intro": "Pour Edmonton et le Alberta, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -19 °C — tous les formats, sur contrat ou à la demande. Localement, le froid de −19 °C d'Edmonton et le périphérique Anthony Henday rendent le chlorure de calcium central.",
+  "sections": [
+    {
+      "title": "Comment Edmonton gère la glace",
+      "body": [
+        "Les hivers de Edmonton atteignent <strong>-19 °C</strong>; le mélange pratique : sel en vrac pour le volume, <strong>CaCl₂</strong> réservé aux jours où rien d'autre ne brise l'adhérence."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Edmonton",
+      "body": [
+        "Grand centre d'environ <strong>1.0 million</strong> d'habitants, les opérations des Prairies partagent l'année entre fonte hivernale et suppression de poussière estivale, et nous approvisionnons les entrepreneurs de Alberta pour les deux saisons. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/villes/calgary",
+    "/fr/villes/red-deer",
+    "/fr/villes/lethbridge"
+  ],
+  "name": "Edmonton",
+  "image": "/images/cities/edmonton.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Edmonton, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Edmonton ?",
+      "Oui. Les livraisons à Edmonton (Alberta) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Edmonton ?",
+      "À Edmonton, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

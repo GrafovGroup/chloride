@@ -1,0 +1,38 @@
+{
+  "heading": "Fournisseur de chlorure à Charlottetown (Île-du-Prince-Édouard)",
+  "intro": "Chloride.ca approvisionne Charlottetown et la région du Île-du-Prince-Édouard avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les hivers insulaires de Charlottetown et ses terres rouges mêlent déglaçage municipal et approvisionnement agricole.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Charlottetown",
+      "body": [
+        "Avec des creux autour de <strong>-13 °C</strong>, les opérations de Charlottetown utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Charlottetown",
+      "body": [
+        "Pour une communauté d'environ <strong>39</strong> <strong>000</strong> habitants, le climat atlantique apporte gel-dégel et humidité côtière; les programmes de Charlottetown privilégient une livraison réactive et des choix tenant compte de la corrosion. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux"
+  ],
+  "name": "Charlottetown",
+  "image": "/images/cities/charlottetown.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Charlottetown, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Charlottetown ?",
+      "Oui. Les livraisons à Charlottetown (Île-du-Prince-Édouard) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Charlottetown ?",
+      "À Charlottetown, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

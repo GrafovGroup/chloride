@@ -1,0 +1,38 @@
+{
+  "heading": "Chloride Supplier in Winnipeg, Manitoba",
+  "intro": "Deep cold defines winter here, so Chloride.ca builds Winnipeg's supply around the fast-acting CaCl₂ grades for the -23 °C days, backed by economical salt and bagged formats across Manitoba. Locally, Winnipeg's −23 °C deep cold and the Perimeter Highway make calcium chloride non-negotiable for any reliable melt.",
+  "sections": [
+    {
+      "title": "De-icing through a Winnipeg winter",
+      "body": [
+        "Deep cold is the defining constraint: Winnipeg routinely hits <strong>-23 °C</strong>, so the winter program leans on the fastest-acting chloride grade rather than volume salt, staging <strong>MgCl₂</strong> wherever corrosion is a concern."
+      ]
+    },
+    {
+      "title": "The Winnipeg order book",
+      "body": [
+        "As a major centre of roughly <strong>0.7 million</strong> people, on the prairie, the same accounts that buy winter chloride return for summer dust control, so we plan year-round supply for Manitoba crews. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Winnipeg and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/magnesium-chloride",
+    "/products/rock-salt",
+    "/applications/de-icing",
+    "/applications/dust-control"
+  ],
+  "name": "Winnipeg",
+  "image": "/images/cities/winnipeg.webp",
+  "alt": "Chloride supply and winter de-icing in Winnipeg, Manitoba, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Winnipeg?",
+      "Yes. Chloride ships to Winnipeg and across Manitoba in bulk, liquid, tote and bagged formats, on seasonal contract for high-volume accounts or on demand for one-off needs."
+    ],
+    [
+      "Which chloride is best for Winnipeg's winters?",
+      "Winnipeg's -23 °C winters generally point to CaCl₂ and MgCl₂ — and we'll match grade, format and delivery to how you spread and store it."
+    ]
+  ]
+}

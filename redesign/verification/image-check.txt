@@ -1,0 +1,1 @@
+1155 legacy image responses with identical SHA-256

@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Longueuil (Québec)",
+  "intro": "Chloride.ca approvisionne Longueuil et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les artères de la Rive-Sud de Longueuil et ses pôles de transport mènent un programme hivernal régulier.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Longueuil",
+      "body": [
+        "Avec des creux autour de <strong>-14 °C</strong>, les opérations de Longueuil utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Longueuil",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>254</strong> <strong>000</strong> habitants, carrefour à fort trafic, Longueuil mène des programmes complets d'entretien hivernal — vrac, saumure de prémouillage et surfaces prioritaires — que nous fournissons par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/sherbrooke",
+    "/fr/villes/saguenay"
+  ],
+  "name": "Longueuil",
+  "image": "/images/cities/longueuil.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Longueuil, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Longueuil ?",
+      "Oui. Les livraisons à Longueuil (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Longueuil ?",
+      "À Longueuil, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "heading": "Livraison de chlorure partout au Canada",
+  "intro": "Nous livrons du chlorure en vrac, liquide et ensaché dans chaque province et territoire — selon des calendriers contractuels pour municipalités et entrepreneurs, et sur demande pour tous les autres.",
+  "formats": [
+    [
+      "Vrac et pneumatique",
+      "Des remorques à fond mouvant et pneumatiques livrent le vrac solide et liquide directement à votre dôme, réservoir ou cour."
+    ],
+    [
+      "Bac et palettisé",
+      "Bacs d'une tonne et sacs palettisés pour les sites sans manutention en vrac, emballés et prêts pour chariot élévateur."
+    ],
+    [
+      "Réapprovisionnement planifié",
+      "Les comptes contractuels obtiennent un réapprovisionnement prioritaire et des prix saisonniers garantis."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Livraison de chlorure à l’échelle nationale",
+      "body": [
+        "Chloride.ca expédie dans chaque province et territoire du Canada, des marchés de grand froid des Prairies et du Nord qui carburent au chlorure de calcium aux régions côtières et centrales plus douces où le sel gemme dégage la majeure partie de la saison. Les formats de livraison s’adaptent au site : remorques pneumatiques et à fond mouvant pour dômes, réservoirs et cours; bacs d’une tonne et sacs palettisés pour les sites sans manutention en vrac; et réapprovisionnement planifié pour les comptes sous contrat afin qu’ils ne manquent jamais en pleine tempête.",
+        "La couverture, c’est plus qu’un point sur une carte — c’est une logistique fiable. Les comptes sous contrat obtiennent un prix saisonnier verrouillé et un réapprovisionnement prioritaire, les commandes ponctuelles sont chiffrées individuellement. La FDS et le certificat d’analyse sont disponibles sur demande. Que vous entreteniez un réseau routier municipal, un portefeuille de propriétés, une usine de traitement ou un site industriel éloigné, l’approvisionnement est coordonné à votre entreposage, votre horaire et votre accès.",
+        "La distance et l’accès influencent prix et planification, alors plus le site est éloigné, plus il vaut commander sur calendrier qu’à la dernière minute. Nous planifions les livraisons contractuelles selon votre saison et votre capacité d’entreposage et coordonnons les expéditions éloignées selon les restrictions routières, pour vous garder approvisionné sans course en pleine tempête.",
+        "Ouvrir un compte est simple : envoyez votre lieu de livraison, les produits et volumes prévus et votre situation d’entreposage, et nous confirmerons formats, délais et prix contractuel ou à la demande. Pour les municipalités et entrepreneurs, nous recommandons de verrouiller un contrat saisonnier avant l’hiver pour sécuriser approvisionnement et prix avant la première tempête.",
+        "Notre réseau de livraison atteint les marchés hivernaux à forte demande de l’Ontario, du Québec et des Prairies, les régions côtières plus douces de la Colombie-Britannique et des Maritimes, et les sites éloignés et nordiques qui dépendent d’un réapprovisionnement planifié. Les remorques pneumatiques et à fond mouvant desservent dômes et réservoirs, les bacs et sacs palettisés les sites sans manutention en vrac, et le réapprovisionnement planifié garde les comptes sous contrat approvisionnés. Où que se trouve votre opération, nous confirmerons le bon format et la cadence de livraison."
+      ]
+    }
+  ],
+  "cities": [
+    "/fr/villes/victoria",
+    "/fr/villes/vancouver",
+    "/fr/villes/kelowna",
+    "/fr/villes/edmonton",
+    "/fr/villes/calgary",
+    "/fr/villes/saskatoon",
+    "/fr/villes/regina",
+    "/fr/villes/winnipeg",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/fredericton",
+    "/fr/villes/halifax",
+    "/fr/villes/charlottetown",
+    "/fr/villes/st-johns"
+  ]
+}

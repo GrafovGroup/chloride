@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Montreal, Quebec",
+  "intro": "For Montreal and Quebec, Chloride.ca pairs bulk road salt with fast calcium chloride for the -14 °C stretches — every format, on contract or on demand. Locally, Montréal's bridges, the Métropolitaine and dense street grid drive one of Canada's heaviest municipal de-icing programs.",
+  "sections": [
+    {
+      "title": "How Montreal handles ice",
+      "body": [
+        "Montreal winters reach <strong>-14 °C</strong>. The practical mix: bulk salt for volume, a deep-cold <strong>CaCl₂</strong> grade held back for the days when the bond won't break otherwise."
+      ]
+    },
+    {
+      "title": "Supply patterns in Montreal",
+      "body": [
+        "As a major centre of roughly <strong>1.8 million</strong> people, dense traffic and commercial lots keep Montreal on a full maintenance schedule, from bulk salt to pre-wetting brine, supplied on seasonal contract. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Montreal and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/quebec-city",
+    "/cities/laval",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke",
+    "/cities/saguenay"
+  ],
+  "name": "Montreal",
+  "image": "/images/cities/montreal.webp",
+  "alt": "Chloride supply and winter de-icing in Montreal, Quebec, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Montreal?",
+      "We do. Montreal and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Montreal's winters?",
+      "In Montreal, CaCl₂ and rock salt usually fit best given the -14 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

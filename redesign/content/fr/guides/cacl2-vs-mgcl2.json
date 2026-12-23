@@ -1,0 +1,48 @@
+{
+  "heading": "Chlorure de calcium ou de magnésium",
+  "name": "Chlorure de calcium ou de magnésium",
+  "image": "/images/guides/cacl2-vs-mgcl2.webp",
+  "alt": "Comparaison des déglaçants chlorure de calcium et de magnésium, Canada",
+  "sub": "Quel déglaçant l'emporte sur la vitesse, la température et la corrosion.",
+  "intro": "Le chlorure de calcium et le chlorure de magnésium sont les deux déglaçants de chlorure haut de gamme, et ceux qui les comparent pèsent généralement la performance par grand froid de l'un contre le profil plus doux et moins corrosif de l'autre. Tous deux font fondre la glace bien mieux que le sel gemme une fois le froid installé, mais ils diffèrent sur la température d'efficacité, la vitesse de fonte, la corrosivité et le coût — et le bon choix dépend du froid de vos sites et de ce que vous cherchez à protéger.",
+  "sections": [
+    {
+      "title": "Température d'efficacité",
+      "body": [
+        "La température d'efficacité est le premier critère pour comparer le chlorure de calcium et le chlorure de magnésium. Le chlorure de calcium reste efficace jusqu'à environ <strong>−32 °C</strong>, tandis que le chlorure de magnésium agit jusqu'à environ <strong>−15 °C</strong> avant de ralentir. Pour le grand froid — les hivers des Prairies et du Nord qui descendent régulièrement sous <strong>−20 °C</strong> — le chlorure de calcium s'impose, car il continue de briser la glace là où la plupart des autres déglaçants, dont le sel gemme, ont cessé d'agir. En région plus douce, les deux grades couvrent la saison typique."
+      ]
+    },
+    {
+      "title": "Vitesse de fonte et chaleur",
+      "body": [
+        "Le chlorure de calcium se dissout de façon exothermique : il libère de la chaleur en se dissolvant et commence à fondre la glace presque au contact. Cette action rapide et chauffante explique pourquoi les équipes choisissent le chlorure de calcium sur les surfaces prioritaires et pendant les tempêtes actives. Le grade de magnésium fond plus doucement et régulièrement, un avantage sur les surfaces qu'on ne veut pas choquer thermiquement ou quand une saumure plus durable est préférée. Les deux s'appliquent en flocons, granules ou liquide."
+      ]
+    },
+    {
+      "title": "Corrosion et environnement",
+      "body": [
+        "Le chlorure de magnésium est généralement moins corrosif que le chlorure de calcium et plus doux pour la végétation, le sol et le béton, ce qui en fait un choix courant près des aménagements paysagers, sur le béton neuf et sur les sites sensibles comme les stationnements étagés et les aires piétonnes. Le chlorure de calcium y reste utilisé, mais là où la corrosion de l'armature, de l'équipement ou des plantations bordières est la préoccupation première, le grade de magnésium est le choix plus sûr. Dans tous les cas, balayer l'excédent après la fonte protège les surfaces."
+      ]
+    },
+    {
+      "title": "Coût et approvisionnement",
+      "body": [
+        "Le chlorure de magnésium coûte généralement plus cher à la tonne que le chlorure de calcium, et les deux coûtent plus que le sel gemme — l'économie favorise donc l'emploi des chlorures haut de gamme là où leur performance se justifie, plutôt que sur chaque voie. L'achat sur contrat saisonnier garde le prix à la tonne prévisible et garantit l'approvisionnement pendant les tempêtes. Chloride.ca fournit le chlorure de calcium et de magnésium en flocons, granules et saumure liquide, partout au Canada, sous un seul compte."
+      ]
+    },
+    {
+      "title": "Comment les combiner",
+      "body": [
+        "En pratique, la plupart des programmes hivernaux ne choisissent pas un seul chlorure — ils superposent les deux. Une base de chlorure de calcium gère le grand froid et la fonte rapide sur les routes et surfaces prioritaires, et les équipes réservent le grade de magnésium là où la corrosion, le béton ou les plantations bordières posent problème. Comme les deux sont livrés en flocons, granules et saumure liquide sous un seul contrat, on adapte la chimie à chaque route sans jongler avec les fournisseurs. En cas de doute, notre équipe recommande grade et format selon vos températures locales et vos surfaces."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/guides/couverture-deglacant",
+    "/fr/guides/liquide-vs-flocons",
+    "/fr/guides/guide-abat-poussiere",
+    "/fr/guides/guide-sel-adoucisseur"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "heading": "Chloride Delivery Across Canada",
+  "intro": "Plan a one-time load or a recurring delivery of bulk, liquid or bagged chloride to any Canadian province or territory.",
+  "formats": [
+    [
+      "Bulk & pneumatic",
+      "Live-bottom and pneumatic trailers deliver bulk solid and liquid direct to your storage dome, tank or yard."
+    ],
+    [
+      "Tote & palletized",
+      "One-tonne totes and palletized bags for sites without bulk handling, shrink-wrapped and forklift-ready."
+    ],
+    [
+      "Scheduled replenishment",
+      "Contract accounts get priority restock and locked seasonal pricing so you never run short mid-storm."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Nationwide chloride delivery",
+      "body": [
+        "Chloride.ca ships to every province and territory in Canada, from the deep-cold Prairie and northern markets that run on calcium chloride to the milder coastal and central regions where rock salt clears most of the season. Delivery formats match the site: bulk pneumatic and live-bottom trailers for storage domes, tanks and yards; one-tonne totes and palletized bags for sites without bulk handling; and scheduled replenishment for contract accounts so they never run short mid-storm.",
+        "Coverage means more than a dot on a map — it means dependable logistics. Contract accounts get locked seasonal pricing and priority restock, on-demand orders are priced individually, and every load arrives with a current Safety Data Sheet and a certificate of analysis on request. Whether you maintain a municipal road network, a managed-property portfolio, a treatment plant or a remote industrial site, supply is coordinated to your storage, schedule and access.",
+        "Distance and access shape both price and planning, so the further or more remote the site, the more it pays to order on a schedule rather than at the last minute. We plan contract deliveries around your season and storage capacity and coordinate remote and territorial shipments around road bans and access windows, so you stay supplied without a mid-storm scramble.",
+        "New accounts are straightforward to set up: send your delivery location, the products and volumes you expect, and your storage situation, and we will confirm formats, lead times and contract or on-demand pricing. For municipalities and contractors we recommend locking a seasonal contract before winter so supply and price are both secured ahead of the first storm.",
+        "Our delivery network reaches the high-demand winter markets of Ontario, Quebec and the Prairies, the milder coastal regions of British Columbia and the Maritimes, and the remote and northern sites that depend on planned resupply. Bulk pneumatic and live-bottom trailers serve storage domes and tanks, totes and palletized bags serve sites without bulk handling, and scheduled replenishment keeps contract accounts stocked through the season. Wherever your operation sits on that map, we will confirm the right format and delivery cadence for your location."
+      ]
+    }
+  ],
+  "cities": [
+    "/cities/victoria",
+    "/cities/vancouver",
+    "/cities/kelowna",
+    "/cities/edmonton",
+    "/cities/calgary",
+    "/cities/saskatoon",
+    "/cities/regina",
+    "/cities/winnipeg",
+    "/cities/toronto",
+    "/cities/ottawa",
+    "/cities/montreal",
+    "/cities/quebec-city",
+    "/cities/fredericton",
+    "/cities/halifax",
+    "/cities/charlottetown",
+    "/cities/st-johns"
+  ]
+}

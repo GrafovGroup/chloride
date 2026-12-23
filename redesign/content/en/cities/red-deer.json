@@ -1,0 +1,41 @@
+{
+  "heading": "Chloride Supplier in Red Deer, Alberta",
+  "intro": "Winter supply for Red Deer is a two-product story — economical tonnage plus a cold-snap reserve — and Chloride.ca contracts both, with delivery throughout Alberta. Locally, midway on the QEII between Calgary and Edmonton, Red Deer runs a prairie-cold winter and summer dust-control season.",
+  "sections": [
+    {
+      "title": "Red Deer's winter chemistry",
+      "body": [
+        "Two-tier programs rule in Red Deer: everyday events get rock salt, while the <strong>-18 °C</strong> outbreaks get a targeted application of calcium chloride — less product, faster bare pavement."
+      ]
+    },
+    {
+      "title": "What moves in Red Deer",
+      "body": [
+        "For a community of about <strong>100,000,</strong> across the prairie, summer gravel-road dust control with calcium and magnesium chloride is as important as winter de-icing — we supply both programs to Alberta contractors and rural municipalities. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Red Deer and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/dust-control",
+    "/cities/calgary",
+    "/cities/edmonton",
+    "/cities/lethbridge"
+  ],
+  "name": "Red Deer",
+  "image": "/images/cities/red-deer.webp",
+  "alt": "Chloride supply and winter de-icing in Red Deer, Alberta, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Red Deer?",
+      "Yes — we deliver bulk, liquid, tote and bagged chloride to Red Deer and throughout Alberta, with contract schedules for municipalities and snow-and-ice contractors and on-demand orders for everyone else."
+    ],
+    [
+      "Which chloride is best for Red Deer's winters?",
+      "For Red Deer, we typically recommend CaCl₂ and rock salt — matched to your spreader, storage and the -18 °C local cold. Our team will confirm grade and format for your application."
+    ]
+  ]
+}

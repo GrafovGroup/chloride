@@ -1,0 +1,87 @@
+{
+  "heading": "Fournisseur de sel gemme (sel de voirie) au Canada",
+  "name": "Sel gemme (sel de voirie)",
+  "image": "/images/products/rock-salt.webp",
+  "alt": "Réserve de gros sel gemme sous abri",
+  "slug": "rock-salt",
+  "sub": "NaCl",
+  "forms": "Vrac · Ensaché",
+  "tag": "Fonte en vrac, autoroutes et stationnements.",
+  "use": "Autoroutes, stationnements et trottoirs",
+  "takeaways": [
+    "Le déglaçant routier économique à grand volume, efficace jusqu'à environ −9 °C.",
+    "Chlorure de sodium extrait, offert en vrac et ensaché.",
+    "Se prémouille bien à la saumure pour réduire pertes et gaspillage."
+  ],
+  "sections": [
+    {
+      "title": "Aperçu",
+      "body": [
+        "Le sel gemme est du chlorure de sodium (<strong>NaCl</strong>) extrait — le déglaçant qui dégage la majorité des routes, stationnements et trottoirs du Canada chaque hiver. Son attrait tient à une économie simple : c'est le déglaçant le moins cher à la tonne et il fond la glace jusqu'à environ <strong>−9 °C</strong>, ce qui couvre la plupart des épisodes dans une grande partie du pays. La plage de travail atteint environ <strong>−9 °C</strong>, avec livraison en vrac à la tonne et sacs de <strong>20 kg</strong> sur palettes.",
+        "Pour le travail routier à grand volume, rien ne le bat sur le prix. Les équipes l'épandent mécaniquement aux taux d'entretien, et le prémouiller à la saumure liquide garde les granules sur la route au lieu de rebondir dans le caniveau, si bien que chaque tonne va plus loin et la fonte commence plus tôt.",
+        "Sa limite, c'est le grand froid : sous environ <strong>−9 °C</strong>, le sel gemme ralentit puis s'arrête; les programmes des régions froides gardent donc du chlorure de calcium pour les nuits les plus froides, les tabliers de pont et les surfaces prioritaires, le sel gemme assurant le gros de la saison.",
+        "Chloride.ca fournit le sel de voirie en vrac pour municipalités et entrepreneurs et le sel gemme ensaché palettisé pour propriétés et trottoirs, livré dans chaque province et territoire à prix contractuel. Commandez le vrac pour la cour et les sacs pour le camion en une livraison — appelez pour une soumission personnalisée."
+      ]
+    },
+    {
+      "title": "Caractéristiques",
+      "body": [],
+      "points": [
+        "Déglaçant le moins cher à la tonne, efficace jusqu'à environ −9 °C",
+        "Chlorure de sodium extrait pour routes, stationnements et trottoirs",
+        "Se prémouille à la saumure pour réduire les pertes",
+        "Vrac pour les cours et sacs palettisés pour les routes",
+        "Prix contractuel par volume et réapprovisionnement prioritaire"
+      ]
+    },
+    {
+      "title": "Spécifications",
+      "body": [],
+      "table": [
+        [
+          "Formule chimique",
+          "NaCl"
+        ],
+        [
+          "Temp. de fonte min.",
+          "−9 °C"
+        ],
+        [
+          "Formes",
+          "Vrac · Ensaché"
+        ],
+        [
+          "Meilleur usage",
+          "Déglaçage routier à grand volume"
+        ],
+        [
+          "Emballage",
+          "Vrac · sac 20 kg · bac"
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/chlorure-de-sodium"
+  ],
+  "faq": [
+    [
+      "Jusqu'à quelle température agit le sel gemme ?",
+      "Le sel gemme fond la glace jusqu'à environ −9 °C. En dessous il ralentit; les équipes des régions froides réservent le chlorure de calcium au grand froid pendant que le sel gemme assure le gros de la saison."
+    ],
+    [
+      "Le sel gemme est-il le déglaçant le moins cher ?",
+      "Oui — à la tonne, le sel gemme est le déglaçant le plus économique, d'où son rôle par défaut pour le travail routier à grand volume au-dessus d'environ −9 °C."
+    ],
+    [
+      "Devrais-je prémouiller le sel gemme ?",
+      "Le prémouillage à la saumure aide le sel à coller à la route au lieu de rebondir, donc il s'active plus tôt et on en utilise moins. Nous fournissons le sel et la saumure."
+    ],
+    [
+      "Livrez-vous le sel gemme en vrac et ensaché partout au Canada ?",
+      "Oui — en vrac pour les cours municipales et d'entrepreneurs et en sacs palettisés pour les propriétés, expédié partout au pays à prix contractuel."
+    ]
+  ]
+}

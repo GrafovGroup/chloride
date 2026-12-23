@@ -1,0 +1,62 @@
+{
+  "heading": "Chloride Supply for Agriculture & Food",
+  "name": "Agriculture & Food",
+  "image": "/images/industries/agriculture-food.webp",
+  "alt": "Bagged chloride and traction products for agriculture, Canada",
+  "intro": "Farms, feedlots and food processors choose Chloride.ca for livestock salt, food-grade chloride and farm-road dust control. We match the right products and formats to the job and deliver to every province and territory.",
+  "sections": [
+    {
+      "title": "Chloride for agriculture and food",
+      "body": [
+        "Agriculture runs on chloride in more ways than one: loose and block salt for livestock, food-grade sodium chloride for processing and brining, potassium chloride as a sodium alternative, and calcium chloride for dust control on farm lanes and yards. Feed operations move salt in <strong>20 kg</strong> bags and blocks, while food plants take <strong>NaCl</strong> and <strong>KCl</strong> at food-grade purity with certificates of analysis."
+      ]
+    },
+    {
+      "title": "How we supply you",
+      "body": [
+        "Chloride.ca delivers bagged, tote and bulk volumes to rural operations across the country, with food-grade certification where required and seasonal pricing for larger farm and processor accounts."
+      ]
+    },
+    {
+      "title": "From livestock salt to food-grade chloride",
+      "body": [
+        "Agriculture's chloride needs span a wide range of grades. Loose and block sodium chloride supplies livestock; food-grade sodium and potassium chloride serve processing, brining and curing; potassium chloride doubles as a low-sodium alternative and a potash nutrient input; and calcium chloride keeps dust down on farm lanes and yards. Matching the right grade to each use — feed, food or field — matters, because a technical de-icing grade has no place in a food process or a feed bunk."
+      ]
+    },
+    {
+      "title": "Rural delivery and food-grade documentation",
+      "body": [
+        "Farms and processors are spread across the country and often off the beaten path, so dependable rural delivery is part of the value. We ship bagged, tote and bulk volumes to rural operations nationwide, with food-grade certification and a certificate of analysis where the application requires it, and seasonal pricing for larger farm and processor accounts. One supplier across feed, food and field grades keeps ordering and documentation simple."
+      ]
+    }
+  ],
+  "related": [
+    "/products/sodium-chloride",
+    "/products/potassium-chloride",
+    "/applications/dust-control",
+    "/applications/water-treatment",
+    "/industries/municipalities",
+    "/industries/snow-ice-contractors",
+    "/industries/road-construction",
+    "/industries/water-treatment-facilities",
+    "/industries/oil-gas"
+  ],
+  "faq": [
+    [
+      "Do you offer contract pricing for agriculture & food?",
+      "Yes. We hold seasonal and volume contract pricing for agriculture & food across Canada, with priority restock for established accounts. Contact us to set up an account."
+    ],
+    [
+      "Which chloride products are best for agriculture & food?",
+      "It depends on your application and climate — our team will recommend the right grade and format. The products listed on this page are the most common starting point."
+    ],
+    [
+      "Do you supply food-grade chloride for food processing?",
+      "Yes — food-grade sodium and potassium chloride for brining, curing and processing, meeting recognized purity standards with a certificate of analysis, distinct from the technical de-icing grade."
+    ],
+    [
+      "Can you deliver salt and chloride to rural farm operations?",
+      "Yes — bagged, tote and bulk volumes ship to rural operations across the country, with seasonal pricing for larger farm and processor accounts and food-grade documentation where needed."
+    ]
+  ]
+}

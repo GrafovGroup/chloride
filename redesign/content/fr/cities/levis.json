@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Lévis (Québec)",
+  "intro": "Chloride.ca approvisionne Lévis et la région du Québec avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Lévis sur la rive sud face à Québec partage le froid de −17 °C de la région.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Lévis",
+      "body": [
+        "Avec des creux autour de <strong>-17 °C</strong>, les opérations de Lévis utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Lévis",
+      "body": [
+        "Pour une communauté d'environ <strong>149</strong> <strong>000</strong> habitants, les hivers de l'est de Québec sont longs et froids; les équipes de Lévis comptent sur une livraison en vrac fiable et une documentation complète. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke"
+  ],
+  "name": "Lévis",
+  "image": "/images/cities/levis.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Lévis, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Lévis ?",
+      "Oui. Les livraisons à Lévis (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Lévis ?",
+      "À Lévis, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

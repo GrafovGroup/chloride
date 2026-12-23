@@ -1,0 +1,44 @@
+{
+  "heading": "Chloride Supplier in Laval, Quebec",
+  "intro": "Chloride.ca keeps Laval stocked through a real Quebec winter: bulk salt for the everyday, CaCl₂ for the -14 °C outbreaks, all formats, all season. Locally, Laval's island arterials and big-box corridors keep commercial and municipal de-icing busy north of Montréal.",
+  "sections": [
+    {
+      "title": "Keeping Laval pavement bare",
+      "body": [
+        "A Laval winter is mostly manageable — until it isn't. Lows of <strong>-14 °C</strong> arrive a few times a season, and the operations that ride them out keep a deep-cold chloride staged next to their salt pile."
+      ]
+    },
+    {
+      "title": "Local demand in Laval",
+      "body": [
+        "As a mid-size centre of about <strong>438,000,</strong> dense traffic and commercial lots keep Laval on a full maintenance schedule, from bulk salt to pre-wetting brine, supplied on seasonal contract. Ask for the current Safety Data Sheet and certificate of analysis when scheduling delivery to Laval and the surrounding region."
+      ]
+    }
+  ],
+  "related": [
+    "/products/calcium-chloride",
+    "/products/rock-salt",
+    "/products/sodium-chloride",
+    "/applications/de-icing",
+    "/applications/water-treatment",
+    "/cities/montreal",
+    "/cities/quebec-city",
+    "/cities/gatineau",
+    "/cities/longueuil",
+    "/cities/sherbrooke",
+    "/cities/saguenay"
+  ],
+  "name": "Laval",
+  "image": "/images/cities/laval.webp",
+  "alt": "Chloride supply and winter de-icing in Laval, Quebec, Canada",
+  "faq": [
+    [
+      "Do you deliver chloride to Laval?",
+      "We do. Laval and the rest of Quebec are served with bulk, liquid, tote and bagged chloride — seasonal contracts for municipalities and contractors, on-demand orders otherwise."
+    ],
+    [
+      "Which chloride is best for Laval's winters?",
+      "In Laval, CaCl₂ and rock salt usually fit best given the -14 °C local lows; we confirm the exact grade and format for your equipment and site."
+    ]
+  ]
+}

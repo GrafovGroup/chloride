@@ -1,0 +1,49 @@
+{
+  "heading": "Privacy Policy",
+  "intro": "How Chloride.ca collects, uses and protects the information you share with us.",
+  "sections": [
+    {
+      "title": "What we collect",
+      "body": [
+        "When you request a quote or contact us, we collect the information you provide: your name, company, email address, phone number, delivery city and the details of your enquiry. Our website also records standard technical logs (IP address, pages visited) used only to operate and secure the site."
+      ]
+    },
+    {
+      "title": "How we use it",
+      "body": [
+        "We use your information to respond to your enquiry, prepare quotes, arrange delivery and maintain our business relationship. We do not sell, rent or trade your personal information to third parties. We share it only with service providers needed to fulfil your order (for example, carriers arranging delivery) and only to the extent required."
+      ]
+    },
+    {
+      "title": "Contact and quote forms",
+      "body": [
+        "We use Formspree to receive quote requests and contact messages. When you submit a form, the information you enter goes to Formspree for processing and delivery to our team. You can also contact us by phone.",
+        "When you switch languages while editing, this browser tab temporarily stores a copy of the fields to fill in the translated form. You can review and edit them before sending."
+      ]
+    },
+    {
+      "title": "Consent and PIPEDA",
+      "body": [
+        "We handle personal information in accordance with the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy legislation. By submitting a form you consent to the collection and use described here. You may withdraw consent, or request access to or correction of your information, at any time."
+      ]
+    },
+    {
+      "title": "Retention and security",
+      "body": [
+        "Quote and contact records are kept for as long as needed to serve your account and meet legal record-keeping obligations, then deleted. Access is limited to staff who need it, and data is stored with industry-standard safeguards."
+      ]
+    },
+    {
+      "title": "Cookies",
+      "body": [
+        "This site uses only the cookies necessary for it to function. We do not run third-party advertising trackers."
+      ]
+    },
+    {
+      "title": "Contact",
+      "body": [
+        "To ask a privacy question, request your data or file a concern, call 1-833-40-CHLOR or email sales@chloride.ca. You may also complain to the Office of the Privacy Commissioner of Canada."
+      ]
+    }
+  ]
+}

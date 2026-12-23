@@ -1,0 +1,41 @@
+{
+  "heading": "Fournisseur de chlorure à Lethbridge (Alberta)",
+  "intro": "Les opérations de Lethbridge obtiennent une gamme complète de Chloride.ca — sel en volume, fonte grand-froid pour les jours durs, et grades liquide, en bac et ensaché livrés au Alberta. Localement, la position venteuse du sud de l'Alberta de Lethbridge mêle fontes par chinook et abat-poussière estival.",
+  "sections": [
+    {
+      "title": "Passer l'hiver à Lethbridge",
+      "body": [
+        "Jusqu'à <strong>-14 °C</strong>, les équipes étirent les grades économiques sur la plupart des épisodes et ne sortent le déglaçant rapide que pour les périodes les plus froides."
+      ]
+    },
+    {
+      "title": "Le carnet de commandes de Lethbridge",
+      "body": [
+        "Pour une communauté d'environ <strong>101</strong> <strong>000</strong> habitants, dans les Prairies, les mêmes comptes qui achètent le chlorure d'hiver reviennent pour l'abat-poussière d'été, d'où un approvisionnement à l'année pour Alberta. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/abat-poussiere",
+    "/fr/villes/calgary",
+    "/fr/villes/edmonton",
+    "/fr/villes/red-deer"
+  ],
+  "name": "Lethbridge",
+  "image": "/images/cities/lethbridge.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Lethbridge, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Lethbridge ?",
+      "Oui. Les livraisons à Lethbridge (Alberta) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Lethbridge ?",
+      "À Lethbridge, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

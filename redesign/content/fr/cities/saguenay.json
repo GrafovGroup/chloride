@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Saguenay (Québec)",
+  "intro": "Quand l'hiver de Saguenay mord jusqu'à -22 °C, le sel ordinaire abandonne — Chloride.ca garde les équipes locales approvisionnées en grade calcium grand-froid qui fond vraiment, avec sel en vrac et produit ensaché, livrés partout au Québec. Localement, le grand froid de −22 °C de Saguenay le place résolument en territoire de chlorure de calcium.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Saguenay",
+      "body": [
+        "Saguenay connaît des creux hivernaux près de <strong>-22 °C</strong>, là où le sel ordinaire cesse d'agir. Le chlorure de calcium — efficace jusqu'à <strong>−32 °C</strong> — reste le seul agent de fonte fiable, avec un grade magnésium peu corrosif pour les infrastructures sensibles."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Saguenay",
+      "body": [
+        "Pour une communauté d'environ <strong>145</strong> <strong>000</strong> habitants, les opérations nordiques affrontent une saison longue et rude; nous offrons volume contractuel et réapprovisionnement prioritaire aux équipes de Saguenay. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/chlorure-de-magnesium",
+    "/fr/produits/sel-gemme",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke"
+  ],
+  "name": "Saguenay",
+  "image": "/images/cities/saguenay.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Saguenay, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Saguenay ?",
+      "Oui. Les livraisons à Saguenay (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Saguenay ?",
+      "À Saguenay, les options à comparer sont les chlorures de calcium et de magnésium. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

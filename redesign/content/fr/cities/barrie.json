@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Barrie (Ontario)",
+  "intro": "Chloride.ca approvisionne Barrie et la région du Ontario avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, la position de Barrie au sud de la baie Georgienne amène d'abondantes chutes par effet de lac.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Barrie",
+      "body": [
+        "Avec des creux autour de <strong>-14 °C</strong>, les opérations de Barrie utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Barrie",
+      "body": [
+        "Pour une communauté d'environ <strong>147</strong> <strong>000</strong> habitants, carrefour à fort trafic, Barrie mène des programmes complets d'entretien hivernal — vrac, saumure de prémouillage et surfaces prioritaires — que nous fournissons par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london"
+  ],
+  "name": "Barrie",
+  "image": "/images/cities/barrie.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Barrie, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Barrie ?",
+      "Oui. Les livraisons à Barrie (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Barrie ?",
+      "À Barrie, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Trois-Rivières (Québec)",
+  "intro": "L'approvisionnement hivernal de Trois-Rivières tient en deux produits — le tonnage économique et la réserve grand-froid — et Chloride.ca contracte les deux, avec livraison partout au Québec. Localement, à mi-chemin du corridor Québec–Montréal, Trois-Rivières mène un programme hivernal fiable en vrac.",
+  "sections": [
+    {
+      "title": "La chimie hivernale de Trois-Rivières",
+      "body": [
+        "À Trois-Rivières, le programme est à deux vitesses : le sel de voirie pour l'ordinaire, une application ciblée de chlorure de calcium pour les épisodes à <strong>-17 °C</strong> — moins de produit, chaussée dégagée plus vite."
+      ]
+    },
+    {
+      "title": "Ce qui bouge à Trois-Rivières",
+      "body": [
+        "Pour une communauté d'environ <strong>139</strong> <strong>000</strong> habitants, carrefour à fort trafic, Trois-Rivières mène des programmes complets d'entretien hivernal — vrac, saumure de prémouillage et surfaces prioritaires — que nous fournissons par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/montreal",
+    "/fr/villes/quebec-city",
+    "/fr/villes/laval",
+    "/fr/villes/gatineau",
+    "/fr/villes/longueuil",
+    "/fr/villes/sherbrooke"
+  ],
+  "name": "Trois-Rivières",
+  "image": "/images/cities/trois-rivieres.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Trois-Rivières, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Trois-Rivières ?",
+      "Oui. Les livraisons à Trois-Rivières (Québec) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Trois-Rivières ?",
+      "À Trois-Rivières, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

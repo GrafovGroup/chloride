@@ -1,0 +1,38 @@
+{
+  "heading": "Chloride Applications",
+  "intro": "Explore products for ice control, dust suppression, water treatment and industrial processes.",
+  "items": [
+    "/applications/de-icing",
+    "/applications/dust-control",
+    "/applications/water-treatment",
+    "/applications/industrial",
+    "/applications/food-grade",
+    "/applications/concrete",
+    "/applications/refrigeration-brine",
+    "/applications/desiccant"
+  ],
+  "sections": [
+    {
+      "title": "One chemistry, many applications",
+      "body": [
+        "The same family of chloride salts solves a surprising range of problems across the Canadian economy. In winter, calcium, sodium and magnesium chloride keep roads, lots and walkways clear; in summer, calcium and magnesium chloride suppress dust on gravel roads and haul routes. High-purity sodium and potassium chloride soften and treat water; food-grade calcium and potassium chloride serve food and beverage processing; and industrial grades run refrigeration brines, desiccant drying and oilfield fluids. Each application below explains which grade, format and rate fit the job.",
+        "What changes between applications is the grade, purity and format — not the supplier. A de-icing road salt is wrong for a water softener, and a technical grade has no place in food production, so matching the product to the use is the whole point. Chloride.ca supplies every grade in bulk, liquid, tote and bagged formats nationwide, with certificates of analysis where purity has to be documented, so a single account can cover de-icing, dust control, water treatment and industrial needs at once.",
+        "Each application page below goes deeper — the grades that suit the job, the formats they come in, typical application rates, and the documentation regulated uses require — and links to the matching products, so the path from understanding an application to placing an order is a short one."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What are the main uses for chloride products?",
+      "The four largest are winter de-icing, dust control on unpaved surfaces, water treatment and brine, and industrial processes such as concrete acceleration, refrigeration brine and desiccant drying. Each uses a different grade and format."
+    ],
+    [
+      "Which chloride is best for dust control?",
+      "Calcium chloride and magnesium chloride are the standard dust suppressants. They draw moisture from the air to keep gravel roads and lots bound, reducing dust and washboarding through the dry season."
+    ],
+    [
+      "Can the same product be used for more than one application?",
+      "Often, yes — calcium chloride, for example, is used for de-icing, dust control and concrete. We match grade, purity and format to each application so you get the right specification for the job."
+    ]
+  ]
+}

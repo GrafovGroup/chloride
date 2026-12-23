@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Guelph (Ontario)",
+  "intro": "Pour Guelph et le Ontario, Chloride.ca jumelle le sel en vrac au chlorure de calcium rapide pour les périodes à -12 °C — tous les formats, sur contrat ou à la demande. Localement, l'université de Guelph et ses usines agroalimentaires mènent des programmes hivernaux soignés et documentés.",
+  "sections": [
+    {
+      "title": "Comment Guelph gère la glace",
+      "body": [
+        "Les hivers de Guelph atteignent <strong>-12 °C</strong>; le mélange pratique : sel en vrac pour le volume, <strong>CaCl₂</strong> réservé aux jours où rien d'autre ne brise l'adhérence."
+      ]
+    },
+    {
+      "title": "Les habitudes d'achat à Guelph",
+      "body": [
+        "Pour une communauté d'environ <strong>144</strong> <strong>000</strong> habitants, le trafic dense et les stationnements commerciaux maintiennent Guelph sur un programme complet, du sel en vrac à la saumure de prémouillage, fourni par contrat saisonnier. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/traitement-des-eaux",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london"
+  ],
+  "name": "Guelph",
+  "image": "/images/cities/guelph.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Guelph, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Guelph ?",
+      "Oui. Les livraisons à Guelph (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Guelph ?",
+      "À Guelph, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

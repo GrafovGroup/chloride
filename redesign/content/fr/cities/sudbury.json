@@ -1,0 +1,44 @@
+{
+  "heading": "Fournisseur de chlorure à Sudbury (Ontario)",
+  "intro": "Chloride.ca approvisionne Sudbury et la région du Ontario avec une gamme hivernale complète — sel économique pour le volume, grade grand-froid pour les pointes, plus formats liquide, en bac et ensaché. Localement, les exploitations minières de Sudbury et le long hiver nordique jumellent déglaçage et besoins industriels.",
+  "sections": [
+    {
+      "title": "Déglaçage hivernal à Sudbury",
+      "body": [
+        "Avec des creux autour de <strong>-18 °C</strong>, les opérations de Sudbury utilisent le sel comme base économique et gardent un grade grand-froid pour les pointes et la glace adhérée."
+      ]
+    },
+    {
+      "title": "Ce qu'achètent les opérations de Sudbury",
+      "body": [
+        "Centre de taille moyenne d'environ <strong>166</strong> <strong>000</strong> habitants, les opérations nordiques affrontent une saison longue et rude; nous offrons volume contractuel et réapprovisionnement prioritaire aux équipes de Sudbury. Demandez la fiche de données de sécurité à jour et le certificat d’analyse du produit."
+      ]
+    }
+  ],
+  "related": [
+    "/fr/produits/chlorure-de-calcium",
+    "/fr/produits/sel-gemme",
+    "/fr/produits/chlorure-de-sodium",
+    "/fr/applications/deglacage",
+    "/fr/applications/industriel",
+    "/fr/villes/toronto",
+    "/fr/villes/ottawa",
+    "/fr/villes/mississauga",
+    "/fr/villes/brampton",
+    "/fr/villes/hamilton",
+    "/fr/villes/london"
+  ],
+  "name": "Sudbury",
+  "image": "/images/cities/sudbury.webp",
+  "alt": "Approvisionnement en chlorure et déglaçage hivernal à Sudbury, Canada",
+  "faq": [
+    [
+      "Livrez-vous du chlorure à Sudbury ?",
+      "Oui. Les livraisons à Sudbury (Ontario) se font en vrac, en solution, en bacs ou en sacs. Nous proposons des commandes ponctuelles et des contrats saisonniers."
+    ],
+    [
+      "Quel chlorure convient aux hivers de Sudbury ?",
+      "À Sudbury, les options à comparer sont le chlorure de calcium et le sel gemme. La température de la chaussée, votre épandeur et vos installations d’entreposage guideront le choix du grade et du format."
+    ]
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "heading": "Politique de confidentialité",
+  "intro": "Comment Chloride.ca recueille, utilise et protège les renseignements que vous nous confiez.",
+  "sections": [
+    {
+      "title": "Ce que nous recueillons",
+      "body": [
+        "Lorsque vous demandez une soumission ou nous contactez, nous recueillons les renseignements fournis : nom, entreprise, courriel, téléphone, ville de livraison et le détail de votre demande. Le site enregistre aussi des journaux techniques standards (adresse IP, pages visitées) servant uniquement à exploiter et sécuriser le site."
+      ]
+    },
+    {
+      "title": "Comment nous les utilisons",
+      "body": [
+        "Vos renseignements servent à répondre à votre demande, préparer les soumissions, organiser la livraison et maintenir la relation d’affaires. Nous ne vendons, ne louons ni n’échangeons vos renseignements personnels. Ils ne sont partagés qu’avec les fournisseurs nécessaires à votre commande (p. ex. les transporteurs) et seulement dans la mesure requise."
+      ]
+    },
+    {
+      "title": "Envoi des formulaires",
+      "body": [
+        "Nous utilisons Formspree pour recevoir vos demandes de soumission et vos messages. Lorsque vous envoyez un formulaire, les renseignements saisis sont transmis à Formspree pour traitement et livraison à notre équipe. Vous pouvez aussi nous joindre par téléphone.",
+        "Si vous changez de langue pendant la saisie, une copie temporaire des champs est placée dans cet onglet du navigateur pour remplir le formulaire traduit. Vous pouvez vérifier et modifier les champs avant l’envoi."
+      ]
+    },
+    {
+      "title": "Consentement et LPRPDE",
+      "body": [
+        "Nous traitons les renseignements personnels conformément à la Loi sur la protection des renseignements personnels et les documents électroniques (LPRPDE) et aux lois provinciales applicables. En soumettant un formulaire, vous consentez à la collecte et à l’utilisation décrites ici. Vous pouvez retirer votre consentement ou demander l’accès à vos renseignements en tout temps."
+      ]
+    },
+    {
+      "title": "Conservation et sécurité",
+      "body": [
+        "Les dossiers de soumission et de contact sont conservés le temps nécessaire au service de votre compte et aux obligations légales, puis supprimés. L’accès est limité au personnel qui en a besoin, avec des mesures de protection conformes aux normes de l’industrie."
+      ]
+    },
+    {
+      "title": "Témoins (cookies)",
+      "body": [
+        "Ce site n’utilise que les témoins nécessaires à son fonctionnement. Aucun traceur publicitaire tiers."
+      ]
+    },
+    {
+      "title": "Nous joindre",
+      "body": [
+        "Pour toute question de confidentialité, appelez le 1-833-40-CHLOR ou écrivez à sales@chloride.ca. Vous pouvez aussi vous adresser au Commissariat à la protection de la vie privée du Canada."
+      ]
+    }
+  ]
+}
