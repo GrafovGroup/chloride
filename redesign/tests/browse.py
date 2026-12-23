@@ -52,6 +52,16 @@ MEASURE = """async () => {
     if (!el.open) problems.push('FAQ failed');
     el.open=false;
   }
+  for (const a of document.querySelectorAll('a[href^="tel:"]')) {
+    const panel = a.closest('details');
+    if (panel) panel.open = true;
+    const r = a.getBoundingClientRect(), parent = a.parentElement.getBoundingClientRect();
+    if (a.textContent.trim() !== '1-833-40-CHLOR (24567)' || a.getAttribute('href') !== 'tel:18334024567' ||
+        !r.width || a.getClientRects().length !== 1 || r.left < parent.left - 1 || r.right > parent.right + 1) {
+      problems.push('phone link layout or label: ' + a.parentElement.tagName + '.' + a.parentElement.className);
+    }
+    if (panel) panel.open = false;
+  }
   return {problems,faqs:faqs.length,images:imgs.length};
 }"""
 
@@ -159,6 +169,12 @@ def test(port, engine, report, quick=False):
                     "/fr/produits/chlorure-de-magnesium",
                     "/applications/de-icing",
                     "/fr/villes/charlottetown",
+                    "/faq",
+                    "/fr/faq",
+                    "/contact",
+                    "/fr/contact",
+                    "/privacy",
+                    ROUTES["/terms"]["switch"],
                 ]:
                     page.goto(base + url)
                     for w in (
@@ -168,16 +184,20 @@ def test(port, engine, report, quick=False):
                         375,
                         390,
                         401,
+                        410,
+                        411,
                         414,
                         430,
+                        440,
+                        441,
                         600,
                         640,
-                        720,
-                        721,
                         760,
                         761,
                         768,
                         820,
+                        821,
+                        851,
                         900,
                         1020,
                         1024,

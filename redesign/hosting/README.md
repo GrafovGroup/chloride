@@ -24,7 +24,7 @@ unzip -q Chloride.ca-WHC-production.zip -d whc-extracted
 (cd whc-extracted && shasum -a 256 -c ../redesign/verification/whc.sha256)
 ```
 
-To reproduce the December 23 package with both phone formats in the header on a compatible Python and zlib installation, prefix the packaging command with `TZ=UTC SOURCE_DATE_EPOCH=1798026610`. The ZIP SHA-256 is `54907bb73eadf120a85f5543879df2d9b116ac360c89030d099dc511cf99cffa`. Use a new timestamp for edited releases.
+To reproduce the December 23 package with the five-digit phone suffix on a compatible Python and zlib installation, prefix the packaging command with `TZ=UTC SOURCE_DATE_EPOCH=1798027188`. The ZIP SHA-256 is `3c4de44082972870e1da60b4a5b0bdb890e1c1472bc82e1ba8fa1f5533c9ae79`. Use a new timestamp for edited releases.
 
 After intentional edits, review the changed pages and update the release manifests. Use the default build for local review. The production ZIP accepts genuine enquiries. It contains no administrator tools, archived scripts, account credentials or private recovery material.
 

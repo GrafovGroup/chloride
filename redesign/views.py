@@ -1,7 +1,7 @@
 """Bilingual page layouts. Public paths always come from the saved route map."""
 
 from html import escape as esc
-from ui import icon, action, call, kicker, listing, logo, picture
+from ui import icon, action, call, kicker, link_phone, listing, logo, picture
 from inquiry import inquiry, ENDPOINT
 
 GALLERY = {
@@ -101,7 +101,7 @@ class Site:
           {logo(self.home)}
           <nav id="site-nav" aria-label="{t('Main navigation','Navigation principale')}">{nav}</nav>
           <div class="tools">
-          <div class="mast-contact">{call(show_digits=True)}{self.switch()}</div>
+          <div class="mast-contact">{call()}{self.switch()}</div>
           {self.quote(label=self.labels['request-a-quote'])}
           <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav"
                   aria-label="Menu">{icon('menu')}{icon('close')}</button></div>
@@ -331,7 +331,7 @@ class Site:
             return ""
         panels = ""
         for i, (q, a) in enumerate(self.page["faq"], 1):
-            panels += f'<details id="question-{i}"><summary>{esc(q)}{icon("plus")}</summary><p>{esc(a)}</p></details>'
+            panels += f'<details id="question-{i}"><summary>{esc(q)}{icon("plus")}</summary><p>{link_phone(esc(a))}</p></details>'
         more = (
             action(self.url("faq"), t("View all FAQs", "Toutes les questions"), "text-btn")
             if self.key != "faq"
@@ -405,7 +405,7 @@ class Site:
         }.get(self.key)
         photo = f'<div class="scene">{self.hero_image(image,True)}</div>' if image else ""
         return f"""<section class="interior hub">{photo}<div class="wrap">
-        {self.crumbs()}{content}<p>{p["intro"]}</p></div></section>"""
+        {self.crumbs()}{content}<p>{link_phone(p["intro"])}</p></div></section>"""
 
     def prose(self):
         sections = self.page.get("sections", [])
@@ -423,7 +423,7 @@ class Site:
             toc += f'<a href="#section-{i}">{title}{icon("down")}</a>'
             copy += f'<h2 id="section-{i}">{title}</h2>'
             for paragraph in block["body"]:
-                copy += "<p>" + paragraph + "</p>"
+                copy += "<p>" + link_phone(paragraph) + "</p>"
             if block.get("points"):
                 copy += listing(block["points"])
             if block.get("table"):

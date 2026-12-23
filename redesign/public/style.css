@@ -265,6 +265,19 @@ p {
 .ghost:hover {
   background: #ffffff24;
 }
+.call,
+.inline-call {
+  white-space: nowrap;
+}
+.inline-call {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.call-digits {
+  font-size: 0.9em;
+  font-weight: 560;
+}
 .text-btn,
 .light-link {
   min-height: 44px;
@@ -376,24 +389,18 @@ p {
 }
 .mast-contact .call {
   min-height: 50px;
-  gap: 8px;
-  padding: 6px 13px;
+  gap: 7px;
+  padding: 6px 11px;
   border-radius: 7px;
   background: var(--ink);
   color: var(--gold);
   font-size: 1.125rem;
   font-weight: 800;
   line-height: 1.1;
-  white-space: nowrap;
-  text-align: center;
 }
 .mast-contact .call-digits {
-  display: block;
-  margin-top: 2px;
   color: white;
-  font-size: 0.84375rem;
-  font-weight: 560;
-  letter-spacing: 0.035em;
+  font-size: 0.875rem;
 }
 .mast-contact .call:hover {
   text-decoration: none;
@@ -1406,7 +1413,7 @@ article strong {
 .channels a:hover {
   color: var(--ochre);
 }
-.channels span {
+.channels > span {
   margin: 4px 0 15px 34px;
   color: var(--gray);
   font-size: 0.95rem;
@@ -1580,6 +1587,11 @@ html:lang(fr) .deck {
   .tile h3 {
     font-size: 1.14rem;
     padding: 17px;
+  }
+}
+@media (min-width: 1199px) {
+  .mast-line {
+    width: min(1336px, 100% - 2 * clamp(24px, 10vw - 96px, 65px));
   }
 }
 @media (min-width: 1400px) {
@@ -1836,6 +1848,10 @@ html:lang(fr) .deck {
   }
   .help {
     padding: 22px;
+  }
+  .help .call {
+    font-size: 0.9375rem;
+    gap: 6px;
   }
   .reading {
     grid-template-columns: minmax(0, 1.8fr) minmax(235px, 1fr);
@@ -2106,7 +2122,7 @@ html:lang(fr) .deck {
     flex-wrap: wrap;
   }
 }
-@media (max-width: 720px) {
+@media (max-width: 820px) {
   :root {
     --bar: 104px;
     --contact-height: 44px;
@@ -2137,7 +2153,6 @@ html:lang(fr) .deck {
     gap: 6px;
   }
   .mast-contact .call-digits {
-    display: inline;
     font-size: clamp(0.8125rem, 3.5vw, 0.875rem);
     letter-spacing: 0;
   }
@@ -2158,17 +2173,9 @@ html:lang(fr) .deck {
     height: 18px;
   }
 }
-@media (max-width: 374px) {
-  :root {
-    --bar: 112px;
-    --contact-height: 52px;
-  }
-  .mast-contact .call {
-    text-align: left;
-  }
-  .mast-contact .call-digits {
-    display: block;
-    font-size: 0.875rem;
+@media (max-width: 345px) {
+  .mast-contact .language .icon {
+    display: none;
   }
 }
 @media (max-width: 600px) {
@@ -2375,6 +2382,27 @@ html:lang(fr) .deck {
     width: 48px;
   }
 }
+@media (max-width: 440px) {
+  .hero .buttons {
+    gap: 8px;
+  }
+  .hero .btn {
+    flex-grow: 1;
+    gap: 6px;
+    padding-inline: 8px;
+    font-size: 0.85rem;
+  }
+}
+@media (min-width: 375px) and (max-width: 410px) {
+  .hero .gold .icon {
+    display: none;
+  }
+}
+@media (max-width: 374px) {
+  .hero .btn {
+    flex-basis: 100%;
+  }
+}
 @media (max-width: 420px) {
   .tools {
     gap: 11px;
@@ -2385,12 +2413,6 @@ html:lang(fr) .deck {
   }
   .logo {
     font-size: 22px;
-  }
-  .hero .btn {
-    padding-inline: 11px;
-  }
-  .hero .buttons {
-    gap: 8px;
   }
   .hero .deck {
     font-size: 1rem;
@@ -2448,10 +2470,7 @@ html:lang(fr) .deck {
     width: 27px;
   }
   .hero .btn {
-    font-size: 0.8125rem;
-    gap: 6px;
     min-height: 45px;
-    padding-inline: 8px;
   }
   .hero .btn .icon {
     width: 15px;

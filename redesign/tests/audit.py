@@ -37,8 +37,11 @@ def verify(out, production):
         doc = html.fromstring(main.read_text())
         number = doc.xpath('//header//a[starts-with(@href, "tel:")]')
         assert len(number) == 1 and not number[0].xpath('ancestor::nav[@id="site-nav"]'), path
-        assert number[0].text_content().strip() == "1-833-40-CHLOR (1-833-402-4567)", path
-        assert number[0].get("href") == "tel:18334024567", path
+        label = "1-833-40-CHLOR (24567)"
+        calls = doc.xpath('//a[starts-with(@href, "tel:")]')
+        assert len(calls) == doc.find("body").text_content().count("1-833-40-CHLOR"), path
+        assert all(a.text_content().strip() == label and a.get("href") == "tel:18334024567" for a in calls), path
+        assert doc.xpath('//footer//a[@href="tel:18334024567"]'), path
         headings.add(doc.xpath("string(//h1)"))
         titles.add(doc.findtext(".//title"))
         old = html.fromstring((ROOT / "export" / path.lstrip("/") / "index.html").read_text())
@@ -121,7 +124,7 @@ def verify(out, production):
                 ), path
                 counters["product_faqs"] += 1
         visible = [
-            (el.find("summary").text_content(), el.findtext("p"))
+            (el.find("summary").text_content(), el.find("p").text_content())
             for el in doc.xpath('//*[@id="faq"]//details')
         ]
         assert questions == visible, path

@@ -72,13 +72,20 @@ def action(url, label, style="gold", glyph="arrow", attrs=""):
     )
 
 
-def call(extra="", *, show_digits=False):
-    number = "1-833-402-4567"
-    label = "1-833-40-CHLOR"
-    if show_digits:
-        label = f'<span>{label} <span class="call-digits">({number})</span></span>'
-    dial = number.replace("-", "")
-    return f'<a class="call {extra}" href="tel:{dial}">{icon("phone")}{label}</a>'
+PHONE = "18334024567"
+VANITY = "1-833-40-CHLOR"
+CHLOR_DIGITS = PHONE[-5:]
+
+
+def call(extra=""):
+    label = f'<span>{VANITY} <span class="call-digits">({CHLOR_DIGITS})</span></span>'
+    return f'<a class="call {extra}" href="tel:{PHONE}">{icon("phone")}{label}</a>'
+
+
+def link_phone(text):
+    """Link the number in prose without adding markup to FAQ structured data."""
+    label = f"{VANITY} ({CHLOR_DIGITS})"
+    return text.replace(label, f'<a class="inline-call" href="tel:{PHONE}">{label}</a>')
 
 
 def kicker(label):
